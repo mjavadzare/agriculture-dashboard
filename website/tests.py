@@ -237,6 +237,8 @@ class MultilingualI18nTests(TestCase):
         login_url = reverse("account:login")
         dashboard_url = reverse("website:dashboard")
         weather_url = reverse("website:weather")
+        iot_url = reverse("iot:hub")
+        copilot_url = reverse("agent:copilot")
 
         for lang_code, expected_dir, login_text, nav_dash, nav_weather in self.EXPECTED_LANGUAGES:
             with self.subTest(language=lang_code):
@@ -251,7 +253,7 @@ class MultilingualI18nTests(TestCase):
                 self.assertContains(res_login, 'id="languageSwitcherSelect"')
                 self.assertContains(res_login, login_text)
 
-                # 2. Authenticated user views Dashboard and Climate Observatory
+                # 2. Authenticated user views Dashboard, Climate Observatory, IoT Hub, and AI Copilot
                 self.client.force_login(self.user)
                 res_dash = self.client.get(dashboard_url)
                 self.assertEqual(res_dash.status_code, 200)
@@ -263,6 +265,14 @@ class MultilingualI18nTests(TestCase):
                 self.assertEqual(res_weather.status_code, 200)
                 self.assertContains(res_weather, f'<html lang="{lang_code}" dir="{expected_dir}">')
                 self.assertContains(res_weather, nav_weather)
+
+                res_iot = self.client.get(iot_url)
+                self.assertEqual(res_iot.status_code, 200)
+                self.assertContains(res_iot, f'<html lang="{lang_code}" dir="{expected_dir}">')
+
+                res_copilot = self.client.get(copilot_url)
+                self.assertEqual(res_copilot.status_code, 200)
+                self.assertContains(res_copilot, f'<html lang="{lang_code}" dir="{expected_dir}">')
 
     def test_locale_aware_numeral_filter_across_scripts(self):
         from django.utils import translation
