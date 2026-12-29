@@ -1,2 +1,34 @@
-# Agriculture Dashboard
- Agriculture Dashboard for a better management
+# مدیریت باغداری — Classic Orchard SaaS
+
+سامانه تجاری، چندمستاجری و کلاسیک مدیریت باغداری بر پایه‌ی **Django 5.2 LTS** و **Django Ninja (OpenAPI 3.1)** با طراحی اصیل راست‌به‌چپ فارسی (پالت سبز سرو، طلایی کهنه و کاغذ عاجی).
+
+## ویژگی‌های کلیدی نسخه تجاری
+- **چندمستاجری و کنترل دسترسی (Multi-Tenancy & RBAC):** پشتیبانی از چندین فضای باغ مستقل (`Farm`) با نقش‌های مالک، مدیر اجرایی، کارشناس کشاورزی، حسابدار و کارگر (`FarmMembership`) و ایزوله‌سازی کامل داده‌ها.
+- **مدل دامنه‌ی واقعی کشاورزی:** مدیریت قطعات زمین (`Parcel`)، نیروی کار (`Worker`)، عملیات و پروژه‌ها (`Project`)، محصولات (`Product`)، انبار ابزارآلات (`Tools`)، هشدارها (`OrchardAlert`) و وقایع‌نگار ممیزی (`ActivityLog`).
+- **دفتر کل مالی دقیق:** محاسبات عددی دقیق با `DecimalField`، تراکنش‌های اتمی درآمد و هزینه با تراز خودکار موجودی حساب‌ها، نگهداری امن شماره‌کارت‌ها به‌صورت ماسک‌شده (`•••• •••• •••• 7852`) و خروجی Excel-friendly CSV.
+- **رصدخانه اقلیمی باغ:** دریافت کش‌شده‌ی هواشناسی بر اساس مختصات جغرافیایی هر باغ، محاسبه‌ی درجه-روز رشد روزانه (`GDD`)، وضعیت ریسک سرمازدگی و توصیه هوشمند پنجره‌ی سمپاشی بر اساس سرعت باد.
+- **لایه REST API استاندارد (آماده برای اپ موبایل و PWA):** اندپوینت‌های `/api/v1/*` با احراز هویت `Bearer APIToken`، هدر `X-Farm-ID` و مستندات تعاملی Swagger در `/api/docs`.
+- **امنیت استاندارد و استقرار Docker:** توکن‌های بازیابی رمز هش‌شده و یک‌بارمصرف، محافظت CSRF روی خروج از حساب، تنظیمات مجزای `dev`/`prod`، `Dockerfile` چندمرحله‌ای، `docker-compose.yml` (PostgreSQL 16 + Redis 7) و GitHub Actions CI.
+- **پشتیبانی کامل از ۹ زبان (i18n / BiDi):** قابل استفاده به زبان‌های فارسی (`fa`)، انگلیسی (`en`)، عربی (`ar`)، آلمانی (`de`)، فرانسوی (`fr`)، هلندی (`nl`)، چینی ساده‌شده (`zh-hans`)، ژاپنی (`ja`) و کره‌ای (`ko`) با تغییر خودکار چیدمان `RTL`/`LTR`، تایپوگرافی بومی هر خط، قالب‌بندی محلی اعداد و تاریخ و تغییر زبان آنی در تمامی صفحات.
+
+## اجرای سریع در محیط توسعه
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements-dev.txt
+cp .env.example .env
+python manage.py migrate
+python manage.py compilemessages
+python manage.py runserver
+```
+
+## اجرای با Docker Compose (PostgreSQL + Redis)
+```bash
+cp .env.example .env
+docker compose up --build
+```
+
+## اجرای تست‌های خودکار
+```bash
+pytest
+```
