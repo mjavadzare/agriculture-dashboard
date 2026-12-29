@@ -2,8 +2,23 @@
 {% load static %}
 
 {% block extrahead %}{{ block.super }}
-<link rel="preload" href="{% static 'fonts/mikhak/Mikhak-VF.woff2' %}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{% static 'fonts/amiri/Amiri-Bold-arabic.woff2' %}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{% static 'fonts/parastoo/Parastoo-VF-arabic.woff2' %}" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face {
+  font-family: 'Amiri';
+  src: url("{% static 'fonts/amiri/Amiri-Bold-arabic.woff2' %}") format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Parastoo';
+  src: url("{% static 'fonts/parastoo/Parastoo-VF-arabic.woff2' %}") format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
 @font-face {
   font-family: 'Mikhak';
   src: url("{% static 'fonts/mikhak/Mikhak-VF.woff2' %}") format('woff2');
@@ -70,7 +85,14 @@ input,
 textarea,
 select,
 button {
-  font-family: 'Mikhak', -apple-system, BlinkMacSystemFont, sans-serif !important;
+  font-family: 'Parastoo', 'Mikhak', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
+
+#site-name,
+h1,
+h2,
+.module caption {
+  font-family: 'Amiri', 'Parastoo', Georgia, serif !important;
 }
 
 #header {
