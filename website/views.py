@@ -638,7 +638,7 @@ def farm_settings_view(request):
         elif action == "create_api_token":
             token_form = APITokenCreateForm(request.POST)
             if token_form.is_valid():
-                _, raw_key = APIToken.create_for_user(request.user, name=token_form.cleaned_data["name"])
+                _token_obj, raw_key = APIToken.create_for_user(request.user, name=token_form.cleaned_data["name"])
                 request.session["newly_created_api_token"] = raw_key
                 messages.success(request, _("New API key generated. Copy it now as it will not be shown again."))
                 return redirect("website:farm-settings")

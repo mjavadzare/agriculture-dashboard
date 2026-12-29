@@ -1,0 +1,238 @@
+{% extends 'base.html' %}
+{% load static i18n website_tags %}
+
+{% block title %}{% trans "AI Agronomy Copilot" %}{% endblock %}
+{% block breadcrumb %}{% trans "AI Agronomy Copilot" %}{% endblock %}
+{% block topbar_title %}{% blocktrans with farm=active_farm.name %}{{ farm }} — Agentic AI Copilot{% endblocktrans %}{% endblock %}
+{% block meta_description %}{% trans "Autonomous multi-step Agentic AI Agronomy Copilot with real IoT/FAO-56 tool calling and Human-in-the-Loop approvals." %}{% endblock %}
+
+{% block content %}
+<section class="page-intro">
+  <div>
+    <div class="page-intro-eyebrow">{% trans "Agentic AI · Perception · Tool Calling · Human-in-the-Loop" %}</div>
+    <h1 class="page-intro-title">{% trans "AI Agronomy Copilot & Action Queue" %}</h1>
+    <p class="page-intro-desc">{% trans "Autonomous orchard intelligence that inspects live IoT sensors, FAO-56 water balance, disease pressure, and finances — proposing safe actions for your one-click approval." %}</p>
+  </div>
+  <div class="page-intro-actions">
+    <span class="status-badge status-badge--info" style="padding:0.42rem 0.9rem;">
+      {{ provider_label }} · <span class="ltr-inline">{{ model_name }}</span>
+    </span>
+    <a href="{% url 'iot:hub' %}" class="btn btn-outline">
+      <span>{% trans "IoT Observatory" %}</span>
+    </a>
+  </div>
+</section>
+
+<!-- Mission Composer Panel -->
+<section class="panel-card" style="margin-bottom:1.5rem;">
+  <div class="panel-header">
+    <div class="panel-title-group">
+      <h2 class="panel-title">{% trans "Launch Agentic Agronomy Inspection" %}</h2>
+      <p class="panel-subtitle">{% trans "Ask a complex operational question or launch a full multi-tool orchard patrol" %}</p>
+    </div>
+    <span class="status-badge status-badge--success">{% trans "HITL Safe Mode" %}</span>
+  </div>
+  <div class="panel-body">
+    <form method="post" action="{% url 'agent:run' %}" id="agentRunForm">
+      {% csrf_token %}
+      <div class="copilot-prompt-row">
+        <input
+          id="agentGoalInput"
+          type="text"
+          name="goal"
+          class="form-control"
+          placeholder="{% trans 'e.g. Inspect soil moisture, VPD, disease risk, and propose today’s irrigation plan...' %}"
+          required
+        >
+        <select name="mode" class="form-control copilot-mode-select" aria-label="{% trans 'Agent Mode' %}">
+          {% for val, label in mode_choices %}
+            {% if val != 'autonomous_watch' %}
+            <option value="{{ val }}">{{ label }}</option>
+            {% endif %}
+          {% endfor %}
+        </select>
+        <button id="btn-run-agent" type="submit" class="btn btn-primary">
+          <span>{% trans "Run AI Inspection" %}</span>
+        </button>
+      </div>
+    </form>
+
+    <div class="copilot-quick-chips">
+      <span style="font-size:0.78rem; color:var(--text-muted); font-weight:600;">{% trans "Quick Missions:" %}</span>
+      {% for mission in quick_missions %}
+      <button type="button" class="copilot-chip" data-quick-mission="{{ mission }}">{{ mission }}</button>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Pending Human-in-the-Loop Action Proposals -->
+<section class="panel-card" style="margin-bottom:1.5rem; border-color:var(--border-gold); border-top:3px solid var(--accent-gold);">
+  <div class="panel-header">
+    <div class="panel-title-group">
+      <h2 class="panel-title">{% trans "Pending Human-in-the-Loop Approvals" %}</h2>
+      <p class="panel-subtitle">{% trans "No irrigation valve or field operation is executed until an authorized operator approves it" %}</p>
+    </div>
+    <span class="status-badge {% if pending_proposals %}status-badge--warning{% else %}status-badge--success{% endif %}">
+      {{ pending_proposals|length|fa_number }} {% trans "pending" %}
+    </span>
+  </div>
+  <div class="panel-body">
+    {% if pending_proposals %}
+    <div class="proposal-grid">
+      {% for p in pending_proposals %}
+      <article class="proposal-card">
+        <div class="proposal-card-top">
+          <span class="status-badge {% if p.risk_level == 'high' %}status-badge--danger{% elif p.risk_level == 'medium' %}status-badge--warning{% else %}status-badge--info{% endif %}">
+            {{ p.get_risk_level_display }}
+          </span>
+          <span class="status-badge status-badge--success">{{ p.get_action_type_display }}</span>
+        </div>
+        <h3 class="proposal-title">{{ p.title }}</h3>
+        <p class="proposal-rationale">{{ p.rationale }}</p>
+        <div class="proposal-actions">
+          {% if farm_membership.can_manage_operations %}
+          <form method="post" action="{% url 'agent:proposal-approve' p.pk %}" style="margin:0;">
+            {% csrf_token %}
+            <button type="submit" class="btn btn-sm btn-primary" data-proposal-approve="{{ p.pk }}">
+              {% trans "Approve & Execute" %}
+            </button>
+          </form>
+          <form method="post" action="{% url 'agent:proposal-reject' p.pk %}" style="margin:0;">
+            {% csrf_token %}
+            <button type="submit" class="btn btn-sm btn-outline" data-proposal-reject="{{ p.pk }}">
+              {% trans "Reject" %}
+            </button>
+          </form>
+          {% else %}
+          <span style="font-size:0.78rem; color:var(--text-muted);">{% trans "Requires Owner, Manager, or Agronomist role to approve." %}</span>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="empty-state" style="padding:1.5rem 1rem;">
+      <div class="empty-state-title">{% trans "No pending AI proposals" %}</div>
+      <p class="empty-state-text">{% trans "Run an AI Agronomy Inspection above to analyze sensors, climate, and finances and generate actionable proposals." %}</p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<!-- Latest Executive Synthesis & Multi-Step Tool Trace -->
+<section class="iot-two-col" style="margin-bottom:1.5rem;">
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Latest Executive Synthesis" %}</h2>
+        {% if latest_run %}
+        <p class="panel-subtitle">{{ latest_run.goal }}</p>
+        {% endif %}
+      </div>
+      {% if latest_run %}
+      <span class="status-badge status-badge--success tabular-nums">{% trans "Confidence" %}: {{ latest_run.confidence_score|fa_number }}%</span>
+      {% endif %}
+    </div>
+    <div class="panel-body">
+      {% if latest_run %}
+      <div class="agent-synthesis-text">{{ latest_run.summary|linebreaks }}</div>
+      <div style="font-size:0.78rem; color:var(--text-muted); margin-top:1rem; padding-top:0.75rem; border-top:1px solid var(--border-hairline);">
+        {{ latest_run.get_provider_display }} · <span class="ltr-inline">{{ latest_run.model_name }}</span> · <span class="ltr-inline">{{ latest_run.latency_ms|fa_number }} ms</span>
+      </div>
+      {% else %}
+      <div class="empty-state" style="padding:1.5rem 1rem;">
+        <div class="empty-state-title">{% trans "No AI inspections recorded yet" %}</div>
+        <p class="empty-state-text">{% trans "Click a quick mission above to run your first multi-tool orchard inspection." %}</p>
+      </div>
+      {% endif %}
+    </div>
+  </article>
+
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Agentic ReAct Tool Execution Trace" %}</h2>
+        <p class="panel-subtitle">{% trans "Transparent audit log of every tool invoked by the AI Agent" %}</p>
+      </div>
+      {% if latest_run %}
+      <span class="status-badge status-badge--info">{{ latest_run.tool_trace|length|fa_number }} {% trans "steps" %}</span>
+      {% endif %}
+    </div>
+    <div class="panel-body">
+      {% if latest_run and latest_run.tool_trace %}
+      <ol class="tool-trace-list">
+        {% for step in latest_run.tool_trace %}
+        <li class="tool-trace-item">
+          <span class="tool-trace-num tabular-nums">{{ step.step|fa_number }}</span>
+          <div class="tool-trace-content">
+            <div class="tool-trace-name ltr-inline">{{ step.tool }}</div>
+            <div class="tool-trace-obs">{{ step.observation }}</div>
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+      {% else %}
+      <div class="empty-state" style="padding:1.5rem 1rem;">
+        <div class="empty-state-title">{% trans "No tool trace yet" %}</div>
+        <p class="empty-state-text">{% trans "Every sensor lookup, FAO-56 calculation, and proposal call is logged here step-by-step." %}</p>
+      </div>
+      {% endif %}
+    </div>
+  </article>
+</section>
+
+<!-- Decision Audit History -->
+{% if reviewed_proposals %}
+<section class="panel-card">
+  <div class="panel-header">
+    <div class="panel-title-group">
+      <h2 class="panel-title">{% trans "Human-in-the-Loop Decision Audit" %}</h2>
+      <p class="panel-subtitle">{% trans "Approved, executed, and rejected AI recommendations" %}</p>
+    </div>
+    <span class="status-badge status-badge--info">{{ reviewed_proposals|length|fa_number }}</span>
+  </div>
+  <div class="table-scroll">
+    <table class="classic-table">
+      <thead>
+        <tr>
+          <th>{% trans "Proposed Action" %}</th>
+          <th>{% trans "Action Type" %}</th>
+          <th>{% trans "Status" %}</th>
+          <th>{% trans "Execution Outcome" %}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for p in reviewed_proposals %}
+        <tr>
+          <td style="font-weight:700;">{{ p.title }}</td>
+          <td>{{ p.get_action_type_display }}</td>
+          <td>
+            <span class="status-badge {% if p.status == 'executed' %}status-badge--success{% else %}status-badge--danger{% endif %}">
+              {{ p.get_status_display }}
+            </span>
+          </td>
+          <td style="font-size:0.84rem; color:var(--text-secondary);">{{ p.execution_result }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endif %}
+{% endblock %}
+
+{% block extra_js %}
+<script>
+(function () {
+  var input = document.getElementById('agentGoalInput');
+  document.querySelectorAll('[data-quick-mission]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (!input) return;
+      input.value = btn.getAttribute('data-quick-mission') || '';
+      input.focus();
+    });
+  });
+})();
+</script>
+{% endblock %}

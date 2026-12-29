@@ -30,6 +30,8 @@ INSTALLED_APPS = [
     # Local Modular Apps
     "account.apps.AccountConfig",
     "website.apps.WebsiteConfig",
+    "iot.apps.IotConfig",
+    "agent.apps.AgentConfig",
 ]
 
 MIDDLEWARE = [

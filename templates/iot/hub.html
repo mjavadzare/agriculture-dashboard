@@ -1,0 +1,525 @@
+{% extends 'base.html' %}
+{% load static i18n website_tags %}
+
+{% block title %}{% trans "IoT & Precision Ag" %}{% endblock %}
+{% block breadcrumb %}{% trans "IoT & Precision Ag" %}{% endblock %}
+{% block topbar_title %}{% blocktrans with farm=active_farm.name %}{{ farm }} — IoT Observatory{% endblocktrans %}{% endblock %}
+{% block meta_description %}{% trans "Live IoT field sensors, FAO-56 evapotranspiration, VPD, disease risk, automation rules, and smart irrigation control." %}{% endblock %}
+
+{% block content %}
+<section class="page-intro">
+  <div>
+    <div class="page-intro-eyebrow">{% trans "Precision Agriculture & Edge Telemetry" %}</div>
+    <h1 class="page-intro-title">{% trans "IoT Field Sensors & Smart Irrigation" %}</h1>
+    <p class="page-intro-desc">{% trans "Monitor root-zone soil moisture, EC/pH, canopy VPD, FAO-56 crop water demand (ET0/ETc), and safety-guarded irrigation controllers." %}</p>
+  </div>
+  <div class="page-intro-actions">
+    {% if farm_membership.can_manage_operations %}
+    <form method="post" action="{% url 'iot:simulate' %}" style="margin:0;">
+      {% csrf_token %}
+      <button id="btn-iot-simulate" type="submit" class="btn btn-outline">
+        <span>{% trans "Simulate Live Telemetry" %}</span>
+      </button>
+    </form>
+    <button id="btn-iot-add-device" type="button" class="btn btn-primary" data-modal-open="deviceModal">
+      <span>+ {% trans "Add IoT Device" %}</span>
+    </button>
+    <button id="btn-iot-add-rule" type="button" class="btn btn-outline" data-modal-open="ruleModal">
+      <span>+ {% trans "Automation Rule" %}</span>
+    </button>
+    <button id="btn-iot-command" type="button" class="btn btn-outline" data-modal-open="commandModal">
+      <span>{% trans "Control Valve" %}</span>
+    </button>
+    {% endif %}
+  </div>
+</section>
+
+{% if new_device_key %}
+<section class="token-reveal-box" style="margin-bottom:1.5rem;">
+  <div style="font-weight:700; margin-bottom:0.4rem;">
+    {% blocktrans with name=new_device_name %}Provisioned hardware ingestion key for '{{ name }}' (shown only once):{% endblocktrans %}
+  </div>
+  <code class="token-code">{{ new_device_key }}</code>
+  <div style="font-size:0.78rem; color:rgba(247,241,227,0.82); margin-top:0.5rem;">
+    {% trans "POST telemetry JSON to" %} <code class="ltr-inline">/api/v1/iot/telemetry</code> {% trans "with header" %} <code class="ltr-inline">X-Device-Key: &lt;KEY&gt;</code>.
+  </div>
+</section>
+{% endif %}
+
+<!-- Precision Agronomy KPIs -->
+<section class="kpi-grid" aria-label="{% trans 'Precision Agriculture KPIs' %}">
+  <article class="kpi-card kpi-card--forest">
+    <div class="kpi-top">
+      <span class="kpi-label">{% trans "Online IoT Nodes" %}</span>
+      <div class="kpi-icon-box" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><circle cx="12" cy="12" r="2"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+      </div>
+    </div>
+    <div class="kpi-value-row">
+      <span class="kpi-value tabular-nums">{{ analytics.online_device_count|fa_number }}</span>
+      <span class="kpi-unit">{% blocktrans with total=analytics.device_count|fa_number %}of {{ total }} nodes{% endblocktrans %}</span>
+    </div>
+    <div class="kpi-footer">
+      <span>{% blocktrans with count=analytics.reading_count_24h|fa_number %}{{ count }} readings (24h){% endblocktrans %}</span>
+      <span class="status-badge {% if analytics.low_battery_count %}status-badge--warning{% else %}status-badge--success{% endif %}">
+        {% if analytics.low_battery_count %}{% trans "Low Battery" %}{% else %}{% trans "Healthy" %}{% endif %}
+      </span>
+    </div>
+  </article>
+
+  <article class="kpi-card">
+    <div class="kpi-top">
+      <span class="kpi-label">{% trans "Avg Soil Moisture" %}</span>
+      <div class="kpi-icon-box kpi-icon-box--gold" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+      </div>
+    </div>
+    <div class="kpi-value-row">
+      <span class="kpi-value tabular-nums">
+        {% if analytics.avg_soil_moisture is not None %}{{ analytics.avg_soil_moisture|fa_number }}%{% else %}—{% endif %}
+      </span>
+    </div>
+    <div class="kpi-footer">
+      <span>{% trans "Target root-zone: 38–48%" %}</span>
+      <span class="status-badge {% if analytics.avg_soil_moisture is not None and analytics.avg_soil_moisture < 30 %}status-badge--warning{% else %}status-badge--info{% endif %}">
+        {% trans "Root Zone" %}
+      </span>
+    </div>
+  </article>
+
+  <article class="kpi-card">
+    <div class="kpi-top">
+      <span class="kpi-label">{% trans "FAO-56 Reference ET0" %}</span>
+      <div class="kpi-icon-box" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/></svg>
+      </div>
+    </div>
+    <div class="kpi-value-row">
+      <span class="kpi-value tabular-nums">{{ analytics.et0_mm|fa_number }}</span>
+      <span class="kpi-unit">{% trans "mm/day" %}</span>
+    </div>
+    <div class="kpi-footer">
+      <span>{% trans "Canopy VPD" %}: <strong class="tabular-nums ltr-inline">{{ analytics.avg_vpd_kpa|fa_number }} kPa</strong></span>
+      <span class="status-badge status-badge--info">{% trans "FAO-56" %}</span>
+    </div>
+  </article>
+
+  <article class="kpi-card">
+    <div class="kpi-top">
+      <span class="kpi-label">{% trans "Peak Fungal Risk" %}</span>
+      <div class="kpi-icon-box kpi-icon-box--gold" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/></svg>
+      </div>
+    </div>
+    <div class="kpi-value-row">
+      <span class="kpi-value tabular-nums">{{ analytics.peak_disease_score|fa_number }}</span>
+      <span class="kpi-unit">/ 100</span>
+    </div>
+    <div class="kpi-footer">
+      <span>{% trans "Leaf wetness & humidity index" %}</span>
+      <span class="status-badge {% if analytics.peak_disease_score >= 65 %}status-badge--danger{% elif analytics.peak_disease_score >= 40 %}status-badge--warning{% else %}status-badge--success{% endif %}">
+        {% if analytics.peak_disease_score >= 65 %}{% trans "High" %}{% elif analytics.peak_disease_score >= 40 %}{% trans "Watch" %}{% else %}{% trans "Safe" %}{% endif %}
+      </span>
+    </div>
+  </article>
+</section>
+
+<!-- Telemetry Chart + Actuator Command Queue -->
+<section class="iot-two-col" style="margin-bottom:1.5rem;">
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Live Root-Zone Moisture & VPD Curve" %}</h2>
+        <p class="panel-subtitle">{% trans "Recent telemetry stream across orchard sensor nodes" %}</p>
+      </div>
+      <a href="{% url 'agent:copilot' %}" class="btn btn-sm btn-outline">{% trans "Ask AI Copilot" %}</a>
+    </div>
+    <div class="panel-body">
+      <div class="chart-wrap" style="height:240px;">
+        <canvas id="iotTelemetryChart" aria-label="{% trans 'IoT sensor telemetry chart' %}"></canvas>
+      </div>
+    </div>
+  </article>
+
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Actuator Command Queue" %}</h2>
+        <p class="panel-subtitle">{% trans "Audited irrigation valve & pump dispatches" %}</p>
+      </div>
+      <span class="status-badge status-badge--info">{{ commands|length|fa_number }}</span>
+    </div>
+    <div class="panel-body">
+      {% if commands %}
+      <ul class="activity-list">
+        {% for cmd in commands|slice:":6" %}
+        <li class="activity-item">
+          <span class="activity-dot {% if cmd.status == 'executed' %}activity-dot--success{% elif cmd.status == 'pending' %}activity-dot--gold{% endif %}"></span>
+          <div class="activity-body">
+            <div class="activity-title">{{ cmd.get_command_type_display }} — {{ cmd.device.name }}</div>
+            <div class="activity-meta">
+              {{ cmd.duration_minutes|fa_number }} {% trans "min" %} · {{ cmd.get_source_display }} · {{ cmd.get_status_display }}
+            </div>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <div class="empty-state" style="padding:1.5rem 1rem;">
+        <div class="empty-state-title">{% trans "No actuator commands yet" %}</div>
+        <p class="empty-state-text">{% trans "Commands issued manually, by rules, or approved via AI Copilot appear here." %}</p>
+      </div>
+      {% endif %}
+    </div>
+  </article>
+</section>
+
+<!-- Per-Parcel Precision Agronomy Table -->
+<section class="panel-card" style="margin-bottom:1.5rem;">
+  <div class="panel-header">
+    <div class="panel-title-group">
+      <h2 class="panel-title">{% trans "Per-Parcel Precision Agronomy & Irrigation Plan" %}</h2>
+      <p class="panel-subtitle">{% trans "Real-time crop water balance (ETc), moisture deficit, VPD, fungal pressure, and EC/pH health" %}</p>
+    </div>
+    <span class="status-badge status-badge--success">{{ analytics.parcel_snapshots|length|fa_number }} {% trans "parcels" %}</span>
+  </div>
+  {% if analytics.parcel_snapshots %}
+  <div class="table-scroll">
+    <table class="classic-table">
+      <thead>
+        <tr>
+          <th>{% trans "Parcel Name" %}</th>
+          <th>{% trans "Soil Moisture (%)" %}</th>
+          <th>{% trans "Canopy VPD" %}</th>
+          <th>{% trans "Crop ETc" %}</th>
+          <th>{% trans "Recommended Irrigation" %}</th>
+          <th>{% trans "Fungal Risk" %}</th>
+          <th>{% trans "Root-Zone EC / pH" %}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for p in analytics.parcel_snapshots %}
+        <tr>
+          <td>
+            <div style="font-weight:700;">{{ p.parcel_name }}</div>
+            <div style="font-size:0.78rem; color:var(--text-muted);">{{ p.crop_type }} · {{ p.area_hectares|fa_number }} {% trans "ha" %} · {{ p.irrigation_type }}</div>
+          </td>
+          <td class="tabular-nums">
+            {% if p.soil_moisture_pct is not None %}
+            <span class="status-badge {% if p.irrigation.urgency == 'critical' %}status-badge--danger{% elif p.irrigation.urgency == 'high' %}status-badge--warning{% else %}status-badge--success{% endif %}">
+              {{ p.soil_moisture_pct|fa_number }}%
+            </span>
+            {% else %}—{% endif %}
+          </td>
+          <td class="tabular-nums"><span class="ltr-inline">{{ p.vpd_kpa|fa_number }} kPa</span></td>
+          <td class="tabular-nums">{{ p.irrigation.etc_mm|fa_number }} {% trans "mm/day" %}</td>
+          <td class="tabular-nums">
+            <strong class="ltr-inline">{{ p.irrigation.recommended_liters|fa_number }} L</strong>
+            <div style="font-size:0.76rem; color:var(--text-muted);">≈ {{ p.irrigation.recommended_minutes|fa_number }} {% trans "min" %}</div>
+          </td>
+          <td>
+            <span class="status-badge {% if p.disease.level == 'high' %}status-badge--danger{% elif p.disease.level == 'moderate' %}status-badge--warning{% else %}status-badge--success{% endif %}">
+              {{ p.disease.score|fa_number }}/100 · {{ p.disease.label }}
+            </span>
+          </td>
+          <td class="tabular-nums">
+            {% if p.soil_ec_ds_m is not None or p.soil_ph is not None %}
+              <span class="status-badge {% if p.chemistry.healthy %}status-badge--success{% else %}status-badge--warning{% endif %} ltr-inline">
+                EC {{ p.soil_ec_ds_m|default:"—"|fa_number }} · pH {{ p.soil_ph|default:"—"|fa_number }}
+              </span>
+            {% else %}—{% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="empty-state">
+    <div class="empty-state-title">{% trans "No land parcels registered" %}</div>
+    <p class="empty-state-text">{% trans "Add orchard blocks in Registers & Tables to compute per-parcel ETc and irrigation recommendations." %}</p>
+  </div>
+  {% endif %}
+</section>
+
+<!-- Field Devices + Automation Rules -->
+<section class="settings-grid">
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Connected Field Devices" %}</h2>
+        <p class="panel-subtitle">{% trans "Authenticated via SHA-256 X-Device-Key (HTTP, MQTT, LoRaWAN)" %}</p>
+      </div>
+      <span class="status-badge status-badge--info">{{ devices|length|fa_number }}</span>
+    </div>
+    {% if devices %}
+    <div class="table-scroll">
+      <table class="classic-table">
+        <thead>
+          <tr>
+            <th>{% trans "Device Name" %}</th>
+            <th>{% trans "Type & Protocol" %}</th>
+            <th>{% trans "Battery / Signal" %}</th>
+            {% if farm_membership.can_manage_operations %}<th>{% trans "Actions" %}</th>{% endif %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for d in devices %}
+          <tr>
+            <td>
+              <div style="font-weight:700;">{{ d.name }}</div>
+              <div class="ltr-inline" style="font-size:0.75rem; color:var(--text-muted);">{{ d.device_eui }} · {{ d.key_prefix }}…</div>
+            </td>
+            <td>
+              <div style="margin-bottom:0.25rem;">{{ d.get_device_type_display }}</div>
+              <span class="status-badge status-badge--info">{{ d.get_protocol_display }}</span>
+            </td>
+            <td class="tabular-nums">
+              {% if d.battery_pct is not None %}{{ d.battery_pct|fa_number }}%{% else %}—{% endif %}
+              {% if d.signal_rssi is not None %}
+              <div class="ltr-inline" style="font-size:0.75rem; color:var(--text-muted);">{{ d.signal_rssi }} dBm</div>
+              {% endif %}
+            </td>
+            {% if farm_membership.can_manage_operations %}
+            <td>
+              <form method="post" action="{% url 'iot:device-delete' d.pk %}" onsubmit="return confirm('{% trans "Remove this IoT device?" %}');">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-sm btn-danger-ghost">{% trans "Delete" %}</button>
+              </form>
+            </td>
+            {% endif %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="empty-state">
+      <div class="empty-state-title">{% trans "No IoT devices registered yet" %}</div>
+      <p class="empty-state-text">{% trans "Click 'Simulate Live Telemetry' to bootstrap digital-twin sensors, or provision a physical ESP32/LoRaWAN node." %}</p>
+    </div>
+    {% endif %}
+  </article>
+
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Safety-Guarded Automation Rules" %}</h2>
+        <p class="panel-subtitle">{% trans "Threshold triggers with cooldown & frost-lock protection" %}</p>
+      </div>
+      <span class="status-badge status-badge--info">{{ rules|length|fa_number }}</span>
+    </div>
+    {% if rules %}
+    <div class="table-scroll">
+      <table class="classic-table">
+        <thead>
+          <tr>
+            <th>{% trans "Rule Name" %}</th>
+            <th>{% trans "Trigger Condition" %}</th>
+            <th>{% trans "Automated Action" %}</th>
+            {% if farm_membership.can_manage_operations %}<th>{% trans "Status" %}</th>{% endif %}
+          </tr>
+        </thead>
+        <tbody>
+          {% for r in rules %}
+          <tr>
+            <td style="font-weight:700;">{{ r.name }}</td>
+            <td class="tabular-nums">{{ r.get_metric_display }} {{ r.get_operator_display }} <strong>{{ r.threshold|fa_number }}</strong></td>
+            <td>{{ r.get_action_type_display }}</td>
+            {% if farm_membership.can_manage_operations %}
+            <td>
+              <form method="post" action="{% url 'iot:rule-toggle' r.pk %}">
+                {% csrf_token %}
+                <button type="submit" class="btn btn-sm {% if r.is_enabled %}btn-outline{% else %}btn-ghost{% endif %}">
+                  {% if r.is_enabled %}{% trans "Enabled" %}{% else %}{% trans "Paused" %}{% endif %}
+                </button>
+              </form>
+            </td>
+            {% endif %}
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="empty-state">
+      <div class="empty-state-title">{% trans "No automation rules configured" %}</div>
+      <p class="empty-state-text">{% trans "Create threshold rules to alert operators or propose irrigation actions automatically." %}</p>
+    </div>
+    {% endif %}
+  </article>
+</section>
+
+{% if farm_membership.can_manage_operations %}
+<!-- Provision Device Modal -->
+<div class="estate-modal" id="deviceModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="deviceModalTitle">
+  <div class="estate-modal-backdrop" data-modal-close></div>
+  <div class="estate-modal-card">
+    <div class="estate-modal-header">
+      <h2 class="panel-title" id="deviceModalTitle">{% trans "Provision New IoT Device" %}</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-modal-close aria-label="{% trans 'Close' %}">×</button>
+    </div>
+    <form method="post" action="{% url 'iot:device-create' %}">
+      {% csrf_token %}
+      <div class="estate-modal-body">
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Device Name" %}</label>{{ device_form.name }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Hardware ID / EUI" %}</label>{{ device_form.device_eui }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Device Type" %}</label>{{ device_form.device_type }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Connectivity Protocol" %}</label>{{ device_form.protocol }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Land Parcel" %}</label>{{ device_form.parcel }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Firmware" %}</label>{{ device_form.firmware_version }}</div>
+        </div>
+      </div>
+      <div class="estate-modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" data-modal-close>{% trans "Cancel" %}</button>
+        <button type="submit" class="btn btn-primary btn-sm">{% trans "Provision & Issue Key" %}</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Automation Rule Modal -->
+<div class="estate-modal" id="ruleModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="ruleModalTitle">
+  <div class="estate-modal-backdrop" data-modal-close></div>
+  <div class="estate-modal-card">
+    <div class="estate-modal-header">
+      <h2 class="panel-title" id="ruleModalTitle">{% trans "Create Automation Rule" %}</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-modal-close aria-label="{% trans 'Close' %}">×</button>
+    </div>
+    <form method="post" action="{% url 'iot:rule-create' %}">
+      {% csrf_token %}
+      <div class="estate-modal-body">
+        <div class="form-group"><label class="form-label">{% trans "Rule Name" %}</label>{{ rule_form.name }}</div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Telemetry Metric" %}</label>{{ rule_form.metric }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Condition" %}</label>{{ rule_form.operator }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Threshold Value" %}</label>{{ rule_form.threshold }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Automated Action" %}</label>{{ rule_form.action_type }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Target Parcel" %}</label>{{ rule_form.parcel }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Target Actuator Device" %}</label>{{ rule_form.target_device }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Irrigation Duration (min)" %}</label>{{ rule_form.duration_minutes }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Cooldown (min)" %}</label>{{ rule_form.cooldown_minutes }}</div>
+        </div>
+      </div>
+      <div class="estate-modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" data-modal-close>{% trans "Cancel" %}</button>
+        <button type="submit" class="btn btn-primary btn-sm">{% trans "Save Rule" %}</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Manual Actuator Command Modal -->
+<div class="estate-modal" id="commandModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="commandModalTitle">
+  <div class="estate-modal-backdrop" data-modal-close></div>
+  <div class="estate-modal-card">
+    <div class="estate-modal-header">
+      <h2 class="panel-title" id="commandModalTitle">{% trans "Manual Irrigation / Valve Command" %}</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-modal-close aria-label="{% trans 'Close' %}">×</button>
+    </div>
+    <form method="post" action="{% url 'iot:command-issue' %}">
+      {% csrf_token %}
+      <div class="estate-modal-body">
+        <div class="form-group"><label class="form-label">{% trans "Target Actuator Device" %}</label>{{ command_form.device }}</div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Command" %}</label>{{ command_form.command_type }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Duration (min)" %}</label>{{ command_form.duration_minutes }}</div>
+        </div>
+        <div class="form-group" style="margin-bottom:0;"><label class="form-label">{% trans "Notes" %}</label>{{ command_form.notes }}</div>
+      </div>
+      <div class="estate-modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" data-modal-close>{% trans "Cancel" %}</button>
+        <button type="submit" class="btn btn-primary btn-sm">{% trans "Queue Command" %}</button>
+      </div>
+    </form>
+  </div>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script>
+(function () {
+  var canvas = document.getElementById('iotTelemetryChart');
+  if (!canvas || typeof Chart === 'undefined') return;
+  var data = {{ chart_data_json|safe }};
+  var rootStyle = getComputedStyle(document.documentElement);
+  var fontFamily = (rootStyle.getPropertyValue('--font-sans') || 'sans-serif').trim();
+  var textMuted = (rootStyle.getPropertyValue('--text-muted') || '#7a887f').trim();
+  var gridColor = (rootStyle.getPropertyValue('--border-hairline') || 'rgba(24,36,30,0.08)').trim();
+
+  new Chart(canvas, {
+    type: 'line',
+    data: {
+      labels: data.labels.length ? data.labels : ['—'],
+      datasets: [
+        {
+          label: data.moisture_label,
+          data: data.moisture.length ? data.moisture : [0],
+          borderColor: '#1e4736',
+          backgroundColor: 'rgba(30, 71, 54, 0.12)',
+          fill: true,
+          tension: 0.35,
+          borderWidth: 2.2,
+          pointRadius: 3.5,
+          yAxisID: 'y'
+        },
+        {
+          label: data.vpd_label,
+          data: data.vpd.length ? data.vpd : [0],
+          borderColor: '#b58a3e',
+          backgroundColor: 'rgba(181, 138, 62, 0.08)',
+          borderDash: [5, 4],
+          tension: 0.35,
+          borderWidth: 2,
+          pointRadius: 3,
+          yAxisID: 'y1'
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      interaction: { mode: 'index', intersect: false },
+      plugins: {
+        legend: {
+          labels: { color: textMuted, font: { family: fontFamily, size: 12 } }
+        }
+      },
+      scales: {
+        x: {
+          ticks: { color: textMuted, font: { family: fontFamily, size: 11 } },
+          grid: { display: false }
+        },
+        y: {
+          position: 'left',
+          min: 0,
+          max: 100,
+          ticks: { color: textMuted, font: { family: fontFamily, size: 11 } },
+          grid: { color: gridColor }
+        },
+        y1: {
+          position: 'right',
+          min: 0,
+          suggestedMax: 3,
+          ticks: { color: '#b58a3e', font: { family: fontFamily, size: 11 } },
+          grid: { drawOnChartArea: false }
+        }
+      }
+    }
+  });
+})();
+</script>
+{% endblock %}

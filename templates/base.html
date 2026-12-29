@@ -12,7 +12,7 @@
   <title>{% block title %}{% trans 'Orchard Management' %}{% endblock %} — {{ active_farm.name|default:_("Classic Orchard") }}</title>
 
   {% include 'partials/i18n_fonts.html' %}
-  <link rel="stylesheet" href="{% static 'css/classic-orchard.css' %}">
+  <link rel="stylesheet" href="{% static 'css/classic-orchard.css' %}?v=2.2">
   {% block extra_head %}{% endblock %}
 </head>
 
@@ -86,6 +86,25 @@
               <span>{% trans "Alerts & Reminders" %}</span>
               {% if unread_alerts_count %}
               <span class="nav-badge">{{ unread_alerts_count }}</span>
+              {% endif %}
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-section-label">{% trans "Smart Ag & AI" %}</div>
+        <ul class="nav-list">
+          <li>
+            <a id="nav-iot" href="{% url 'iot:hub' %}" class="nav-link {% if request.resolver_match.app_name == 'iot' %}is-active{% endif %}">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+              <span>{% trans "IoT & Precision Ag" %}</span>
+            </a>
+          </li>
+          <li>
+            <a id="nav-copilot" href="{% url 'agent:copilot' %}" class="nav-link {% if request.resolver_match.app_name == 'agent' %}is-active{% endif %}">
+              <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4Z"/><path d="M9 14h.01"/><path d="M15 14h.01"/><path d="M10 17h4"/></svg>
+              <span>{% trans "AI Agronomy Copilot" %}</span>
+              {% if pending_proposals_count %}
+              <span class="nav-badge">{{ pending_proposals_count }}</span>
               {% endif %}
             </a>
           </li>
