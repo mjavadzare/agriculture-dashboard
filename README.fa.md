@@ -1,0 +1,45 @@
+# باغستان کلاسیک — سامانه تجاری و چندمستاجری مدیریت باغداری
+
+[English README](README.md) · **فارسی**
+
+**باغستان کلاسیک (Classic Orchard)** یک سامانه تجاری، چندمستاجری و مدرن مدیریت باغداری بر پایه‌ی **Django 5.2 LTS** و **Django Ninja (OpenAPI 3.1)** است که با طراحی اصیل کلاسیک دوجهته (`RTL`/`LTR`)، فونت‌های نرم متن‌باز (SIL OFL 1.1)، دفتر کل مالی دقیق و پشتیبانی کامل از ۹ زبان دنیا ساخته شده است.
+
+## ویژگی‌های کلیدی
+- **چندمستاجری و کنترل دسترسی (Multi-Tenancy & RBAC):** پشتیبانی از چندین فضای باغ مستقل (`Farm`) با نقش‌های مالک (`Owner`)، مدیر اجرایی (`Manager`)، کارشناس کشاورزی (`Agronomist`)، حسابدار (`Accountant`) و کارگر (`Worker`) همراه با ایزوله‌سازی کامل داده‌ها.
+- **مدل دامنه‌ی واقعی کشاورزی:** مدیریت قطعات زمین (`Parcel`)، نیروی کار (`Worker`)، عملیات و پروژه‌ها (`Project`)، محصولات (`Product`)، انبار ابزارآلات (`Tools`)، هشدارها (`OrchardAlert`) و وقایع‌نگار ممیزی (`ActivityLog`).
+- **دفتر کل مالی دقیق:** محاسبات عددی دقیق با `DecimalField`، تراکنش‌های اتمی درآمد و هزینه با تراز خودکار موجودی حساب‌ها، نگهداری امن شماره‌کارت‌ها به‌صورت ماسک‌شده (`•••• •••• •••• 7852`)، پشتیبانی از چند ارز (`IRT`، `IRR`، `USD`، `EUR`) و خروجی CSV سازگار با Excel.
+- **رصدخانه اقلیمی باغ:** دریافت کش‌شده‌ی هواشناسی بر اساس مختصات هر باغ (همراه با حالت جایگزین آفلاین)، محاسبه درجه-روز رشد روزانه (`GDD`)، وضعیت ریسک سرمازدگی و توصیه هوشمند پنجره سم‌پاشی بر اساس سرعت باد.
+- **لایه REST API استاندارد (`/api/v1/*`):** احراز هویت با توکن‌های هش‌شده `Bearer APIToken` و نشست کاربر، هدر `X-Farm-ID` برای انتخاب باغ و مستندات تعاملی Swagger در `/api/docs`.
+- **پشتیبانی کامل از ۹ زبان و تایپوگرافی نرم متن‌باز:** فارسی (`fa`)، انگلیسی (`en`)، عربی (`ar`)، آلمانی (`de`)، فرانسوی (`fr`)، هلندی (`nl`)، چینی ساده‌شده (`zh-hans`)، ژاپنی (`ja`) و کره‌ای (`ko`) با فونت محلی **میخک (`Mikhak VF`)** بدون وابستگی به CDN برای فارسی و عربی.
+
+## اجرای سریع در محیط توسعه
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements-dev.txt
+cp .env.example .env
+python manage.py migrate
+python manage.py compilemessages
+python manage.py createsuperuser
+python manage.py runserver
+```
+
+## اجرای با Docker Compose (PostgreSQL 16 + Redis 7)
+```bash
+cp .env.example .env
+docker compose up --build
+```
+
+## اجرای تست‌های خودکار
+```bash
+pytest -v
+python manage.py check
+python manage.py makemigrations --check --dry-run
+```
+
+## مستندات فنی کامل (انگلیسی)
+- [معماری سیستم و ماتریس دسترسی‌ها (docs/architecture.md)](docs/architecture.md)
+- [مرجع کامل REST API نسخه ۱ (docs/api.md)](docs/api.md)
+- [راهنمای استقرار تجاری و Docker (docs/deployment.md)](docs/deployment.md)
+- [راهنمای ۹ زبان و تایپوگرافی (docs/i18n.md)](docs/i18n.md)
+- [راهنمای مشارکت (CONTRIBUTING.md)](CONTRIBUTING.md) و [سیاست امنیت (SECURITY.md)](SECURITY.md)

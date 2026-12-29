@@ -47,7 +47,10 @@ class OrchardBearerAuth(HttpBearer):
 api = NinjaAPI(
     title="Classic Orchard Commercial API",
     version="1.0.0",
-    description="مستندات رسمی REST API سامانه مدیریت باغداری (پشتیبانی کامل از چندمستاجری، RBAC و Bearer Auth).",
+    description=(
+        "Official OpenAPI 3.1 REST API for the Classic Orchard multi-tenant agricultural management platform. "
+        "Supports hashed Bearer API tokens, session auth, strict X-Farm-ID tenant isolation, and role-based access control (RBAC)."
+    ),
     urls_namespace="orchard_api_v1",
 )
 

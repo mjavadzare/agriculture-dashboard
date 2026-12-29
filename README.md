@@ -1,34 +1,157 @@
-# مدیریت باغداری — Classic Orchard SaaS
+# Classic Orchard — Multi-Tenant Agricultural & Orchard Management Platform
 
-سامانه تجاری، چندمستاجری و کلاسیک مدیریت باغداری بر پایه‌ی **Django 5.2 LTS** و **Django Ninja (OpenAPI 3.1)** با طراحی اصیل راست‌به‌چپ فارسی (پالت سبز سرو، طلایی کهنه و کاغذ عاجی).
+<p align="left">
+  <a href="https://github.com/mjavadzare/agriculture-dashboard/actions/workflows/ci.yml">
+    <img src="https://github.com/mjavadzare/agriculture-dashboard/actions/workflows/ci.yml/badge.svg" alt="Commercial CI" />
+  </a>
+  <img src="https://img.shields.io/badge/Django-5.2%20LTS-1e4736?logo=django&logoColor=white" alt="Django 5.2 LTS" />
+  <img src="https://img.shields.io/badge/Python-3.12-255770?logo=python&logoColor=white" alt="Python 3.12" />
+  <img src="https://img.shields.io/badge/API-OpenAPI%203.1%20(Django%20Ninja)-b58a3e" alt="OpenAPI 3.1" />
+  <img src="https://img.shields.io/badge/Languages-9%20(RTL%20%2B%20LTR%20%2B%20CJK)-152b22" alt="9 Languages" />
+  <img src="https://img.shields.io/badge/License-MIT-4f5e55" alt="MIT License" />
+</p>
 
-## ویژگی‌های کلیدی نسخه تجاری
-- **چندمستاجری و کنترل دسترسی (Multi-Tenancy & RBAC):** پشتیبانی از چندین فضای باغ مستقل (`Farm`) با نقش‌های مالک، مدیر اجرایی، کارشناس کشاورزی، حسابدار و کارگر (`FarmMembership`) و ایزوله‌سازی کامل داده‌ها.
-- **مدل دامنه‌ی واقعی کشاورزی:** مدیریت قطعات زمین (`Parcel`)، نیروی کار (`Worker`)، عملیات و پروژه‌ها (`Project`)، محصولات (`Product`)، انبار ابزارآلات (`Tools`)، هشدارها (`OrchardAlert`) و وقایع‌نگار ممیزی (`ActivityLog`).
-- **دفتر کل مالی دقیق:** محاسبات عددی دقیق با `DecimalField`، تراکنش‌های اتمی درآمد و هزینه با تراز خودکار موجودی حساب‌ها، نگهداری امن شماره‌کارت‌ها به‌صورت ماسک‌شده (`•••• •••• •••• 7852`) و خروجی Excel-friendly CSV.
-- **رصدخانه اقلیمی باغ:** دریافت کش‌شده‌ی هواشناسی بر اساس مختصات جغرافیایی هر باغ، محاسبه‌ی درجه-روز رشد روزانه (`GDD`)، وضعیت ریسک سرمازدگی و توصیه هوشمند پنجره‌ی سمپاشی بر اساس سرعت باد.
-- **لایه REST API استاندارد (آماده برای اپ موبایل و PWA):** اندپوینت‌های `/api/v1/*` با احراز هویت `Bearer APIToken`، هدر `X-Farm-ID` و مستندات تعاملی Swagger در `/api/docs`.
-- **امنیت استاندارد و استقرار Docker:** توکن‌های بازیابی رمز هش‌شده و یک‌بارمصرف، محافظت CSRF روی خروج از حساب، تنظیمات مجزای `dev`/`prod`، `Dockerfile` چندمرحله‌ای، `docker-compose.yml` (PostgreSQL 16 + Redis 7) و GitHub Actions CI.
-- **پشتیبانی کامل از ۹ زبان (i18n / BiDi):** قابل استفاده به زبان‌های فارسی (`fa`)، انگلیسی (`en`)، عربی (`ar`)، آلمانی (`de`)، فرانسوی (`fr`)، هلندی (`nl`)، چینی ساده‌شده (`zh-hans`)، ژاپنی (`ja`) و کره‌ای (`ko`) با تغییر خودکار چیدمان `RTL`/`LTR`، تایپوگرافی بومی هر خط، قالب‌بندی محلی اعداد و تاریخ و تغییر زبان آنی در تمامی صفحات.
+**English** · [فارسی (Persian README)](README.fa.md)
 
-## اجرای سریع در محیط توسعه
+**Classic Orchard** is a production-ready, multi-tenant agricultural and orchard management SaaS built on **Django 5.2 LTS** and **Django Ninja (OpenAPI 3.1)**. Inspired by the timeless serenity of classical botanical heritage design, it pairs a refined, bi-directional (RTL/LTR) user experience with strict tenant isolation, atomic decimal financial accounting, hyperlocal agro-meteorology, and a mobile-ready REST API.
+
+---
+
+## Key Capabilities
+
+- **Multi-Tenant Architecture & RBAC** — Operate multiple isolated orchard workspaces (`Farm`) with fine-grained role-based permissions (`Owner`, `Operations Manager`, `Agronomist`, `Accountant`, `Field Worker`) enforced across every web view and REST endpoint.
+- **Complete Agricultural Domain Model** — Manage land parcels & blocks (`Parcel`), skilled workforce (`Worker`), seasonal operations (`Project`), crop inventory & yield forecasts (`Product`), machinery (`Tools`), proactive alerts (`OrchardAlert`), and an immutable audit chronicle (`ActivityLog`).
+- **Precision Financial Ledger & PCI-Safe Cards** — Exact `DecimalField` accounting with `@transaction.atomic` income/expense entries that automatically balance linked bank accounts, PCI-masked card storage (`•••• •••• •••• 7852`), multi-currency support (`IRT`, `IRR`, `USD`, `EUR`), and UTF-8 Excel-friendly CSV exports.
+- **Hyperlocal Climate Observatory** — Spatially and language-cached OpenWeatherMap telemetry (with graceful offline fallback), daily Growing Degree Days (`GDD`, base 10 °C), overnight frost risk monitoring, and wind-speed safe spraying advisories (`< 15 km/h`).
+- **OpenAPI 3.1 REST API (`/api/v1/*`)** — Built with Django Ninja and Pydantic v2, supporting SHA-256 hashed Bearer tokens (`APIToken`), session authentication, `X-Farm-ID` tenant switching, and interactive Swagger docs at `/api/docs`.
+- **9-Language Internationalization & Soft SIL OFL Typography** — Full native localization across **9 languages** (`fa`, `en`, `ar`, `de`, `fr`, `nl`, `zh-hans`, `ja`, `ko`) with automatic RTL/LTR layout mirroring, locale-aware numerals/dates, and soft open-source SIL OFL 1.1 fonts (including self-hosted `Mikhak VF` for zero-CDN Persian/Arabic rendering).
+- **Hardened Security & Production Infra** — Duplicate-email-safe authentication backend, SHA-256 single-use expiring password reset tokens, CSRF-protected POST-only logout, WhiteNoise fingerprinted static assets, multi-stage `Dockerfile`, `docker-compose.yml` (PostgreSQL 16 + Redis 7), and GitHub Actions CI.
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart LR
+    Web["Web Browser (9 Languages · RTL/LTR)"] --> Django
+    Mobile["Mobile / IoT Client (Bearer + X-Farm-ID)"] --> API
+
+    subgraph Platform["Classic Orchard — Django 5.2 LTS Modular Monolith"]
+        Django["Django Views & BiDi Templates"] --> MW["ActiveFarmMiddleware & RBAC"]
+        API["Django Ninja OpenAPI 3.1 (/api/v1/*)"] --> MW
+        MW --> Services["Domain, Ledger & Agro-Climate Services"]
+        Services --> Models["Tenant-Scoped ORM Models"]
+    end
+
+    Models --> DB[("PostgreSQL 16 / SQLite")]
+    Services --> Cache[("Redis 7 Cache")]
+    Services --> Weather["OpenWeatherMap API (Optional)"]
+```
+
+See [docs/architecture.md](docs/architecture.md) for the complete ER diagram, tenant isolation invariants, and RBAC permission matrix.
+
+---
+
+## Supported Languages & Open-Source Typography
+
+Every font family in the platform is **100% open-source under the SIL Open Font License 1.1**:
+
+| Language | Code | Direction | Soft Open-Source Typography (SIL OFL 1.1) | Numerals & Calendar |
+| :--- | :---: | :---: | :--- | :--- |
+| **Persian** *(default)* | `fa` | `RTL` | **Mikhak VF** *(self-hosted local WOFF2, 66 KB)* | Persian digits + Jalali date |
+| **English** | `en` | `LTR` | **Fraunces (`SOFT=100`)** + **Nunito** | Standard Latin + Gregorian |
+| **Arabic** | `ar` | `RTL` | **Mikhak VF** *(self-hosted local WOFF2)* | Arabic-Indic digits + Arabic locale |
+| **German** | `de` | `LTR` | **Fraunces (`SOFT=100`)** + **Nunito** | European `.` thousands / `,` decimals |
+| **French** | `fr` | `LTR` | **Fraunces (`SOFT=100`)** + **Nunito** | International grouping + French locale |
+| **Dutch** | `nl` | `LTR` | **Fraunces (`SOFT=100`)** + **Nunito** | European `.` thousands / `,` decimals |
+| **Simplified Chinese** | `zh-hans` | `LTR` | **ZCOOL XiaoWei** + **Noto Sans SC** | Standard grouping + Chinese locale |
+| **Japanese** | `ja` | `LTR` | **Shippori Mincho** + **Zen Maru Gothic** | Standard grouping + Japanese locale |
+| **Korean** | `ko` | `LTR` | **Gowun Batang** + **Gowun Dodum** | Standard grouping + Korean locale |
+
+---
+
+## Quick Start
+
+### 1. Local Development (SQLite)
+
+**Prerequisites:** Python 3.12+ and GNU `gettext` (`sudo apt-get install gettext` on Debian/Ubuntu, or `brew install gettext` on macOS).
+
 ```bash
+git clone https://github.com/mjavadzare/agriculture-dashboard.git
+cd agriculture-dashboard
+
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev.txt
+
 cp .env.example .env
 python manage.py migrate
 python manage.py compilemessages
+python manage.py createsuperuser
 python manage.py runserver
 ```
 
-## اجرای با Docker Compose (PostgreSQL + Redis)
+- **Web Application:** `http://127.0.0.1:8000/`
+- **Interactive OpenAPI Docs (Swagger):** `http://127.0.0.1:8000/api/docs`
+- **Django Admin:** `http://127.0.0.1:8000/admin/`
+
+### 2. Docker Compose (PostgreSQL 16 + Redis 7 + Gunicorn)
+
 ```bash
 cp .env.example .env
+# Edit .env and set a strong SECRET_KEY and ALLOWED_HOSTS
 docker compose up --build
 ```
 
-## اجرای تست‌های خودکار
+The container automatically compiles gettext translations at build time, runs database migrations, collects WhiteNoise static assets, and launches Gunicorn on port `8000`.
+
+---
+
+## Running Tests & Quality Checks
+
 ```bash
-pytest
+# Run the full automated test suite (security, multi-tenancy, RBAC, ledger, API, 9-language i18n)
+pytest -v
+
+# Verify Django system checks and zero unmigrated model drift
+python manage.py check
+python manage.py makemigrations --check --dry-run
 ```
+
+---
+
+## Project Structure
+
+```text
+agriculture-dashboard/
+├── account/                # Hardened auth backend, hashed reset tokens, Bearer APIToken
+├── website/                # Multi-tenant models, service layer, CRUD views, Ninja API v1, tests
+├── mysite/                 # Core Django 5.2 settings, split dev/prod modules, URL routing
+├── templates/              # BiDi HTML templates, language switcher, CRUD modals, admin theme
+├── statics/                # Vanilla CSS design system, JS, bespoke artwork, self-hosted Mikhak VF
+├── locale/                 # Validated gettext .po catalogs for 8 non-English languages (578 strings each)
+├── docs/                   # Architecture, API reference, deployment runbook, i18n guide
+├── .github/workflows/      # Commercial CI pipeline (gettext, checks, migration drift, pytest)
+├── Dockerfile              # Multi-stage production container (non-root user)
+└── docker-compose.yml      # Full PostgreSQL 16 + Redis 7 + Django stack
+```
+
+---
+
+## Documentation
+
+| Document | Description |
+| :--- | :--- |
+| [docs/architecture.md](docs/architecture.md) | Multi-tenancy design, ER diagram, RBAC matrix, ledger atomicity & agro-climate model |
+| [docs/api.md](docs/api.md) | REST API v1 authentication, `X-Farm-ID` scoping, endpoints & `curl`/Python examples |
+| [docs/deployment.md](docs/deployment.md) | Environment variable reference, Docker/Gunicorn deployment & production security checklist |
+| [docs/i18n.md](docs/i18n.md) | 9-language localization workflow, adding new languages, BiDi CSS & SIL OFL font guide |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | Development workflow, coding standards, commit conventions & PR checklist |
+| [SECURITY.md](SECURITY.md) | Security architecture summary and responsible vulnerability disclosure policy |
+| [README.fa.md](README.fa.md) | مستندات و راهنمای شروع سریع به زبان فارسی |
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE). Bundled typography (`Mikhak VF`) is licensed under the [SIL Open Font License 1.1](statics/fonts/mikhak/OFL.txt).
