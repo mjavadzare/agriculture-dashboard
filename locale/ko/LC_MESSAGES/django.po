@@ -2,10 +2,10 @@
 # Copyright (C) 2026 Classic Orchard
 msgid ""
 msgstr ""
-"Project-Id-Version: Classic Orchard 2.0\n"
+"Project-Id-Version: Classic Orchard 2.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 18:55+0330\n"
-"PO-Revision-Date: 2026-12-29 18:30+0000\n"
+"POT-Creation-Date: 2026-12-29 19:10+0330\n"
+"PO-Revision-Date: 2026-12-29 19:15+0000\n"
 "Last-Translator: Classic Orchard i18n Team\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -85,18 +85,636 @@ msgstr "계정과 과수원 워크스페이스가 생성되었습니다. 로그�
 msgid "Please review and fix the errors in the registration form."
 msgstr "가입 양식의 오류를 확인하고 수정해 주세요."
 
-msgid ""
-"If an active account matches that identifier, a password reset link has been "
-"emailed."
-msgstr ""
-"해당 정보와 일치하는 활성 계정이 있는 경우 비밀번호 재설정 링크가 이메일로 발"
-"송되었습니다."
+msgid "If an active account matches that identifier, a password reset link has been emailed."
+msgstr "해당 정보와 일치하는 활성 계정이 있는 경우 비밀번호 재설정 링크가 이메일로 발송되었습니다."
 
 msgid "The password reset link is invalid or has expired."
 msgstr "비밀번호 재설정 링크가 유효하지 않거나 만료되었습니다."
 
 msgid "Your password has been updated. Please sign in with your new password."
 msgstr "비밀번호가 변경되었습니다. 새 비밀번호로 로그인해 주세요."
+
+msgid "Agentic AI Agronomy Copilot"
+msgstr "에이전틱 AI 영농 코파일럿"
+
+msgid "Interactive Copilot (HITL)"
+msgstr "대화형 코파일럿 (HITL)"
+
+msgid "Read-Only Agronomic Audit"
+msgstr "읽기 전용 농학 감사"
+
+msgid "Telemetry Watch Trigger"
+msgstr "텔레메트리 감시 트리거"
+
+msgid "Google Gemini (Tool Calling)"
+msgstr "Google Gemini (도구 호출)"
+
+msgid "OpenAI-Compatible / Ollama"
+msgstr "OpenAI 호환 / Ollama"
+
+msgid "Built-in Precision Agronomy Engine"
+msgstr "내장 정밀농업 추론 엔진"
+
+msgid "Running"
+msgstr "실행 중"
+
+msgid "Completed"
+msgstr "완료"
+
+msgid "Failed"
+msgstr "실패"
+
+msgid "Mission / Question"
+msgstr "미션 / 질문"
+
+msgid "Agent Mode"
+msgstr "에이전트 모드"
+
+msgid "Reasoning Engine"
+msgstr "추론 엔진"
+
+msgid "Confidence (%)"
+msgstr "신뢰도 (%)"
+
+msgid "Executive Synthesis"
+msgstr "종합 요약 보고"
+
+msgid "Tool Execution Trace"
+msgstr "도구 실행 추적"
+
+msgid "AI Agent Run"
+msgstr "AI 에이전트 실행"
+
+msgid "AI Agent Runs"
+msgstr "AI 에이전트 실행 기록"
+
+msgid "IoT Irrigation / Actuator Command"
+msgstr "IoT 관수 / 구동기 명령"
+
+msgid "Schedule Orchard Operation"
+msgstr "과수원 작업 일정 등록"
+
+msgid "Publish Orchard Alert"
+msgstr "과수원 경보 발행"
+
+msgid "Low Risk"
+msgstr "낮은 위험"
+
+msgid "Medium Risk"
+msgstr "중간 위험"
+
+msgid "High Risk"
+msgstr "높은 위험"
+
+msgid "Pending Approval"
+msgstr "승인 대기"
+
+msgid "Approved & Executed"
+msgstr "승인 및 실행됨"
+
+msgid "Rejected"
+msgstr "반려됨"
+
+msgid "Action Type"
+msgstr "작업 유형"
+
+msgid "Proposed Action"
+msgstr "제안된 작업"
+
+msgid "Agronomic Rationale"
+msgstr "농학적 근거"
+
+msgid "AI Action Proposal"
+msgstr "AI 작업 제안"
+
+msgid "AI Action Proposals"
+msgstr "AI 작업 제안 목록"
+
+msgid "Agronomic inspection completed."
+msgstr "농학 점검이 완료되었습니다."
+
+#, python-format
+msgid "Found %(count)s active IoT devices."
+msgstr "활성 IoT 장치 %(count)s대를 확인했습니다."
+
+#, python-format
+msgid "ET0=%(et0)s mm/day, VPD=%(vpd)s kPa, Peak Disease=%(dis)s/100, Frost=%(frost)s"
+msgstr "ET0=%(et0)s mm/일, VPD=%(vpd)s kPa, 최대 병해 지수=%(dis)s/100, 서리=%(frost)s"
+
+#, python-format
+msgid "Monthly Expense=%(exp)s, Net Balance=%(bal)s %(cur)s"
+msgstr "월간 지출=%(exp)s, 순잔액=%(bal)s %(cur)s"
+
+#, python-format
+msgid "%(ops)s open operations, %(workers)s workers ready."
+msgstr "진행 중 작업 %(ops)s건, 가용 인력 %(workers)s명."
+
+#, python-format
+msgid "Queued HITL Proposal #%(id)s (pending human approval)."
+msgstr "HITL 제안 #%(id)s 이(가) 승인 대기열에 등록되었습니다."
+
+#, python-format
+msgid "Precision Climate & Water Balance: Reference ET0 is %(et0)s mm/day, average canopy VPD is %(vpd)s kPa, daily GDD is %(gdd)s, and frost status is %(frost)s."
+msgstr "정밀 기상 및 수분 수지: 기준 증발산량 ET0는 %(et0)s mm/일, 평균 수관 VPD는 %(vpd)s kPa, 일별 GDD는 %(gdd)s, 서리 상태는 %(frost)s입니다."
+
+#, python-format
+msgid "Water Stress Detected on '%(parcel)s': Soil moisture is %(moist)s%% (deficit %(def)s%%). Recommended net irrigation: %(liters)s L (~%(mins)s min)."
+msgstr "'%(parcel)s' 구역에서 수분 스트레스 감지: 토양 수분 %(moist)s%% (부족분 %(def)s%%). 권장 순관수량: %(liters)s L (약 %(mins)s분)."
+
+#, python-format
+msgid "Open Drip Valve — %(parcel)s (%(mins)s min)"
+msgstr "점적 밸브 개방 — %(parcel)s (%(mins)s분)"
+
+#, python-format
+msgid "Soil moisture dropped to %(moist)s%% with ET0 %(et0)s mm/day and VPD %(vpd)s kPa. Opening '%(valve)s' replenishes root-zone deficit safely."
+msgstr "토양 수분이 %(moist)s%%까지 하락했습니다(ET0 %(et0)s mm/일, VPD %(vpd)s kPa). '%(valve)s' 밸브를 열어 근권부 수분 부족을 안전하게 보충합니다."
+
+#, python-format
+msgid "Schedule Irrigation — %(parcel)s"
+msgstr "관수 작업 예약 — %(parcel)s"
+
+#, python-format
+msgid "Precision Irrigation — %(parcel)s"
+msgstr "정밀 관수 — %(parcel)s"
+
+#, python-format
+msgid "Soil moisture on '%(parcel)s' is %(moist)s%%. No automated valve is linked; schedule manual irrigation crew."
+msgstr "'%(parcel)s' 구역의 토양 수분이 %(moist)s%%입니다. 연동된 자동 밸브가 없으므로 수동 관수 인력 배치를 권장합니다."
+
+#, python-format
+msgid "Fungal Pressure on '%(parcel)s': Risk index %(score)s/100 (leaf wetness %(lw)s%%, RH %(rh)s%%)."
+msgstr "'%(parcel)s' 구역의 진균 병해 압력: 위험 지수 %(score)s/100 (엽면 습윤 %(lw)s%%, 상대습도 %(rh)s%%)."
+
+#, python-format
+msgid "Preventive Fungicide Window — %(parcel)s"
+msgstr "예방 살균제 살포 시점 — %(parcel)s"
+
+#, python-format
+msgid "Canopy Protection Spray — %(parcel)s"
+msgstr "수관 보호 방제 — %(parcel)s"
+
+#, python-format
+msgid "Fungal risk reached %(score)s/100. Current wind is %(wind)s km/h (%(status)s)."
+msgstr "진균 위험 지수가 %(score)s/100에 도달했습니다. 현재 풍속은 %(wind)s km/h(%(status)s)입니다."
+
+msgid "safe spray window"
+msgstr "안전한 방제 조건"
+
+msgid "wait for calm morning wind"
+msgstr "바람이 잔잔한 아침 시간대 대기 권장"
+
+#, python-format
+msgid "Root-Zone Chemistry Attention on '%(parcel)s': EC=%(ec)s dS/m, pH=%(ph)s."
+msgstr "'%(parcel)s' 구역 근권 화학성 주의: EC=%(ec)s dS/m, pH=%(ph)s."
+
+msgid "Low IoT Sensor Battery Warning"
+msgstr "IoT 센서 배터리 부족 경고"
+
+#, python-format
+msgid "Replace or recharge battery soon on: %(names)s."
+msgstr "곧 배터리 교체 또는 충전이 필요한 노드: %(names)s."
+
+msgid "Prevent telemetry gaps during critical irrigation windows."
+msgstr "핵심 관수 시간대의 텔레메트리 누락을 방지합니다."
+
+#, python-format
+msgid " Monthly budget utilization is %(pct)s%%."
+msgstr " 월간 예산 집행률은 %(pct)s%%입니다."
+
+#, python-format
+msgid "Operations & Finances: %(ops)s open operations with %(workers)s available workers; net ledger balance is %(bal)s %(cur)s.%(budget)s"
+msgstr "작업 및 재무 현황: 진행 중 작업 %(ops)s건, 가용 인력 %(workers)s명, 순장부 잔액 %(bal)s %(cur)s.%(budget)s"
+
+msgid "Connect Field IoT Sensors for Automated Precision Irrigation"
+msgstr "현장 IoT 센서를 연결해 자동 정밀 관수 활성화"
+
+msgid "Provision a soil moisture probe or run the Digital Twin Simulator in the IoT Observatory to unlock real-time moisture-driven valve proposals."
+msgstr "IoT 관측소에서 토양 수분 프로브를 등록하거나 디지털 트윈 시뮬레이터를 실행하면 실시간 수분 기반 밸브 제어 제안을 받을 수 있습니다."
+
+msgid "No active IoT sensors were detected in this workspace yet."
+msgstr "이 워크스페이스에 아직 활성 IoT 센서가 등록되지 않았습니다."
+
+msgid "Run full precision agronomy, irrigation, and financial health inspection"
+msgstr "정밀농업·관수 계획·재무 건전성 종합 점검 실행"
+
+#, python-format
+msgid "AI Agronomy Agent completed inspection (%(steps)s tool calls)."
+msgstr "AI 영농 에이전트가 점검을 완료했습니다(도구 호출 %(steps)s회)."
+
+msgid "This proposal has already been reviewed."
+msgstr "이 제안은 이미 검토되었습니다."
+
+msgid "Target IoT valve/pump device was not found in this orchard."
+msgstr "이 과수원에서 대상 IoT 밸브/펌프 장치를 찾을 수 없습니다."
+
+#, python-format
+msgid "Actuator command #%(id)s queued on '%(device)s' for %(mins)s min."
+msgstr "구동기 명령 #%(id)s 이(가) '%(device)s'에 %(mins)s분간 대기열 등록되었습니다."
+
+#, python-format
+msgid "Approved AI-proposed operation '%(name)s'."
+msgstr "AI 제안 작업 '%(name)s'을(를) 승인했습니다."
+
+msgid "Scheduled operation '%(name)s' (#%(id)s)."
+msgstr "작업 '%(name)s' (#%(id)s) 일정이 등록되었습니다."
+
+#, python-format
+msgid "Published orchard alert #%(id)s."
+msgstr "과수원 경보 #%(id)s 이(가) 발행되었습니다."
+
+msgid "Rejected by operator."
+msgstr "운영자에 의해 반려되었습니다."
+
+msgid "Analyze soil moisture, VPD, and ET0 across all parcels and propose safe irrigation actions"
+msgstr "전체 구역의 토양 수분·VPD·ET0를 분석하고 안전한 관수 조치 제안"
+
+msgid "Assess canopy fungal disease pressure and check if wind allows preventive spraying"
+msgstr "수관 진균 병해 압력을 평가하고 풍속 기준 예방 방제 가능 여부 확인"
+
+msgid "Audit orchard finances, open field operations, and workforce readiness for this week"
+msgstr "이번 주 과수원 재무, 진행 중 현장 작업 및 인력 준비 상태 감사"
+
+#, python-format
+msgid "AI Agronomy Copilot finished %(steps)s tool checks and queued %(proposals)s proposal(s) for review."
+msgstr "AI 영농 코파일럿이 %(steps)s건의 도구 점검을 마치고 %(proposals)s건의 제안을 검토 대기열에 올렸습니다."
+
+msgid "AI Agent inspection encountered an issue. Please review the run log."
+msgstr "AI 에이전트 점검 중 문제가 발생했습니다. 실행 로그를 확인해 주세요."
+
+msgid "You do not have permission to approve and execute AI proposals."
+msgstr "AI 제안을 승인 및 실행할 권한이 없습니다."
+
+msgid "You do not have permission to reject AI proposals."
+msgstr "AI 제안을 반려할 권한이 없습니다."
+
+msgid "AI proposal '%(title)s' was rejected."
+msgstr "AI 제안 '%(title)s'이(가) 반려되었습니다."
+
+msgid "Low Fungal Risk"
+msgstr "병해 위험 낮음"
+
+msgid "High Fungal Pressure"
+msgstr "높은 병해 위험"
+
+msgid "Moderate Fungal Watch"
+msgstr "병해 주의 관찰"
+
+msgid "Balanced Root Zone"
+msgstr "근권 상태 양호"
+
+msgid "Nutrient / Salinity Attention"
+msgstr "양분·염류 농도 주의"
+
+msgid "IoT & Precision Agriculture"
+msgstr "IoT·정밀농업"
+
+msgid "Whole Orchard (No Specific Parcel)"
+msgstr "과수원 전체 (특정 구획 없음)"
+
+msgid "e.g. Soil Moisture Node — North Block"
+msgstr "예: 토양 수분 노드 — 북측 구역"
+
+msgid "e.g. SOIL-01-A1 or DevEUI"
+msgstr "예: SOIL-01-A1 또는 DevEUI"
+
+msgid "All Parcels"
+msgstr "전체 구역"
+
+msgid "Auto-Select Active Valve"
+msgstr "활성 밸브 자동 선택"
+
+msgid "Soil Moisture & EC/pH Probe"
+msgstr "토양 수분 및 EC/pH 프로브"
+
+msgid "Micro-Climate Weather Station"
+msgstr "미기상 관측 스테이션"
+
+msgid "Smart Irrigation Valve / Pump"
+msgstr "스마트 관수 밸브 / 펌프"
+
+msgid "Leaf Wetness & Canopy Sensor"
+msgstr "엽면 습윤 및 수관 센서"
+
+msgid "Water Flow & Pressure Meter"
+msgstr "유량 및 수압 계측기"
+
+msgid "HTTPS REST Webhook"
+msgstr "HTTPS REST 웹훅"
+
+msgid "MQTT Gateway Bridge"
+msgstr "MQTT 게이트웨이 브리지"
+
+msgid "LoRaWAN (TTN / ChirpStack)"
+msgstr "LoRaWAN (TTN / ChirpStack)"
+
+msgid "Virtual Digital Twin"
+msgstr "가상 디지털 트윈"
+
+msgid "Online"
+msgstr "온라인"
+
+msgid "Offline"
+msgstr "오프라인"
+
+msgid "Maintenance"
+msgstr "유지보수"
+
+msgid "Land Parcel"
+msgstr "토지 구획"
+
+msgid "Device Name"
+msgstr "장치 이름"
+
+msgid "Hardware ID / EUI"
+msgstr "하드웨어 ID / EUI"
+
+msgid "Device Type"
+msgstr "장치 유형"
+
+msgid "Connectivity Protocol"
+msgstr "통신 프로토콜"
+
+msgid "Status"
+msgstr "상태"
+
+msgid "Firmware"
+msgstr "펌웨어"
+
+msgid "Battery (%)"
+msgstr "배터리 (%)"
+
+msgid "Signal RSSI (dBm)"
+msgstr "신호 세기 RSSI (dBm)"
+
+msgid "Last Seen"
+msgstr "최근 수신"
+
+msgid "Active"
+msgstr "활성"
+
+msgid "IoT Device"
+msgstr "IoT 장치"
+
+msgid "IoT Devices"
+msgstr "IoT 장치 목록"
+
+msgid "Recorded At"
+msgstr "측정 시각"
+
+msgid "Soil Moisture (%)"
+msgstr "토양 수분 (%)"
+
+msgid "Soil Temp (°C)"
+msgstr "지온 (°C)"
+
+msgid "Air Temp (°C)"
+msgstr "기온 (°C)"
+
+msgid "Air Humidity (%)"
+msgstr "대기 습도 (%)"
+
+msgid "Soil EC (dS/m)"
+msgstr "토양 EC (dS/m)"
+
+msgid "Soil pH"
+msgstr "토양 pH"
+
+msgid "Leaf Wetness (%)"
+msgstr "엽면 습윤 (%)"
+
+msgid "Water Flow (L/min)"
+msgstr "유량 (L/분)"
+
+msgid "Sensor Reading"
+msgstr "센서 측정값"
+
+msgid "Sensor Readings"
+msgstr "센서 측정 기록"
+
+msgid "Air Temperature (°C)"
+msgstr "기온 (°C)"
+
+msgid "Soil Salinity EC (dS/m)"
+msgstr "토양 염분 EC (dS/m)"
+
+msgid "Less than (<)"
+msgstr "미만 (<)"
+
+msgid "Less than or equal (≤)"
+msgstr "이하 (≤)"
+
+msgid "Greater than (>)"
+msgstr "초과 (>)"
+
+msgid "Greater than or equal (≥)"
+msgstr "이상 (≥)"
+
+msgid "Create High-Priority Alert"
+msgstr "긴급 경보 생성"
+
+msgid "Queue Irrigation Valve Command"
+msgstr "관수 밸브 명령 대기열 등록"
+
+msgid "Propose Action for Human Approval"
+msgstr "운영자 승인용 작업 제안"
+
+msgid "Target Parcel"
+msgstr "대상 구역"
+
+msgid "Target Actuator Device"
+msgstr "대상 구동기 장치"
+
+msgid "Rule Name"
+msgstr "규칙 이름"
+
+msgid "Telemetry Metric"
+msgstr "감시 지표"
+
+msgid "Condition"
+msgstr "상태"
+
+msgid "Threshold Value"
+msgstr "임계값"
+
+msgid "Automated Action"
+msgstr "자동화 동작"
+
+msgid "Irrigation Duration (min)"
+msgstr "관수 시간 (분)"
+
+msgid "Cooldown (min)"
+msgstr "재실행 대기시간 (분)"
+
+msgid "Enabled"
+msgstr "활성"
+
+msgid "Automation Rule"
+msgstr "자동화 규칙"
+
+msgid "Automation Rules"
+msgstr "자동화 규칙 목록"
+
+msgid "Open Irrigation Valve"
+msgstr "관수 밸브 열기"
+
+msgid "Close Irrigation Valve"
+msgstr "관수 밸브 닫기"
+
+msgid "Start Pump"
+msgstr "펌프 가동"
+
+msgid "Stop Pump"
+msgstr "펌프 정지"
+
+msgid "Activate Canopy Mist Cooling"
+msgstr "수관 미세분무 냉각 가동"
+
+msgid "Pending Execution"
+msgstr "실행 대기"
+
+msgid "Dispatched to Device"
+msgstr "장치로 전송됨"
+
+msgid "Executed"
+msgstr "실행 완료"
+
+msgid "Cancelled"
+msgstr "취소됨"
+
+msgid "Manual Operator"
+msgstr "수동 운영자"
+
+msgid "AI Agent (Human Approved)"
+msgstr "AI 에이전트 (운영자 승인됨)"
+
+msgid "Command"
+msgstr "명령"
+
+msgid "Duration (min)"
+msgstr "지속 시간 (분)"
+
+msgid "Actuator Command"
+msgstr "구동기 명령"
+
+msgid "Actuator Commands"
+msgstr "구동기 명령 기록"
+
+#, python-format
+msgid "IoT Rule Triggered: %(rule)s"
+msgstr "IoT 규칙 발동: %(rule)s"
+
+#, python-format
+msgid "Device '%(device)s' reported %(metric)s = %(val)s (threshold %(op)s %(thr)s)."
+msgstr "장치 '%(device)s'에서 %(metric)s = %(val)s 보고됨 (임계 조건 %(op)s %(thr)s)."
+
+#, python-format
+msgid "Triggered by rule '%(rule)s' (%(val)s)"
+msgstr "규칙 '%(rule)s'에 의해 발동됨 (%(val)s)"
+
+#, python-format
+msgid "Automation rule '%(rule)s' queued irrigation on '%(device)s' (%(mins)s min)."
+msgstr "자동화 규칙 '%(rule)s'이(가) '%(device)s' 관수(%(mins)s분)를 대기열에 등록했습니다."
+
+#, python-format
+msgid "Automated Telemetry Watch: %(rule)s"
+msgstr "자동 텔레메트리 감시: %(rule)s"
+
+#, python-format
+msgid "Telemetry threshold breached on '%(device)s' (%(metric)s = %(val)s). Awaiting operator approval."
+msgstr "'%(device)s'에서 임계값 초과 감지 (%(metric)s = %(val)s). 운영자 승인을 대기 중입니다."
+
+#, python-format
+msgid "Approve Irrigation — %(rule)s"
+msgstr "관수 승인 — %(rule)s"
+
+#, python-format
+msgid "Sensor '%(device)s' measured %(metric)s at %(val)s. Recommended safe duration: %(mins)s min."
+msgstr "센서 '%(device)s' 측정값: %(metric)s = %(val)s. 권장 안전 관수 시간: %(mins)s분."
+
+#, python-format
+msgid "Issued '%(cmd)s' on '%(device)s' (%(mins)s min)."
+msgstr "'%(device)s'에 '%(cmd)s' 명령을 발행했습니다(%(mins)s분)."
+
+msgid "Canopy Temp (°C)"
+msgstr "수관 온도 (°C)"
+
+msgid "VPD (kPa)"
+msgstr "VPD (kPa)"
+
+msgid "Soil Moisture & EC Probe — Node A1"
+msgstr "토양 수분·EC 프로브 — 노드 A1"
+
+msgid "Canopy Micro-Climate & Leaf Station — B1"
+msgstr "수관 미기상·엽면 스테이션 — B1"
+
+msgid "Smart Drip Valve Controller — Main Line"
+msgstr "스마트 점적 밸브 제어기 — 주배관"
+
+msgid "Low Soil Moisture Drought Guard"
+msgstr "저토양수분 가뭄 보호 규칙"
+
+#, python-format
+msgid "Ingested %(count)s live IoT telemetry packets."
+msgstr "실시간 IoT 텔레메트리 패킷 %(count)s건을 수집했습니다."
+
+msgid "You do not have permission to provision IoT devices."
+msgstr "IoT 장치를 등록할 권한이 없습니다."
+
+msgid "A device with that Hardware ID / EUI already exists in this orchard."
+msgstr "해당 하드웨어 ID / EUI를 가진 장치가 이 과수원에 이미 등록되어 있습니다."
+
+#, python-format
+msgid "Provisioned IoT device '%(name)s'."
+msgstr "IoT 장치 '%(name)s'을(를) 등록했습니다."
+
+msgid "IoT device '%(name)s' provisioned. Copy its device key now as it will not be shown again."
+msgstr "IoT 장치 '%(name)s'이(가) 등록되었습니다. 장치 키는 다시 표시되지 않으므로 지금 복사해 두세요."
+
+msgid "Please check the IoT device details and try again."
+msgstr "IoT 장치 정보를 확인한 후 다시 시도해 주세요."
+
+msgid "You do not have permission to remove IoT devices."
+msgstr "IoT 장치를 삭제할 권한이 없습니다."
+
+#, python-format
+msgid "Removed IoT device '%(name)s'."
+msgstr "IoT 장치 '%(name)s'을(를) 삭제했습니다."
+
+msgid "IoT device '%(name)s' removed."
+msgstr "IoT 장치 '%(name)s'이(가) 삭제되었습니다."
+
+msgid "You do not have permission to manage automation rules."
+msgstr "자동화 규칙을 관리할 권한이 없습니다."
+
+#, python-format
+msgid "Created automation rule '%(name)s'."
+msgstr "자동화 규칙 '%(name)s'을(를) 생성했습니다."
+
+msgid "Automation rule '%(name)s' saved."
+msgstr "자동화 규칙 '%(name)s'이(가) 저장되었습니다."
+
+msgid "Please verify the automation rule parameters."
+msgstr "자동화 규칙 매개변수를 확인해 주세요."
+
+msgid "Automation rule '%(name)s' updated."
+msgstr "자동화 규칙 '%(name)s'이(가) 업데이트되었습니다."
+
+msgid "You do not have permission to control orchard actuators."
+msgstr "과수원 구동기를 제어할 권한이 없습니다."
+
+#, python-format
+msgid "Command '%(cmd)s' queued for '%(device)s'."
+msgstr "'%(device)s'에 대한 '%(cmd)s' 명령이 대기열에 등록되었습니다."
+
+msgid "Please select a valid valve/pump and duration."
+msgstr "유효한 밸브/펌프와 작동 시간을 선택해 주세요."
+
+msgid "You do not have permission to run telemetry simulation."
+msgstr "텔레메트리 시뮬레이션을 실행할 권한이 없습니다."
+
+#, python-format
+msgid "Digital twin ingested %(count)s live sensor readings."
+msgstr "디지털 트윈에서 실시간 센서 측정값 %(count)s건을 수집했습니다."
 
 msgid "Classic Orchard Administration"
 msgstr "클래식 과수원 관리 시스템"
@@ -120,8 +738,7 @@ msgid "Toggle light and dark theme"
 msgstr "라이트 및 다크 테마 전환"
 
 msgid "Enter your username or email to receive a secure single-use reset link."
-msgstr ""
-"안전한 일회용 재설정 링크를 받으려면 사용자명 또는 이메일을 입력하세요."
+msgstr "안전한 일회용 재설정 링크를 받으려면 사용자명 또는 이메일을 입력하세요."
 
 msgid "Send Reset Link"
 msgstr "재설정 링크 보내기"
@@ -150,12 +767,8 @@ msgstr "안전한 계정 복구"
 msgid "Protecting your estate data is our foremost priority."
 msgstr "농원 데이터 보호는 저희의 최우선 과제입니다."
 
-msgid ""
-"Reset tokens are cryptographically hashed, time-limited, and invalidated "
-"immediately after use."
-msgstr ""
-"재설정 토큰은 암호화 해시 처리되며 유효 시간이 제한되어 있고 사용 즉시 무효화"
-"됩니다."
+msgid "Reset tokens are cryptographically hashed, time-limited, and invalidated immediately after use."
+msgstr "재설정 토큰은 암호화 해시 처리되며 유효 시간이 제한되어 있고 사용 즉시 무효화됩니다."
 
 msgid "Sign in to Classic Orchard Management"
 msgstr "클래식 과수원 관리 로그인"
@@ -166,8 +779,7 @@ msgstr "대시보드로 돌아가기"
 msgid "Sign In to Estate Ledger"
 msgstr "농원 원장 로그인"
 
-msgid ""
-"Access your orchard operations, workforce, finances, and climate observatory."
+msgid "Access your orchard operations, workforce, finances, and climate observatory."
 msgstr "과수원 작업, 인력, 재무 및 기후 관측소에 접속하세요."
 
 msgid "Enter your username or email"
@@ -197,17 +809,11 @@ msgstr "노을빛이 비치는 산악 계단식 과수원"
 msgid "Classic Estate Ledger"
 msgstr "클래식 농원 원장"
 
-msgid ""
-"The timeless harmony of a Persian garden, captured in a precise modern "
-"ledger."
+msgid "The timeless harmony of a Persian garden, captured in a precise modern ledger."
 msgstr "페르시아 정원의 변치 않는 조화를 정밀한 현대적 원장에 담아냈습니다."
 
-msgid ""
-"Manage parcels, workforce, seasonal harvests, financial accounts, and "
-"hyperlocal climate in one serene workspace."
-msgstr ""
-"구획, 작업 인력, 계절 수확, 재무 계좌, 초지역 기후를 하나의 차분한 워크스페이"
-"스에서 통합 관리하세요."
+msgid "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace."
+msgstr "구획, 작업 인력, 계절 수확, 재무 계좌, 초지역 기후를 하나의 차분한 워크스페이스에서 통합 관리하세요."
 
 msgid "Choose a new password for your Classic Orchard account"
 msgstr "클래식 과수원 계정의 새 비밀번호 설정"
@@ -245,8 +851,7 @@ msgstr "회원가입"
 msgid "Create Account"
 msgstr "계정 만들기"
 
-msgid ""
-"Enter your details to automatically provision your private orchard workspace."
+msgid "Enter your details to automatically provision your private orchard workspace."
 msgstr "정보를 입력하시면 전용 과수원 워크스페이스가 자동으로 구성됩니다."
 
 msgid "Orchard / Farm Name (optional)"
@@ -270,19 +875,111 @@ msgstr "고대 페르시아 석조 파빌리온과 수경지"
 msgid "Every abundant harvest begins with disciplined stewardship and clarity."
 msgstr "모든 풍요로운 수확은 체계적인 관리와 명료함에서 시작됩니다."
 
-msgid ""
-"A calm, timeless commercial platform built for orchard owners and modern "
-"agricultural teams worldwide."
-msgstr ""
-"전 세계 과수원 소유주와 현대 농업 팀을 위해 설계된 차분하고 품격 있는 상업용 "
-"플랫폼입니다."
+msgid "A calm, timeless commercial platform built for orchard owners and modern agricultural teams worldwide."
+msgstr "전 세계 과수원 소유주와 현대 농업 팀을 위해 설계된 차분하고 품격 있는 상업용 플랫폼입니다."
 
-msgid ""
-"Classic multi-tenant orchard management platform for operations, workforce, "
-"finances, and climate."
-msgstr ""
-"작업, 인력, 재무, 기후를 통합 관리하는 클래식 멀티테넌트 과수원 관리 플랫폼입"
-"니다."
+msgid "AI Agronomy Copilot"
+msgstr "AI 영농 코파일럿"
+
+#, python-format
+msgid "%(farm)s — Agentic AI Copilot"
+msgstr "%(farm)s — AI 영농 코파일럿"
+
+msgid "Autonomous multi-step Agentic AI Agronomy Copilot with real IoT/FAO-56 tool calling and Human-in-the-Loop approvals."
+msgstr "실제 IoT/FAO-56 도구 호출과 Human-in-the-Loop 승인을 갖춘 자율 다단계 AI 영농 코파일럿."
+
+msgid "Agentic AI · Perception · Tool Calling · Human-in-the-Loop"
+msgstr "에이전틱 AI · 센싱 · 도구 호출 · HITL 승인"
+
+msgid "AI Agronomy Copilot & Action Queue"
+msgstr "AI 영농 코파일럿 및 작업 대기열"
+
+msgid "Autonomous orchard intelligence that inspects live IoT sensors, FAO-56 water balance, disease pressure, and finances — proposing safe actions for your one-click approval."
+msgstr "실시간 IoT 센서, FAO-56 수분 수지, 병해 압력, 재무 현황을 자율 점검하고 원클릭 승인으로 실행할 수 있는 안전한 조치를 제안합니다."
+
+msgid "IoT Observatory"
+msgstr "IoT 관측소"
+
+msgid "Launch Agentic Agronomy Inspection"
+msgstr "에이전틱 영농 점검 시작"
+
+msgid "Ask a complex operational question or launch a full multi-tool orchard patrol"
+msgstr "복합 영농 질문을 입력하거나 다중 도구 기반 과수원 종합 순찰을 실행하세요"
+
+msgid "HITL Safe Mode"
+msgstr "HITL 안전 모드"
+
+msgid "e.g. Inspect soil moisture, VPD, disease risk, and propose today’s irrigation plan..."
+msgstr "예: 토양 수분, VPD, 병해 위험을 점검하고 오늘의 관수 계획을 제안해 줘..."
+
+msgid "Run AI Inspection"
+msgstr "AI 점검 실행"
+
+msgid "Quick Missions:"
+msgstr "빠른 미션:"
+
+msgid "Pending Human-in-the-Loop Approvals"
+msgstr "승인 대기 중인 HITL 제안"
+
+msgid "No irrigation valve or field operation is executed until an authorized operator approves it"
+msgstr "권한 있는 운영자가 승인하기 전까지 관수 밸브나 현장 작업은 실행되지 않습니다"
+
+msgid "pending"
+msgstr "건 대기"
+
+msgid "Approve & Execute"
+msgstr "승인 및 실행"
+
+msgid "Reject"
+msgstr "반려"
+
+msgid "Requires Owner, Manager, or Agronomist role to approve."
+msgstr "승인하려면 소유자, 관리자 또는 농학자 권한이 필요합니다."
+
+msgid "No pending AI proposals"
+msgstr "승인 대기 중인 AI 제안이 없습니다"
+
+msgid "Run an AI Agronomy Inspection above to analyze sensors, climate, and finances and generate actionable proposals."
+msgstr "위에서 AI 영농 점검을 실행하면 센서·기상·재무를 분석해 실행 가능한 제안을 생성합니다."
+
+msgid "Latest Executive Synthesis"
+msgstr "최신 종합 요약 보고"
+
+msgid "Confidence"
+msgstr "신뢰도"
+
+msgid "No AI inspections recorded yet"
+msgstr "기록된 AI 점검이 아직 없습니다"
+
+msgid "Click a quick mission above to run your first multi-tool orchard inspection."
+msgstr "위의 빠른 미션을 클릭해 첫 다중 도구 과수원 점검을 시작하세요."
+
+msgid "Agentic ReAct Tool Execution Trace"
+msgstr "ReAct 도구 실행 추적"
+
+msgid "Transparent audit log of every tool invoked by the AI Agent"
+msgstr "AI 에이전트가 호출한 모든 도구의 투명한 감사 로그"
+
+msgid "steps"
+msgstr "단계"
+
+msgid "No tool trace yet"
+msgstr "도구 실행 기록이 아직 없습니다"
+
+msgid "Every sensor lookup, FAO-56 calculation, and proposal call is logged here step-by-step."
+msgstr "모든 센서 조회, FAO-56 계산, 제안 호출 내역이 단계별로 기록됩니다."
+
+msgid "Human-in-the-Loop Decision Audit"
+msgstr "HITL 의사결정 감사 로그"
+
+msgid "Approved, executed, and rejected AI recommendations"
+msgstr "승인·실행 및 반려된 AI 권장 조치 내역"
+
+msgid "Execution Outcome"
+msgstr "실행 결과"
+
+msgid "Classic multi-tenant orchard management platform for operations, workforce, finances, and climate."
+msgstr "작업, 인력, 재무, 기후를 통합 관리하는 클래식 멀티테넌트 과수원 관리 플랫폼입니다."
 
 msgid "Classic Orchard"
 msgstr "클래식 과수원"
@@ -316,6 +1013,12 @@ msgstr "기후 관측소"
 
 msgid "Alerts & Reminders"
 msgstr "알림 및 리마인더"
+
+msgid "Smart Ag & AI"
+msgstr "스마트농업 · AI"
+
+msgid "IoT & Precision Ag"
+msgstr "IoT·정밀농업"
 
 msgid "Management & API"
 msgstr "관리 및 API"
@@ -357,11 +1060,8 @@ msgstr "농장 설정"
 msgid "%(farm)s Finances"
 msgstr "%(farm)s 재무"
 
-msgid ""
-"Manage masked bank accounts, budgets, and live orchard income and expense "
-"ledger."
-msgstr ""
-"마스킹 처리된 은행 계좌, 예산 및 실시간 과수원 수입·지출 원장을 관리하세요."
+msgid "Manage masked bank accounts, budgets, and live orchard income and expense ledger."
+msgstr "마스킹 처리된 은행 계좌, 예산 및 실시간 과수원 수입·지출 원장을 관리하세요."
 
 msgid "Treasury & Accounting"
 msgstr "자금 및 회계"
@@ -369,10 +1069,8 @@ msgstr "자금 및 회계"
 msgid "Billing, Accounts & Financial Ledger"
 msgstr "정산, 계좌 및 재무 원장"
 
-msgid ""
-"Log harvest revenue and orchard expenses with atomic account balance updates."
-msgstr ""
-"수확 수익과 과수원 지출을 기록하면 계좌 잔액이 즉시 정확하게 반영됩니다."
+msgid "Log harvest revenue and orchard expenses with atomic account balance updates."
+msgstr "수확 수익과 과수원 지출을 기록하면 계좌 잔액이 즉시 정확하게 반영됩니다."
 
 msgid "Export CSV"
 msgstr "CSV 내보내기"
@@ -510,11 +1208,8 @@ msgstr "내역 기록"
 msgid "%(farm)s Overview"
 msgstr "%(farm)s 개요"
 
-msgid ""
-"Live commercial overview of orchard finances, workforce, operations, and "
-"activity chronicle."
-msgstr ""
-"과수원 재무, 작업 인력, 현장 작업 및 활동 연대기의 실시간 운영 개요입니다."
+msgid "Live commercial overview of orchard finances, workforce, operations, and activity chronicle."
+msgstr "과수원 재무, 작업 인력, 현장 작업 및 활동 연대기의 실시간 운영 개요입니다."
 
 msgid "ha"
 msgstr "ha"
@@ -524,12 +1219,8 @@ msgid "Welcome, %(user)s"
 msgstr "환영합니다, %(user)s 님"
 
 #, python-format
-msgid ""
-"Live summary of financial balance, workforce readiness, operations, and "
-"recent chronicle for %(farm)s."
-msgstr ""
-"%(farm)s의 재무 잔액, 작업 인력 현황, 현장 작업 및 최근 연대기 실시간 요약입"
-"니다."
+msgid "Live summary of financial balance, workforce readiness, operations, and recent chronicle for %(farm)s."
+msgstr "%(farm)s의 재무 잔액, 작업 인력 현황, 현장 작업 및 최근 연대기 실시간 요약입니다."
 
 msgid "New Operation"
 msgstr "새 작업"
@@ -558,9 +1249,6 @@ msgstr "명 현장 투입 가능"
 #, python-format
 msgid "Total registered: %(count)s"
 msgstr "총 등록 인원: %(count)s명"
-
-msgid "Active"
-msgstr "활성"
 
 msgid "Completed Operations"
 msgstr "완료된 작업"
@@ -652,9 +1340,6 @@ msgstr "시간"
 msgid "Unassigned"
 msgstr "미배정"
 
-msgid "Completed"
-msgstr "완료"
-
 msgid "In Progress"
 msgstr "진행 중"
 
@@ -664,12 +1349,8 @@ msgstr "이 작업을 삭제하시겠습니까?"
 msgid "No operations logged yet"
 msgstr "아직 기록된 작업이 없습니다"
 
-msgid ""
-"Click 'New Operation' to schedule seasonal orchard work such as pruning, "
-"spraying, irrigation, or harvest."
-msgstr ""
-"'새 작업'을 클릭하여 전정, 방제(약제 살포), 관수, 수확 등 계절별 과수원 작업"
-"을 예약하세요."
+msgid "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest."
+msgstr "'새 작업'을 클릭하여 전정, 방제(약제 살포), 관수, 수확 등 계절별 과수원 작업을 예약하세요."
 
 msgid "Live Orchard Chronicle"
 msgstr "실시간 과수원 연대기"
@@ -684,9 +1365,7 @@ msgstr "%(ago)s 전"
 msgid "No activity recorded yet"
 msgstr "아직 기록된 활동이 없습니다"
 
-msgid ""
-"Every operation or financial transaction will automatically appear in this "
-"live chronicle."
+msgid "Every operation or financial transaction will automatically appear in this live chronicle."
 msgstr "모든 작업 및 재무 거래가 이 실시간 연대기에 자동으로 기록됩니다."
 
 msgid "Create New Operation"
@@ -697,9 +1376,6 @@ msgstr "닫기"
 
 msgid "Operation Title"
 msgstr "작업명"
-
-msgid "Land Parcel"
-msgstr "토지 구획"
 
 msgid "Work Hours"
 msgstr "작업 시간"
@@ -743,11 +1419,8 @@ msgstr "변경 사항 저장"
 msgid "%(farm)s Workspace"
 msgstr "%(farm)s 워크스페이스"
 
-msgid ""
-"Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer "
-"tokens."
-msgstr ""
-"멀티테넌트 과수원 설정, RBAC 팀 역할 및 OpenAPI Bearer 토큰을 관리하세요."
+msgid "Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer tokens."
+msgstr "멀티테넌트 과수원 설정, RBAC 팀 역할 및 OpenAPI Bearer 토큰을 관리하세요."
 
 msgid "Multi-Tenant Organization Settings"
 msgstr "멀티테넌트 조직 설정"
@@ -755,12 +1428,8 @@ msgstr "멀티테넌트 조직 설정"
 msgid "Orchard Profile, Team & API Keys"
 msgstr "과수원 프로필, 팀 및 API 키"
 
-msgid ""
-"Configure coordinates and currency, create new orchard workspaces, assign "
-"team roles (RBAC), and connect mobile apps via OpenAPI."
-msgstr ""
-"좌표와 통화를 설정하고, 새 과수원 워크스페이스를 생성하며, 팀 역할(RBAC)을 부"
-"여하고 OpenAPI로 모바일 앱을 연동하세요."
+msgid "Configure coordinates and currency, create new orchard workspaces, assign team roles (RBAC), and connect mobile apps via OpenAPI."
+msgstr "좌표와 통화를 설정하고, 새 과수원 워크스페이스를 생성하며, 팀 역할(RBAC)을 부여하고 OpenAPI로 모바일 앱을 연동하세요."
 
 msgid "Interactive API Docs"
 msgstr "대화형 API 문서"
@@ -850,6 +1519,211 @@ msgstr "새 과수원 워크스페이스 생성"
 msgid "Create Workspace"
 msgstr "워크스페이스 생성"
 
+#, python-format
+msgid "%(farm)s — IoT Observatory"
+msgstr "%(farm)s — IoT 관측소"
+
+msgid "Live IoT field sensors, FAO-56 evapotranspiration, VPD, disease risk, automation rules, and smart irrigation control."
+msgstr "실시간 현장 IoT 센서, FAO-56 증발산량, VPD, 병해 위험, 자동화 규칙 및 스마트 관수 제어."
+
+msgid "Precision Agriculture & Edge Telemetry"
+msgstr "정밀농업 및 엣지 텔레메트리"
+
+msgid "IoT Field Sensors & Smart Irrigation"
+msgstr "현장 IoT 센서 및 스마트 관수"
+
+msgid "Monitor root-zone soil moisture, EC/pH, canopy VPD, FAO-56 crop water demand (ET0/ETc), and safety-guarded irrigation controllers."
+msgstr "근권 토양 수분, EC/pH, 수관 VPD, FAO-56 작물 수분 요구량(ET0/ETc) 및 안전 잠금 관수 제어기를 실시간 모니터링합니다."
+
+msgid "Simulate Live Telemetry"
+msgstr "실시간 계측 시뮬레이션"
+
+msgid "Add IoT Device"
+msgstr "IoT 장치 추가"
+
+msgid "Control Valve"
+msgstr "밸브 제어"
+
+#, python-format
+msgid "Provisioned hardware ingestion key for '%(name)s' (shown only once):"
+msgstr "'%(name)s'용 하드웨어 수집 키가 발급되었습니다(단 1회 표시):"
+
+msgid "POST telemetry JSON to"
+msgstr "텔레메트리 JSON POST 주소:"
+
+msgid "with header"
+msgstr "인증 헤더:"
+
+msgid "Precision Agriculture KPIs"
+msgstr "정밀농업 핵심 지표"
+
+msgid "Online IoT Nodes"
+msgstr "온라인 IoT 노드"
+
+msgid "of %(total)s nodes"
+msgstr "총 %(total)s개 노드 중"
+
+#, python-format
+msgid "%(count)s readings (24h)"
+msgstr "24시간 수집 %(count)s건"
+
+msgid "Low Battery"
+msgstr "배터리 부족"
+
+msgid "Healthy"
+msgstr "정상"
+
+msgid "Avg Soil Moisture"
+msgstr "평균 토양 수분"
+
+#, python-format
+msgid "Target root-zone: 38–48%%"
+msgstr "근권 목표 범위: 38–48%%"
+
+msgid "Root Zone"
+msgstr "근권부"
+
+msgid "FAO-56 Reference ET0"
+msgstr "FAO-56 기준 ET0"
+
+msgid "mm/day"
+msgstr "mm/일"
+
+msgid "Canopy VPD"
+msgstr "수관 VPD"
+
+msgid "FAO-56"
+msgstr "FAO-56"
+
+msgid "Peak Fungal Risk"
+msgstr "최대 진균 위험"
+
+msgid "Leaf wetness & humidity index"
+msgstr "엽면 습윤 및 습도 지수"
+
+msgid "High"
+msgstr "높음"
+
+msgid "Watch"
+msgstr "주의"
+
+msgid "Safe"
+msgstr "안전"
+
+msgid "Live Root-Zone Moisture & VPD Curve"
+msgstr "실시간 근권 수분 및 VPD 추이"
+
+msgid "Recent telemetry stream across orchard sensor nodes"
+msgstr "과수원 센서 노드 전체의 최근 텔레메트리 스트림"
+
+msgid "Ask AI Copilot"
+msgstr "AI 코파일럿에게 문의"
+
+msgid "IoT sensor telemetry chart"
+msgstr "IoT 센서 텔레메트리 차트"
+
+msgid "Actuator Command Queue"
+msgstr "구동기 명령 대기열"
+
+msgid "Audited irrigation valve & pump dispatches"
+msgstr "감사 기록이 남는 관수 밸브 및 펌프 제어 이력"
+
+msgid "min"
+msgstr "분"
+
+msgid "No actuator commands yet"
+msgstr "구동기 명령이 아직 없습니다"
+
+msgid "Commands issued manually, by rules, or approved via AI Copilot appear here."
+msgstr "수동 실행, 자동화 규칙 또는 AI 코파일럿 승인을 통해 발행된 명령이 여기에 표시됩니다."
+
+msgid "Per-Parcel Precision Agronomy & Irrigation Plan"
+msgstr "구역별 정밀농업 및 관수 계획"
+
+msgid "Real-time crop water balance (ETc), moisture deficit, VPD, fungal pressure, and EC/pH health"
+msgstr "실시간 작물 수분 수지(ETc), 수분 부족량, VPD, 병해 압력 및 EC/pH 건전성"
+
+msgid "Parcel Name"
+msgstr "구획명"
+
+msgid "Soil Moisture (%%)"
+msgstr "토양 수분 (%%)"
+
+msgid "Crop ETc"
+msgstr "작물 ETc"
+
+msgid "Recommended Irrigation"
+msgstr "권장 관수량"
+
+msgid "Fungal Risk"
+msgstr "병해 위험"
+
+msgid "Root-Zone EC / pH"
+msgstr "근권 EC / pH"
+
+msgid "No land parcels registered"
+msgstr "등록된 토지 구획이 없습니다"
+
+msgid "Add orchard blocks in Registers & Tables to compute per-parcel ETc and irrigation recommendations."
+msgstr "구역별 ETc와 권장 관수량을 계산하려면 대장 및 테이블에서 과수원 구역을 먼저 등록하세요."
+
+msgid "Connected Field Devices"
+msgstr "연결된 현장 장치"
+
+msgid "Authenticated via SHA-256 X-Device-Key (HTTP, MQTT, LoRaWAN)"
+msgstr "SHA-256 X-Device-Key 인증 (HTTP, MQTT, LoRaWAN 지원)"
+
+msgid "Type & Protocol"
+msgstr "유형 및 프로토콜"
+
+msgid "Battery / Signal"
+msgstr "배터리 / 신호"
+
+msgid "Remove this IoT device?"
+msgstr "이 IoT 장치를 삭제하시겠습니까?"
+
+msgid "No IoT devices registered yet"
+msgstr "등록된 IoT 장치가 아직 없습니다"
+
+msgid "Click 'Simulate Live Telemetry' to bootstrap digital-twin sensors, or provision a physical ESP32/LoRaWAN node."
+msgstr "'실시간 계측 시뮬레이션'을 클릭해 디지털 트윈 센서를 시작하거나 실제 ESP32/LoRaWAN 노드를 등록하세요."
+
+msgid "Safety-Guarded Automation Rules"
+msgstr "안전 잠금 자동화 규칙"
+
+msgid "Threshold triggers with cooldown & frost-lock protection"
+msgstr "쿨다운 및 서리 잠금 보호가 적용된 임계값 트리거"
+
+msgid "Trigger Condition"
+msgstr "발동 조건"
+
+msgid "Paused"
+msgstr "일시 정지"
+
+msgid "No automation rules configured"
+msgstr "설정된 자동화 규칙이 없습니다"
+
+msgid "Create threshold rules to alert operators or propose irrigation actions automatically."
+msgstr "임계값 규칙을 만들면 자동으로 운영자에게 경보를 보내거나 관수 조치를 제안합니다."
+
+msgid "Provision New IoT Device"
+msgstr "새 IoT 장치 등록"
+
+msgid "Provision & Issue Key"
+msgstr "등록 및 키 발급"
+
+msgid "Create Automation Rule"
+msgstr "자동화 규칙 생성"
+
+msgid "Save Rule"
+msgstr "규칙 저장"
+
+msgid "Manual Irrigation / Valve Command"
+msgstr "수동 관수 / 밸브 명령"
+
+msgid "Queue Command"
+msgstr "명령 대기열 등록"
+
 msgid "Please review and fix the following errors:"
 msgstr "다음 오류를 확인하고 수정해 주세요:"
 
@@ -857,9 +1731,7 @@ msgstr "다음 오류를 확인하고 수정해 주세요:"
 msgid "%(farm)s Alerts"
 msgstr "%(farm)s 알림"
 
-msgid ""
-"Manage climate, irrigation, spraying, and equipment reminders for your "
-"orchard."
+msgid "Manage climate, irrigation, spraying, and equipment reminders for your orchard."
 msgstr "과수원의 기후, 관수, 방제(약제 살포) 및 장비 리마인더를 관리하세요."
 
 msgid "Proactive Monitoring"
@@ -869,11 +1741,8 @@ msgid "Operational Alerts & Reminders"
 msgstr "운영 알림 및 리마인더"
 
 #, python-format
-msgid ""
-"Track seasonal irrigation, spraying, maintenance, and financial reminders "
-"for %(farm)s."
-msgstr ""
-"%(farm)s의 계절별 관수, 방제(약제 살포), 유지보수 및 재무 알림을 추적하세요."
+msgid "Track seasonal irrigation, spraying, maintenance, and financial reminders for %(farm)s."
+msgstr "%(farm)s의 계절별 관수, 방제(약제 살포), 유지보수 및 재무 알림을 추적하세요."
 
 msgid "Mark all as read"
 msgstr "모두 읽음으로 표시"
@@ -900,9 +1769,7 @@ msgstr "읽음 표시"
 msgid "No alerts or reminders yet"
 msgstr "아직 알림이나 리마인더가 없습니다"
 
-msgid ""
-"Create reminders for spraying windows, equipment maintenance, or seasonal "
-"deadlines."
+msgid "Create reminders for spraying windows, equipment maintenance, or seasonal deadlines."
 msgstr "방제 적기, 장비 정비 또는 계절 주요 일정에 대한 리마인더를 생성하세요."
 
 msgid "Create New Reminder"
@@ -927,9 +1794,7 @@ msgstr "언어 선택"
 msgid "%(farm)s Registers"
 msgstr "%(farm)s 등록 대장"
 
-msgid ""
-"Manage land parcels, orchard workforce, crops, and agricultural equipment "
-"registers."
+msgid "Manage land parcels, orchard workforce, crops, and agricultural equipment registers."
 msgstr "토지 구획, 과수원 작업자, 작물 및 농기계·장비 등록 대장을 관리하세요."
 
 msgid "Unified Resource Archive"
@@ -978,9 +1843,6 @@ msgstr "토지 구획 및 블록"
 msgid "Area, primary crop, tree count, and irrigation method per block"
 msgstr "블록별 면적, 주 작물, 나무 수 및 관수 방식"
 
-msgid "Parcel Name"
-msgstr "구획명"
-
 msgid "Primary Crop"
 msgstr "주 작물"
 
@@ -998,9 +1860,6 @@ msgstr "토양"
 
 msgid "Delete this parcel?"
 msgstr "이 구획을 삭제하시겠습니까?"
-
-msgid "No land parcels registered"
-msgstr "등록된 토지 구획이 없습니다"
 
 msgid "Add orchard blocks to link crops and operations accurately."
 msgstr "작물과 작업을 정확하게 연결하려면 과수원 블록을 추가하세요."
@@ -1022,9 +1881,6 @@ msgstr "기술 / 역할"
 
 msgid "Daily Wage"
 msgstr "일당"
-
-msgid "Status"
-msgstr "상태"
 
 msgid "Last Collaboration"
 msgstr "최근 협업일"
@@ -1085,9 +1941,6 @@ msgstr "개 항목"
 
 msgid "Quantity"
 msgstr "수량"
-
-msgid "Condition"
-msgstr "상태"
 
 msgid "Central Barn"
 msgstr "중앙 창고"
@@ -1160,12 +2013,8 @@ msgstr "장비 저장"
 msgid "%(farm)s Climate"
 msgstr "%(farm)s 기후"
 
-msgid ""
-"Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and "
-"spraying wind advisories."
-msgstr ""
-"실시간 농업 기후 지표, 생육도일 (GDD), 서리 현황 및 방제 풍속 권고를 확인하세"
-"요."
+msgid "Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and spraying wind advisories."
+msgstr "실시간 농업 기후 지표, 생육도일 (GDD), 서리 현황 및 방제 풍속 권고를 확인하세요."
 
 msgid "Hyperlocal Agro-Meteorology"
 msgstr "초지역 농업 기상"
@@ -1174,11 +2023,8 @@ msgstr "초지역 농업 기상"
 msgid "Climate Observatory — %(farm)s"
 msgstr "기후 관측소 — %(farm)s"
 
-msgid ""
-"Atmospheric conditions, wind speed, thermal growth units (GDD), and safe "
-"spraying & irrigation windows."
-msgstr ""
-"대기 상태, 풍속, 생육도일 (GDD) 및 안전한 방제·관수 작업 적기를 제공합니다."
+msgid "Atmospheric conditions, wind speed, thermal growth units (GDD), and safe spraying & irrigation windows."
+msgstr "대기 상태, 풍속, 생육도일 (GDD) 및 안전한 방제·관수 작업 적기를 제공합니다."
 
 msgid "Baseline climate data (OpenWeather API key not set)"
 msgstr "기준 기후 데이터 (OpenWeather API 키 미설정)"
@@ -1245,9 +2091,6 @@ msgstr "기압"
 
 msgid "No active user found with that username or email."
 msgstr "해당 사용자명 또는 이메일과 일치하는 활성 사용자를 찾을 수 없습니다."
-
-msgid "Whole Orchard (No Specific Parcel)"
-msgstr "과수원 전체 (특정 구획 없음)"
 
 msgid "e.g. 6104337845947852 (only last 4 digits stored)"
 msgstr "예: 6104337845947852 (마지막 4자리만 저장됨)"
@@ -1350,9 +2193,6 @@ msgstr "수확"
 
 msgid "Fertilizing"
 msgstr "시비"
-
-msgid "Maintenance"
-msgstr "유지보수"
 
 msgid "Other Operations"
 msgstr "기타 작업"
@@ -1535,12 +2375,8 @@ msgstr "%(name)s 과수원"
 msgid "Welcome to Classic Orchard"
 msgstr "클래식 과수원에 오신 것을 환영합니다"
 
-msgid ""
-"Register your land parcels, team, crops, and financial ledger so analytics "
-"and climate advisories stay live."
-msgstr ""
-"실시간 분석과 기후 권고를 받아보려면 토지 구획, 팀, 작물 및 재무 원장을 등록"
-"하세요."
+msgid "Register your land parcels, team, crops, and financial ledger so analytics and climate advisories stay live."
+msgstr "실시간 분석과 기후 권고를 받아보려면 토지 구획, 팀, 작물 및 재무 원장을 등록하세요."
 
 msgid "Onboarding"
 msgstr "온보딩"
@@ -1575,31 +2411,16 @@ msgstr "서리 경보"
 msgid "Overnight Watch"
 msgstr "야간 주의"
 
-msgid "Safe"
-msgstr "안전"
+#, python-format
+msgid "Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone spraying to calm early morning hours."
+msgstr "풍속(%(wind)s km/h)이 안전 방제 기준을 초과했습니다. 바람이 잔잔한 이른 아침 시간대로 약제 살포를 연기해 주세요."
+
+msgid "Overnight temperatures may dip near freezing; protect young saplings and check irrigation lines."
+msgstr "야간 기온이 영하 부근까지 내려갈 수 있습니다. 어린 묘목을 보호하고 관수 배관을 점검해 주세요."
 
 #, python-format
-msgid ""
-"Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone "
-"spraying to calm early morning hours."
-msgstr ""
-"풍속(%(wind)s km/h)이 안전 방제 기준을 초과했습니다. 바람이 잔잔한 이른 아침 "
-"시간대로 약제 살포를 연기해 주세요."
-
-msgid ""
-"Overnight temperatures may dip near freezing; protect young saplings and "
-"check irrigation lines."
-msgstr ""
-"야간 기온이 영하 부근까지 내려갈 수 있습니다. 어린 묘목을 보호하고 관수 배관"
-"을 점검해 주세요."
-
-#, python-format
-msgid ""
-"Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable "
-"for spraying, pruning, and irrigation."
-msgstr ""
-"현재 풍속(%(wind)s km/h)과 대기 조건은 방제(약제 살포), 전정 및 관수 작업에 "
-"적합합니다."
+msgid "Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable for spraying, pruning, and irrigation."
+msgstr "현재 풍속(%(wind)s km/h)과 대기 조건은 방제(약제 살포), 전정 및 관수 작업에 적합합니다."
 
 msgid "You do not have permission to manage land parcels."
 msgstr "토지 구획을 관리할 권한이 없습니다."

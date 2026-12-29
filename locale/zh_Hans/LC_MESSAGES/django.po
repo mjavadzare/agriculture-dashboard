@@ -2,10 +2,10 @@
 # Copyright (C) 2026 Classic Orchard
 msgid ""
 msgstr ""
-"Project-Id-Version: Classic Orchard 2.0\n"
+"Project-Id-Version: Classic Orchard 2.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 18:55+0330\n"
-"PO-Revision-Date: 2026-12-29 18:30+0000\n"
+"POT-Creation-Date: 2026-12-29 19:10+0330\n"
+"PO-Revision-Date: 2026-12-29 19:15+0000\n"
 "Last-Translator: Classic Orchard i18n Team\n"
 "Language-Team: Simplified Chinese\n"
 "Language: zh-Hans\n"
@@ -85,9 +85,7 @@ msgstr "您的账户及果园工作区已创建成功，请登录。"
 msgid "Please review and fix the errors in the registration form."
 msgstr "请检查并修正注册表单中的错误。"
 
-msgid ""
-"If an active account matches that identifier, a password reset link has been "
-"emailed."
+msgid "If an active account matches that identifier, a password reset link has been emailed."
 msgstr "若存在匹配的活跃账户，密码重置链接已发送至对应邮箱。"
 
 msgid "The password reset link is invalid or has expired."
@@ -95,6 +93,628 @@ msgstr "该密码重置链接无效或已过期。"
 
 msgid "Your password has been updated. Please sign in with your new password."
 msgstr "您的密码已更新，请使用新密码登录。"
+
+msgid "Agentic AI Agronomy Copilot"
+msgstr "智能体农业 AI 副驾驶"
+
+msgid "Interactive Copilot (HITL)"
+msgstr "交互式副驾驶（人工审批）"
+
+msgid "Read-Only Agronomic Audit"
+msgstr "只读农艺诊断审计"
+
+msgid "Telemetry Watch Trigger"
+msgstr "遥测阈值自动触发"
+
+msgid "Google Gemini (Tool Calling)"
+msgstr "Google Gemini（工具调用）"
+
+msgid "OpenAI-Compatible / Ollama"
+msgstr "OpenAI 兼容 / Ollama"
+
+msgid "Built-in Precision Agronomy Engine"
+msgstr "内置精准农艺推理引擎"
+
+msgid "Running"
+msgstr "运行中"
+
+msgid "Completed"
+msgstr "已完成"
+
+msgid "Failed"
+msgstr "失败"
+
+msgid "Mission / Question"
+msgstr "任务 / 问题"
+
+msgid "Agent Mode"
+msgstr "智能体模式"
+
+msgid "Reasoning Engine"
+msgstr "推理引擎"
+
+msgid "Confidence (%)"
+msgstr "置信度 (%)"
+
+msgid "Executive Synthesis"
+msgstr "综合诊断报告"
+
+msgid "Tool Execution Trace"
+msgstr "工具执行轨迹"
+
+msgid "AI Agent Run"
+msgstr "AI 智能体运行"
+
+msgid "AI Agent Runs"
+msgstr "AI 智能体运行记录"
+
+msgid "IoT Irrigation / Actuator Command"
+msgstr "IoT 灌溉 / 执行器指令"
+
+msgid "Schedule Orchard Operation"
+msgstr "安排果园作业"
+
+msgid "Publish Orchard Alert"
+msgstr "发布果园预警"
+
+msgid "Low Risk"
+msgstr "低风险"
+
+msgid "Medium Risk"
+msgstr "中风险"
+
+msgid "High Risk"
+msgstr "高风险"
+
+msgid "Pending Approval"
+msgstr "待人工审批"
+
+msgid "Approved & Executed"
+msgstr "已批准并执行"
+
+msgid "Rejected"
+msgstr "已拒绝"
+
+msgid "Action Type"
+msgstr "操作类型"
+
+msgid "Proposed Action"
+msgstr "建议操作"
+
+msgid "Agronomic Rationale"
+msgstr "农艺依据"
+
+msgid "AI Action Proposal"
+msgstr "AI 行动建议"
+
+msgid "AI Action Proposals"
+msgstr "AI 行动建议列表"
+
+msgid "Agronomic inspection completed."
+msgstr "农艺巡检已完成。"
+
+#, python-format
+msgid "Found %(count)s active IoT devices."
+msgstr "检测到 %(count)s 台在线 IoT 设备。"
+
+#, python-format
+msgid "ET0=%(et0)s mm/day, VPD=%(vpd)s kPa, Peak Disease=%(dis)s/100, Frost=%(frost)s"
+msgstr "ET0=%(et0)s 毫米/天，VPD=%(vpd)s kPa，最高病害风险=%(dis)s/100，霜冻=%(frost)s"
+
+#, python-format
+msgid "Monthly Expense=%(exp)s, Net Balance=%(bal)s %(cur)s"
+msgstr "本月支出=%(exp)s，净结余=%(bal)s %(cur)s"
+
+#, python-format
+msgid "%(ops)s open operations, %(workers)s workers ready."
+msgstr "%(ops)s 项待完成作业，%(workers)s 名农工待命。"
+
+#, python-format
+msgid "Queued HITL Proposal #%(id)s (pending human approval)."
+msgstr "已提交人工审批建议 #%(id)s（等待确认）。"
+
+#, python-format
+msgid "Precision Climate & Water Balance: Reference ET0 is %(et0)s mm/day, average canopy VPD is %(vpd)s kPa, daily GDD is %(gdd)s, and frost status is %(frost)s."
+msgstr "精准气候与水分平衡：参考蒸散量 ET0 为 %(et0)s 毫米/天，冠层平均 VPD 为 %(vpd)s kPa，日生长度日 GDD 为 %(gdd)s，霜冻状态为「%(frost)s」。"
+
+#, python-format
+msgid "Water Stress Detected on '%(parcel)s': Soil moisture is %(moist)s%% (deficit %(def)s%%). Recommended net irrigation: %(liters)s L (~%(mins)s min)."
+msgstr "地块「%(parcel)s」检测到水分胁迫：土壤湿度 %(moist)s%%（亏缺 %(def)s%%）。建议净灌溉量：%(liters)s 升（约 %(mins)s 分钟）。"
+
+#, python-format
+msgid "Open Drip Valve — %(parcel)s (%(mins)s min)"
+msgstr "开启滴灌阀 — %(parcel)s（%(mins)s 分钟）"
+
+#, python-format
+msgid "Soil moisture dropped to %(moist)s%% with ET0 %(et0)s mm/day and VPD %(vpd)s kPa. Opening '%(valve)s' replenishes root-zone deficit safely."
+msgstr "土壤湿度降至 %(moist)s%%（ET0 %(et0)s 毫米/天，VPD %(vpd)s kPa）。开启「%(valve)s」可安全补充根区水分亏缺。"
+
+#, python-format
+msgid "Schedule Irrigation — %(parcel)s"
+msgstr "安排灌溉 — %(parcel)s"
+
+#, python-format
+msgid "Precision Irrigation — %(parcel)s"
+msgstr "精准灌溉 — %(parcel)s"
+
+#, python-format
+msgid "Soil moisture on '%(parcel)s' is %(moist)s%%. No automated valve is linked; schedule manual irrigation crew."
+msgstr "地块「%(parcel)s」土壤湿度为 %(moist)s%%。未关联自动阀门，请安排人工灌溉。"
+
+#, python-format
+msgid "Fungal Pressure on '%(parcel)s': Risk index %(score)s/100 (leaf wetness %(lw)s%%, RH %(rh)s%%)."
+msgstr "地块「%(parcel)s」真菌病害风险：指数 %(score)s/100（叶面湿润度 %(lw)s%%，相对湿度 %(rh)s%%）。"
+
+#, python-format
+msgid "Preventive Fungicide Window — %(parcel)s"
+msgstr "预防性杀菌喷药窗口 — %(parcel)s"
+
+#, python-format
+msgid "Canopy Protection Spray — %(parcel)s"
+msgstr "冠层保护喷药 — %(parcel)s"
+
+#, python-format
+msgid "Fungal risk reached %(score)s/100. Current wind is %(wind)s km/h (%(status)s)."
+msgstr "真菌风险达到 %(score)s/100。当前风速 %(wind)s 公里/小时（%(status)s）。"
+
+msgid "safe spray window"
+msgstr "适合安全喷药"
+
+msgid "wait for calm morning wind"
+msgstr "请等待清晨微风时段"
+
+#, python-format
+msgid "Root-Zone Chemistry Attention on '%(parcel)s': EC=%(ec)s dS/m, pH=%(ph)s."
+msgstr "地块「%(parcel)s」根区水肥化学异常：EC=%(ec)s dS/m，pH=%(ph)s。"
+
+msgid "Low IoT Sensor Battery Warning"
+msgstr "IoT 传感器低电量预警"
+
+#, python-format
+msgid "Replace or recharge battery soon on: %(names)s."
+msgstr "请尽快为以下设备更换或充电：%(names)s。"
+
+msgid "Prevent telemetry gaps during critical irrigation windows."
+msgstr "避免在关键灌溉窗口出现遥测中断。"
+
+#, python-format
+msgid " Monthly budget utilization is %(pct)s%%."
+msgstr " 本月预算使用率为 %(pct)s%%。"
+
+#, python-format
+msgid "Operations & Finances: %(ops)s open operations with %(workers)s available workers; net ledger balance is %(bal)s %(cur)s.%(budget)s"
+msgstr "作业与财务：%(ops)s 项未完成作业，%(workers)s 名农工待命；账面净结余 %(bal)s %(cur)s。%(budget)s"
+
+msgid "Connect Field IoT Sensors for Automated Precision Irrigation"
+msgstr "接入田间 IoT 传感器以启用自动精准灌溉"
+
+msgid "Provision a soil moisture probe or run the Digital Twin Simulator in the IoT Observatory to unlock real-time moisture-driven valve proposals."
+msgstr "请在 IoT 观测站注册土壤湿度探头或运行数字孪生模拟器，解锁实时灌溉建议。"
+
+msgid "No active IoT sensors were detected in this workspace yet."
+msgstr "当前工作区尚未检测到活跃的 IoT 传感器。"
+
+msgid "Run full precision agronomy, irrigation, and financial health inspection"
+msgstr "执行全面精准农艺、灌溉与财务健康巡检"
+
+#, python-format
+msgid "AI Agronomy Agent completed inspection (%(steps)s tool calls)."
+msgstr "AI 农艺智能体完成巡检（共调用 %(steps)s 次工具）。"
+
+msgid "This proposal has already been reviewed."
+msgstr "该建议已审核完毕。"
+
+msgid "Target IoT valve/pump device was not found in this orchard."
+msgstr "未在当前果园找到目标 IoT 阀门或水泵设备。"
+
+#, python-format
+msgid "Actuator command #%(id)s queued on '%(device)s' for %(mins)s min."
+msgstr "执行器指令 #%(id)s 已下发至「%(device)s」队列（%(mins)s 分钟）。"
+
+#, python-format
+msgid "Approved AI-proposed operation '%(name)s'."
+msgstr "已批准 AI 建议的作业「%(name)s」。"
+
+msgid "Scheduled operation '%(name)s' (#%(id)s)."
+msgstr "已安排作业「%(name)s」（#%(id)s）。"
+
+#, python-format
+msgid "Published orchard alert #%(id)s."
+msgstr "已发布果园预警 #%(id)s。"
+
+msgid "Rejected by operator."
+msgstr "已被操作员拒绝。"
+
+msgid "Analyze soil moisture, VPD, and ET0 across all parcels and propose safe irrigation actions"
+msgstr "分析所有地块的土壤湿度、VPD 和 ET0 并提出安全灌溉建议"
+
+msgid "Assess canopy fungal disease pressure and check if wind allows preventive spraying"
+msgstr "评估冠层真菌病害压力并检查风速是否适合预防性喷药"
+
+msgid "Audit orchard finances, open field operations, and workforce readiness for this week"
+msgstr "审计本周果园财务状况、待完成作业与农工备勤情况"
+
+#, python-format
+msgid "AI Agronomy Copilot finished %(steps)s tool checks and queued %(proposals)s proposal(s) for review."
+msgstr "AI 农艺副驾驶完成 %(steps)s 项工具核查，并提交 %(proposals)s 条待审批建议。"
+
+msgid "AI Agent inspection encountered an issue. Please review the run log."
+msgstr "AI 智能体巡检遇到异常，请查看运行日志。"
+
+msgid "You do not have permission to approve and execute AI proposals."
+msgstr "您无权批准并执行 AI 建议。"
+
+msgid "You do not have permission to reject AI proposals."
+msgstr "您无权拒绝 AI 建议。"
+
+msgid "AI proposal '%(title)s' was rejected."
+msgstr "已拒绝 AI 建议「%(title)s」。"
+
+msgid "Low Fungal Risk"
+msgstr "真菌低风险"
+
+msgid "High Fungal Pressure"
+msgstr "高真菌病害压力"
+
+msgid "Moderate Fungal Watch"
+msgstr "中度真菌关注"
+
+msgid "Balanced Root Zone"
+msgstr "根区水肥均衡"
+
+msgid "Nutrient / Salinity Attention"
+msgstr "需关注盐分/养分"
+
+msgid "IoT & Precision Agriculture"
+msgstr "物联网与精准农业"
+
+msgid "Whole Orchard (No Specific Parcel)"
+msgstr "全园（不指定具体地块）"
+
+msgid "e.g. Soil Moisture Node — North Block"
+msgstr "例如：土壤湿度节点 — 北区地块"
+
+msgid "e.g. SOIL-01-A1 or DevEUI"
+msgstr "例如：SOIL-01-A1 或 DevEUI"
+
+msgid "All Parcels"
+msgstr "全部地块"
+
+msgid "Auto-Select Active Valve"
+msgstr "自动选择可用阀门"
+
+msgid "Soil Moisture & EC/pH Probe"
+msgstr "土壤湿度与 EC/pH 探头"
+
+msgid "Micro-Climate Weather Station"
+msgstr "微气候气象站"
+
+msgid "Smart Irrigation Valve / Pump"
+msgstr "智能灌溉阀门 / 水泵"
+
+msgid "Leaf Wetness & Canopy Sensor"
+msgstr "叶面湿润度与冠层传感器"
+
+msgid "Water Flow & Pressure Meter"
+msgstr "水流与水压监测仪"
+
+msgid "HTTPS REST Webhook"
+msgstr "HTTPS REST 回调接口"
+
+msgid "MQTT Gateway Bridge"
+msgstr "MQTT 网关桥接"
+
+msgid "LoRaWAN (TTN / ChirpStack)"
+msgstr "LoRaWAN（TTN / ChirpStack）"
+
+msgid "Virtual Digital Twin"
+msgstr "虚拟数字孪生"
+
+msgid "Online"
+msgstr "在线"
+
+msgid "Offline"
+msgstr "离线"
+
+msgid "Maintenance"
+msgstr "维护保养"
+
+msgid "Land Parcel"
+msgstr "地块"
+
+msgid "Device Name"
+msgstr "设备名称"
+
+msgid "Hardware ID / EUI"
+msgstr "硬件编号 / EUI"
+
+msgid "Device Type"
+msgstr "设备类型"
+
+msgid "Connectivity Protocol"
+msgstr "通信协议"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Firmware"
+msgstr "固件版本"
+
+msgid "Battery (%)"
+msgstr "电量 (%)"
+
+msgid "Signal RSSI (dBm)"
+msgstr "信号强度 RSSI (dBm)"
+
+msgid "Last Seen"
+msgstr "最近上报"
+
+msgid "Active"
+msgstr "活跃"
+
+msgid "IoT Device"
+msgstr "IoT 设备"
+
+msgid "IoT Devices"
+msgstr "IoT 设备列表"
+
+msgid "Recorded At"
+msgstr "采集时间"
+
+msgid "Soil Moisture (%)"
+msgstr "土壤湿度 (%)"
+
+msgid "Soil Temp (°C)"
+msgstr "土壤温度 (°C)"
+
+msgid "Air Temp (°C)"
+msgstr "空气温度 (°C)"
+
+msgid "Air Humidity (%)"
+msgstr "空气湿度 (%)"
+
+msgid "Soil EC (dS/m)"
+msgstr "土壤电导率 EC (dS/m)"
+
+msgid "Soil pH"
+msgstr "土壤 pH"
+
+msgid "Leaf Wetness (%)"
+msgstr "叶面湿润度 (%)"
+
+msgid "Water Flow (L/min)"
+msgstr "水流量 (升/分)"
+
+msgid "Sensor Reading"
+msgstr "传感器读数"
+
+msgid "Sensor Readings"
+msgstr "传感器读数记录"
+
+msgid "Air Temperature (°C)"
+msgstr "空气温度 (°C)"
+
+msgid "Soil Salinity EC (dS/m)"
+msgstr "土壤盐分 EC (dS/m)"
+
+msgid "Less than (<)"
+msgstr "小于 (<)"
+
+msgid "Less than or equal (≤)"
+msgstr "小于等于 (≤)"
+
+msgid "Greater than (>)"
+msgstr "大于 (>)"
+
+msgid "Greater than or equal (≥)"
+msgstr "大于等于 (≥)"
+
+msgid "Create High-Priority Alert"
+msgstr "创建高优先级预警"
+
+msgid "Queue Irrigation Valve Command"
+msgstr "下发灌溉阀门控制指令"
+
+msgid "Propose Action for Human Approval"
+msgstr "提交人工审批建议"
+
+msgid "Target Parcel"
+msgstr "目标地块"
+
+msgid "Target Actuator Device"
+msgstr "目标执行器 / 阀门"
+
+msgid "Rule Name"
+msgstr "规则名称"
+
+msgid "Telemetry Metric"
+msgstr "监测指标"
+
+msgid "Condition"
+msgstr "状况"
+
+msgid "Threshold Value"
+msgstr "阈值"
+
+msgid "Automated Action"
+msgstr "触发动作"
+
+msgid "Irrigation Duration (min)"
+msgstr "灌溉时长（分钟）"
+
+msgid "Cooldown (min)"
+msgstr "冷却时间（分钟）"
+
+msgid "Enabled"
+msgstr "已启用"
+
+msgid "Automation Rule"
+msgstr "自动化规则"
+
+msgid "Automation Rules"
+msgstr "自动化规则列表"
+
+msgid "Open Irrigation Valve"
+msgstr "开启灌溉阀"
+
+msgid "Close Irrigation Valve"
+msgstr "关闭灌溉阀"
+
+msgid "Start Pump"
+msgstr "启动水泵"
+
+msgid "Stop Pump"
+msgstr "停止水泵"
+
+msgid "Activate Canopy Mist Cooling"
+msgstr "启动冠层喷雾降温"
+
+msgid "Pending Execution"
+msgstr "等待执行"
+
+msgid "Dispatched to Device"
+msgstr "已下发至设备"
+
+msgid "Executed"
+msgstr "已执行"
+
+msgid "Cancelled"
+msgstr "已取消"
+
+msgid "Manual Operator"
+msgstr "人工操作"
+
+msgid "AI Agent (Human Approved)"
+msgstr "AI 智能体（人工批准）"
+
+msgid "Command"
+msgstr "指令"
+
+msgid "Duration (min)"
+msgstr "时长（分钟）"
+
+msgid "Actuator Command"
+msgstr "执行器指令"
+
+msgid "Actuator Commands"
+msgstr "执行器指令列表"
+
+#, python-format
+msgid "IoT Rule Triggered: %(rule)s"
+msgstr "触发 IoT 规则：%(rule)s"
+
+#, python-format
+msgid "Device '%(device)s' reported %(metric)s = %(val)s (threshold %(op)s %(thr)s)."
+msgstr "设备「%(device)s」上报 %(metric)s = %(val)s（阈值 %(op)s %(thr)s）。"
+
+#, python-format
+msgid "Triggered by rule '%(rule)s' (%(val)s)"
+msgstr "由规则「%(rule)s」触发（%(val)s）"
+
+#, python-format
+msgid "Automation rule '%(rule)s' queued irrigation on '%(device)s' (%(mins)s min)."
+msgstr "自动化规则「%(rule)s」已对「%(device)s」下发 %(mins)s 分钟灌溉指令。"
+
+#, python-format
+msgid "Automated Telemetry Watch: %(rule)s"
+msgstr "自动遥测巡检：%(rule)s"
+
+#, python-format
+msgid "Telemetry threshold breached on '%(device)s' (%(metric)s = %(val)s). Awaiting operator approval."
+msgstr "设备「%(device)s」触发阈值（%(metric)s = %(val)s），等待人工确认。"
+
+#, python-format
+msgid "Approve Irrigation — %(rule)s"
+msgstr "批准灌溉 — %(rule)s"
+
+#, python-format
+msgid "Sensor '%(device)s' measured %(metric)s at %(val)s. Recommended safe duration: %(mins)s min."
+msgstr "传感器「%(device)s」测得 %(metric)s 为 %(val)s。建议安全时长：%(mins)s 分钟。"
+
+#, python-format
+msgid "Issued '%(cmd)s' on '%(device)s' (%(mins)s min)."
+msgstr "已对「%(device)s」下发「%(cmd)s」（%(mins)s 分钟）。"
+
+msgid "Canopy Temp (°C)"
+msgstr "冠层温度 (°C)"
+
+msgid "VPD (kPa)"
+msgstr "饱和水汽压差 VPD (kPa)"
+
+msgid "Soil Moisture & EC Probe — Node A1"
+msgstr "土壤湿度与 EC 探头 — 节点 A1"
+
+msgid "Canopy Micro-Climate & Leaf Station — B1"
+msgstr "冠层微气候与叶面监测站 — B1"
+
+msgid "Smart Drip Valve Controller — Main Line"
+msgstr "智能滴灌阀控制器 — 主干线"
+
+msgid "Low Soil Moisture Drought Guard"
+msgstr "低土壤湿度防旱守护"
+
+#, python-format
+msgid "Ingested %(count)s live IoT telemetry packets."
+msgstr "已接入 %(count)s 条实时 IoT 遥测数据。"
+
+msgid "You do not have permission to provision IoT devices."
+msgstr "您无权注册 IoT 设备。"
+
+msgid "A device with that Hardware ID / EUI already exists in this orchard."
+msgstr "该果园中已存在相同硬件编号 / EUI 的设备。"
+
+#, python-format
+msgid "Provisioned IoT device '%(name)s'."
+msgstr "已注册 IoT 设备「%(name)s」。"
+
+msgid "IoT device '%(name)s' provisioned. Copy its device key now as it will not be shown again."
+msgstr "已注册 IoT 设备「%(name)s」。请立即复制设备密钥，关闭后将不再显示。"
+
+msgid "Please check the IoT device details and try again."
+msgstr "请检查 IoT 设备信息后重试。"
+
+msgid "You do not have permission to remove IoT devices."
+msgstr "您无权删除 IoT 设备。"
+
+#, python-format
+msgid "Removed IoT device '%(name)s'."
+msgstr "已移除 IoT 设备「%(name)s」。"
+
+msgid "IoT device '%(name)s' removed."
+msgstr "已移除 IoT 设备「%(name)s」。"
+
+msgid "You do not have permission to manage automation rules."
+msgstr "您无权管理自动化规则。"
+
+#, python-format
+msgid "Created automation rule '%(name)s'."
+msgstr "已创建自动化规则「%(name)s」。"
+
+msgid "Automation rule '%(name)s' saved."
+msgstr "自动化规则「%(name)s」已保存。"
+
+msgid "Please verify the automation rule parameters."
+msgstr "请检查自动化规则参数。"
+
+msgid "Automation rule '%(name)s' updated."
+msgstr "自动化规则「%(name)s」已更新。"
+
+msgid "You do not have permission to control orchard actuators."
+msgstr "您无权控制果园执行器。"
+
+#, python-format
+msgid "Command '%(cmd)s' queued for '%(device)s'."
+msgstr "已为「%(device)s」排队指令「%(cmd)s」。"
+
+msgid "Please select a valid valve/pump and duration."
+msgstr "请选择有效的阀门或水泵及时长。"
+
+msgid "You do not have permission to run telemetry simulation."
+msgstr "您无权运行遥测模拟。"
+
+#, python-format
+msgid "Digital twin ingested %(count)s live sensor readings."
+msgstr "数字孪生已写入 %(count)s 条实时传感器读数。"
 
 msgid "Classic Orchard Administration"
 msgstr "典雅果园管理后台"
@@ -147,9 +767,7 @@ msgstr "安全账户找回"
 msgid "Protecting your estate data is our foremost priority."
 msgstr "保护您的庄园数据安全是我们的首要准则。"
 
-msgid ""
-"Reset tokens are cryptographically hashed, time-limited, and invalidated "
-"immediately after use."
+msgid "Reset tokens are cryptographically hashed, time-limited, and invalidated immediately after use."
 msgstr "重置令牌均经加密哈希处理并设有时效，使用后即刻失效。"
 
 msgid "Sign in to Classic Orchard Management"
@@ -161,8 +779,7 @@ msgstr "返回仪表盘"
 msgid "Sign In to Estate Ledger"
 msgstr "登录庄园总账"
 
-msgid ""
-"Access your orchard operations, workforce, finances, and climate observatory."
+msgid "Access your orchard operations, workforce, finances, and climate observatory."
 msgstr "一站式管理您的果园作业、农工团队、财务账目与气候观测站。"
 
 msgid "Enter your username or email"
@@ -192,17 +809,11 @@ msgstr "金色余晖下的山间梯田果园"
 msgid "Classic Estate Ledger"
 msgstr "典雅庄园总账"
 
-msgid ""
-"The timeless harmony of a Persian garden, captured in a precise modern "
-"ledger."
+msgid "The timeless harmony of a Persian garden, captured in a precise modern ledger."
 msgstr "将波斯园林的永恒和谐，凝练于精准现代的财务总账之中。"
 
-msgid ""
-"Manage parcels, workforce, seasonal harvests, financial accounts, and "
-"hyperlocal climate in one serene workspace."
-msgstr ""
-"于一方宁静有序的工作空间，统筹管理地块、农工、应季采收、财务账户与精细化局地"
-"气候。"
+msgid "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace."
+msgstr "于一方宁静有序的工作空间，统筹管理地块、农工、应季采收、财务账户与精细化局地气候。"
 
 msgid "Choose a new password for your Classic Orchard account"
 msgstr "为您的典雅果园账户设置新密码"
@@ -240,8 +851,7 @@ msgstr "注册"
 msgid "Create Account"
 msgstr "创建账户"
 
-msgid ""
-"Enter your details to automatically provision your private orchard workspace."
+msgid "Enter your details to automatically provision your private orchard workspace."
 msgstr "填写您的信息，系统将自动为您开通专属果园工作区。"
 
 msgid "Orchard / Farm Name (optional)"
@@ -265,14 +875,110 @@ msgstr "古波斯石砌凉亭与镜面水池"
 msgid "Every abundant harvest begins with disciplined stewardship and clarity."
 msgstr "每一次丰硕采收，皆始于严谨管护与清晰洞察。"
 
-msgid ""
-"A calm, timeless commercial platform built for orchard owners and modern "
-"agricultural teams worldwide."
+msgid "A calm, timeless commercial platform built for orchard owners and modern agricultural teams worldwide."
 msgstr "专为全球果园主与现代农业团队打造的沉稳典雅商业管理平台。"
 
-msgid ""
-"Classic multi-tenant orchard management platform for operations, workforce, "
-"finances, and climate."
+msgid "AI Agronomy Copilot"
+msgstr "AI 农艺副驾驶"
+
+#, python-format
+msgid "%(farm)s — Agentic AI Copilot"
+msgstr "%(farm)s — 智能体 AI 副驾驶"
+
+msgid "Autonomous multi-step Agentic AI Agronomy Copilot with real IoT/FAO-56 tool calling and Human-in-the-Loop approvals."
+msgstr "支持真实 IoT/FAO-56 工具调用与人工在环审批的多步智能体农艺副驾驶。"
+
+msgid "Agentic AI · Perception · Tool Calling · Human-in-the-Loop"
+msgstr "智能体 AI · 感知 · 工具调用 · 人工在环审批"
+
+msgid "AI Agronomy Copilot & Action Queue"
+msgstr "AI 农艺副驾驶与审批队列"
+
+msgid "Autonomous orchard intelligence that inspects live IoT sensors, FAO-56 water balance, disease pressure, and finances — proposing safe actions for your one-click approval."
+msgstr "自主巡检实时 IoT 传感器、FAO-56 水分平衡、病害压力与财务状况，并生成可一键批准的安全执行方案。"
+
+msgid "IoT Observatory"
+msgstr "IoT 观测站"
+
+msgid "Launch Agentic Agronomy Inspection"
+msgstr "启动智能体农艺巡检"
+
+msgid "Ask a complex operational question or launch a full multi-tool orchard patrol"
+msgstr "提出复杂运营问题或启动全园多工具联合巡检"
+
+msgid "HITL Safe Mode"
+msgstr "人工审批安全模式"
+
+msgid "e.g. Inspect soil moisture, VPD, disease risk, and propose today’s irrigation plan..."
+msgstr "例如：检查土壤湿度、VPD 与病害风险，并生成今日灌溉计划..."
+
+msgid "Run AI Inspection"
+msgstr "启动 AI 巡检"
+
+msgid "Quick Missions:"
+msgstr "快捷任务："
+
+msgid "Pending Human-in-the-Loop Approvals"
+msgstr "待人工审批操作（HITL）"
+
+msgid "No irrigation valve or field operation is executed until an authorized operator approves it"
+msgstr "未经授权人员批准，系统不会自动执行任何阀门控制或田间作业"
+
+msgid "pending"
+msgstr "待审批"
+
+msgid "Approve & Execute"
+msgstr "批准并执行"
+
+msgid "Reject"
+msgstr "拒绝"
+
+msgid "Requires Owner, Manager, or Agronomist role to approve."
+msgstr "需要园主、运营经理或农艺师权限方可批准。"
+
+msgid "No pending AI proposals"
+msgstr "暂无待审批 AI 建议"
+
+msgid "Run an AI Agronomy Inspection above to analyze sensors, climate, and finances and generate actionable proposals."
+msgstr "在上方运行 AI 农艺巡检，分析传感器、气候与财务以生成可执行建议。"
+
+msgid "Latest Executive Synthesis"
+msgstr "最新综合诊断报告"
+
+msgid "Confidence"
+msgstr "置信度"
+
+msgid "No AI inspections recorded yet"
+msgstr "暂无 AI 巡检记录"
+
+msgid "Click a quick mission above to run your first multi-tool orchard inspection."
+msgstr "点击上方快捷任务以启动首次多工具果园巡检。"
+
+msgid "Agentic ReAct Tool Execution Trace"
+msgstr "智能体 ReAct 工具执行轨迹"
+
+msgid "Transparent audit log of every tool invoked by the AI Agent"
+msgstr "AI 智能体每次工具调用的透明审计记录"
+
+msgid "steps"
+msgstr "步"
+
+msgid "No tool trace yet"
+msgstr "暂无工具调用轨迹"
+
+msgid "Every sensor lookup, FAO-56 calculation, and proposal call is logged here step-by-step."
+msgstr "每一次传感器查询、FAO-56 计算与建议生成均按步骤记录于此。"
+
+msgid "Human-in-the-Loop Decision Audit"
+msgstr "人工审批决策审计"
+
+msgid "Approved, executed, and rejected AI recommendations"
+msgstr "已批准、已执行与已拒绝的 AI 建议记录"
+
+msgid "Execution Outcome"
+msgstr "执行结果"
+
+msgid "Classic multi-tenant orchard management platform for operations, workforce, finances, and climate."
 msgstr "典雅多租户果园管理平台，涵盖田间作业、农工团队、财务总账与气候监测。"
 
 msgid "Classic Orchard"
@@ -307,6 +1013,12 @@ msgstr "气候观测站"
 
 msgid "Alerts & Reminders"
 msgstr "预警与提醒"
+
+msgid "Smart Ag & AI"
+msgstr "智慧农业与 AI"
+
+msgid "IoT & Precision Ag"
+msgstr "IoT 与精准农业"
 
 msgid "Management & API"
 msgstr "管理与 API"
@@ -348,9 +1060,7 @@ msgstr "果园设置"
 msgid "%(farm)s Finances"
 msgstr "%(farm)s 财务总账"
 
-msgid ""
-"Manage masked bank accounts, budgets, and live orchard income and expense "
-"ledger."
+msgid "Manage masked bank accounts, budgets, and live orchard income and expense ledger."
 msgstr "管理脱敏银行账户、预算及果园实时收支财务总账。"
 
 msgid "Treasury & Accounting"
@@ -359,8 +1069,7 @@ msgstr "资金与账务"
 msgid "Billing, Accounts & Financial Ledger"
 msgstr "账单、账户与财务总账"
 
-msgid ""
-"Log harvest revenue and orchard expenses with atomic account balance updates."
+msgid "Log harvest revenue and orchard expenses with atomic account balance updates."
 msgstr "记录采收收入与果园支出，账户余额自动同步精准更新。"
 
 msgid "Export CSV"
@@ -499,9 +1208,7 @@ msgstr "保存入账"
 msgid "%(farm)s Overview"
 msgstr "%(farm)s 总览"
 
-msgid ""
-"Live commercial overview of orchard finances, workforce, operations, and "
-"activity chronicle."
+msgid "Live commercial overview of orchard finances, workforce, operations, and activity chronicle."
 msgstr "实时掌握果园财务、农工团队、田间作业与活动纪事的商业总览。"
 
 msgid "ha"
@@ -512,9 +1219,7 @@ msgid "Welcome, %(user)s"
 msgstr "欢迎，%(user)s"
 
 #, python-format
-msgid ""
-"Live summary of financial balance, workforce readiness, operations, and "
-"recent chronicle for %(farm)s."
+msgid "Live summary of financial balance, workforce readiness, operations, and recent chronicle for %(farm)s."
 msgstr "%(farm)s 财务结余、农工就绪状态、田间作业与近期纪事的实时汇总。"
 
 msgid "New Operation"
@@ -544,9 +1249,6 @@ msgstr "待命上岗"
 #, python-format
 msgid "Total registered: %(count)s"
 msgstr "已登记总数：%(count)s"
-
-msgid "Active"
-msgstr "活跃"
 
 msgid "Completed Operations"
 msgstr "已完成作业"
@@ -638,9 +1340,6 @@ msgstr "小时"
 msgid "Unassigned"
 msgstr "未分配"
 
-msgid "Completed"
-msgstr "已完成"
-
 msgid "In Progress"
 msgstr "进行中"
 
@@ -650,9 +1349,7 @@ msgstr "确定删除此作业吗？"
 msgid "No operations logged yet"
 msgstr "尚未记录任何作业"
 
-msgid ""
-"Click 'New Operation' to schedule seasonal orchard work such as pruning, "
-"spraying, irrigation, or harvest."
+msgid "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest."
 msgstr "点击“新建作业”，即可安排修剪、喷药防治、灌溉或采收等应季农事。"
 
 msgid "Live Orchard Chronicle"
@@ -668,9 +1365,7 @@ msgstr "%(ago)s前"
 msgid "No activity recorded yet"
 msgstr "暂无活动记录"
 
-msgid ""
-"Every operation or financial transaction will automatically appear in this "
-"live chronicle."
+msgid "Every operation or financial transaction will automatically appear in this live chronicle."
 msgstr "每一项作业或财务收支都将自动收录于此实时纪事中。"
 
 msgid "Create New Operation"
@@ -681,9 +1376,6 @@ msgstr "关闭"
 
 msgid "Operation Title"
 msgstr "作业名称"
-
-msgid "Land Parcel"
-msgstr "地块"
 
 msgid "Work Hours"
 msgstr "工时"
@@ -727,11 +1419,8 @@ msgstr "保存更改"
 msgid "%(farm)s Workspace"
 msgstr "%(farm)s 工作区"
 
-msgid ""
-"Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer "
-"tokens."
-msgstr ""
-"管理多租户果园配置、基于角色的访问控制 (RBAC) 团队权限与 OpenAPI 令牌。"
+msgid "Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer tokens."
+msgstr "管理多租户果园配置、基于角色的访问控制 (RBAC) 团队权限与 OpenAPI 令牌。"
 
 msgid "Multi-Tenant Organization Settings"
 msgstr "多租户组织设置"
@@ -739,12 +1428,8 @@ msgstr "多租户组织设置"
 msgid "Orchard Profile, Team & API Keys"
 msgstr "果园档案、团队与 API 密钥"
 
-msgid ""
-"Configure coordinates and currency, create new orchard workspaces, assign "
-"team roles (RBAC), and connect mobile apps via OpenAPI."
-msgstr ""
-"配置地理坐标与结算货币、创建新果园工作区、分配团队角色 (RBAC)，并通过 "
-"OpenAPI 对接移动应用。"
+msgid "Configure coordinates and currency, create new orchard workspaces, assign team roles (RBAC), and connect mobile apps via OpenAPI."
+msgstr "配置地理坐标与结算货币、创建新果园工作区、分配团队角色 (RBAC)，并通过 OpenAPI 对接移动应用。"
 
 msgid "Interactive API Docs"
 msgstr "交互式 API 文档"
@@ -834,6 +1519,211 @@ msgstr "创建新果园工作区"
 msgid "Create Workspace"
 msgstr "创建工作区"
 
+#, python-format
+msgid "%(farm)s — IoT Observatory"
+msgstr "%(farm)s — IoT 观测站"
+
+msgid "Live IoT field sensors, FAO-56 evapotranspiration, VPD, disease risk, automation rules, and smart irrigation control."
+msgstr "实时田间 IoT 传感器、FAO-56 蒸散量、VPD、病害风险、自动化规则与智能灌溉控制。"
+
+msgid "Precision Agriculture & Edge Telemetry"
+msgstr "精准农业与边缘遥测"
+
+msgid "IoT Field Sensors & Smart Irrigation"
+msgstr "IoT 田间传感器与智能灌溉"
+
+msgid "Monitor root-zone soil moisture, EC/pH, canopy VPD, FAO-56 crop water demand (ET0/ETc), and safety-guarded irrigation controllers."
+msgstr "实时监测根区土壤湿度、EC/pH、冠层 VPD、FAO-56 作物需水量（ET0/ETc）与安全灌溉控制器。"
+
+msgid "Simulate Live Telemetry"
+msgstr "模拟实时遥测"
+
+msgid "Add IoT Device"
+msgstr "添加 IoT 设备"
+
+msgid "Control Valve"
+msgstr "控制阀门"
+
+#, python-format
+msgid "Provisioned hardware ingestion key for '%(name)s' (shown only once):"
+msgstr "已为「%(name)s」生成硬件接入密钥（仅显示一次）："
+
+msgid "POST telemetry JSON to"
+msgstr "使用 POST 发送遥测 JSON 至"
+
+msgid "with header"
+msgstr "并附带请求头"
+
+msgid "Precision Agriculture KPIs"
+msgstr "精准农业核心指标"
+
+msgid "Online IoT Nodes"
+msgstr "在线 IoT 节点"
+
+msgid "of %(total)s nodes"
+msgstr "共 %(total)s 个节点"
+
+#, python-format
+msgid "%(count)s readings (24h)"
+msgstr "%(count)s 条读数（24小时）"
+
+msgid "Low Battery"
+msgstr "低电量"
+
+msgid "Healthy"
+msgstr "正常"
+
+msgid "Avg Soil Moisture"
+msgstr "平均土壤湿度"
+
+#, python-format
+msgid "Target root-zone: 38–48%%"
+msgstr "目标根区湿度：38–48%%"
+
+msgid "Root Zone"
+msgstr "根区"
+
+msgid "FAO-56 Reference ET0"
+msgstr "FAO-56 参考蒸散量 ET0"
+
+msgid "mm/day"
+msgstr "毫米/天"
+
+msgid "Canopy VPD"
+msgstr "冠层 VPD"
+
+msgid "FAO-56"
+msgstr "FAO-56"
+
+msgid "Peak Fungal Risk"
+msgstr "峰值真菌风险"
+
+msgid "Leaf wetness & humidity index"
+msgstr "叶面湿润度与湿度指数"
+
+msgid "High"
+msgstr "高"
+
+msgid "Watch"
+msgstr "关注"
+
+msgid "Safe"
+msgstr "安全"
+
+msgid "Live Root-Zone Moisture & VPD Curve"
+msgstr "根区湿度与 VPD 实时曲线"
+
+msgid "Recent telemetry stream across orchard sensor nodes"
+msgstr "果园各传感器节点的最新遥测数据流"
+
+msgid "Ask AI Copilot"
+msgstr "询问 AI 副驾驶"
+
+msgid "IoT sensor telemetry chart"
+msgstr "IoT 传感器遥测图表"
+
+msgid "Actuator Command Queue"
+msgstr "执行器指令队列"
+
+msgid "Audited irrigation valve & pump dispatches"
+msgstr "已审计的灌溉阀与水泵指令记录"
+
+msgid "min"
+msgstr "分钟"
+
+msgid "No actuator commands yet"
+msgstr "暂无执行器指令"
+
+msgid "Commands issued manually, by rules, or approved via AI Copilot appear here."
+msgstr "手动下发、规则触发或经 AI 副驾驶批准的指令将显示于此。"
+
+msgid "Per-Parcel Precision Agronomy & Irrigation Plan"
+msgstr "分地块精准农艺与灌溉方案"
+
+msgid "Real-time crop water balance (ETc), moisture deficit, VPD, fungal pressure, and EC/pH health"
+msgstr "实时作物需水量（ETc）、水分亏缺、VPD、真菌压力与 EC/pH 健康状况"
+
+msgid "Parcel Name"
+msgstr "地块名称"
+
+msgid "Soil Moisture (%%)"
+msgstr "土壤湿度 (%%)"
+
+msgid "Crop ETc"
+msgstr "作物需水量 ETc"
+
+msgid "Recommended Irrigation"
+msgstr "建议灌溉量"
+
+msgid "Fungal Risk"
+msgstr "真菌风险"
+
+msgid "Root-Zone EC / pH"
+msgstr "根区 EC / pH"
+
+msgid "No land parcels registered"
+msgstr "暂未登记地块"
+
+msgid "Add orchard blocks in Registers & Tables to compute per-parcel ETc and irrigation recommendations."
+msgstr "请在「台账与数据表」中添加地块，以计算分地块 ETc 与灌溉建议。"
+
+msgid "Connected Field Devices"
+msgstr "已连接田间设备"
+
+msgid "Authenticated via SHA-256 X-Device-Key (HTTP, MQTT, LoRaWAN)"
+msgstr "基于 SHA-256 X-Device-Key 认证（HTTP、MQTT、LoRaWAN）"
+
+msgid "Type & Protocol"
+msgstr "类型与协议"
+
+msgid "Battery / Signal"
+msgstr "电量 / 信号"
+
+msgid "Remove this IoT device?"
+msgstr "确定移除此 IoT 设备？"
+
+msgid "No IoT devices registered yet"
+msgstr "尚未注册任何 IoT 设备"
+
+msgid "Click 'Simulate Live Telemetry' to bootstrap digital-twin sensors, or provision a physical ESP32/LoRaWAN node."
+msgstr "点击「模拟实时遥测」初始化数字孪生传感器，或注册物理 ESP32/LoRaWAN 节点。"
+
+msgid "Safety-Guarded Automation Rules"
+msgstr "安全防护自动化规则"
+
+msgid "Threshold triggers with cooldown & frost-lock protection"
+msgstr "支持冷却时间与防霜互锁保护的阈值规则"
+
+msgid "Trigger Condition"
+msgstr "触发条件"
+
+msgid "Paused"
+msgstr "已暂停"
+
+msgid "No automation rules configured"
+msgstr "尚未配置自动化规则"
+
+msgid "Create threshold rules to alert operators or propose irrigation actions automatically."
+msgstr "创建阈值规则以自动发送预警或生成灌溉建议。"
+
+msgid "Provision New IoT Device"
+msgstr "注册新 IoT 设备"
+
+msgid "Provision & Issue Key"
+msgstr "注册并签发密钥"
+
+msgid "Create Automation Rule"
+msgstr "创建自动化规则"
+
+msgid "Save Rule"
+msgstr "保存规则"
+
+msgid "Manual Irrigation / Valve Command"
+msgstr "手动灌溉 / 阀门指令"
+
+msgid "Queue Command"
+msgstr "提交指令"
+
 msgid "Please review and fix the following errors:"
 msgstr "请检查并修正以下错误："
 
@@ -841,9 +1731,7 @@ msgstr "请检查并修正以下错误："
 msgid "%(farm)s Alerts"
 msgstr "%(farm)s 预警提醒"
 
-msgid ""
-"Manage climate, irrigation, spraying, and equipment reminders for your "
-"orchard."
+msgid "Manage climate, irrigation, spraying, and equipment reminders for your orchard."
 msgstr "管理果园的气候、灌溉、喷药防治与农机设备维护提醒。"
 
 msgid "Proactive Monitoring"
@@ -853,9 +1741,7 @@ msgid "Operational Alerts & Reminders"
 msgstr "作业预警与事项提醒"
 
 #, python-format
-msgid ""
-"Track seasonal irrigation, spraying, maintenance, and financial reminders "
-"for %(farm)s."
+msgid "Track seasonal irrigation, spraying, maintenance, and financial reminders for %(farm)s."
 msgstr "追踪 %(farm)s 的应季灌溉、喷药防治、设备维护及财务提醒。"
 
 msgid "Mark all as read"
@@ -883,9 +1769,7 @@ msgstr "标为已读"
 msgid "No alerts or reminders yet"
 msgstr "暂无预警或提醒"
 
-msgid ""
-"Create reminders for spraying windows, equipment maintenance, or seasonal "
-"deadlines."
+msgid "Create reminders for spraying windows, equipment maintenance, or seasonal deadlines."
 msgstr "为喷药防治窗口期、设备保养或农事节点创建提醒。"
 
 msgid "Create New Reminder"
@@ -910,9 +1794,7 @@ msgstr "选择语言"
 msgid "%(farm)s Registers"
 msgstr "%(farm)s 资产台账"
 
-msgid ""
-"Manage land parcels, orchard workforce, crops, and agricultural equipment "
-"registers."
+msgid "Manage land parcels, orchard workforce, crops, and agricultural equipment registers."
 msgstr "统一管理地块、果园农工、作物与农机设备台账。"
 
 msgid "Unified Resource Archive"
@@ -961,9 +1843,6 @@ msgstr "地块管理与分区"
 msgid "Area, primary crop, tree count, and irrigation method per block"
 msgstr "各分区面积、主栽作物、果树株数及灌溉方式"
 
-msgid "Parcel Name"
-msgstr "地块名称"
-
 msgid "Primary Crop"
 msgstr "主栽作物"
 
@@ -981,9 +1860,6 @@ msgstr "土壤"
 
 msgid "Delete this parcel?"
 msgstr "确定删除此地块吗？"
-
-msgid "No land parcels registered"
-msgstr "暂未登记地块"
 
 msgid "Add orchard blocks to link crops and operations accurately."
 msgstr "添加果园分区地块，以便精准关联作物与田间作业。"
@@ -1005,9 +1881,6 @@ msgstr "技能 / 岗位"
 
 msgid "Daily Wage"
 msgstr "日薪"
-
-msgid "Status"
-msgstr "状态"
 
 msgid "Last Collaboration"
 msgstr "最近合作日期"
@@ -1068,9 +1941,6 @@ msgstr "件设备"
 
 msgid "Quantity"
 msgstr "数量"
-
-msgid "Condition"
-msgstr "状况"
 
 msgid "Central Barn"
 msgstr "中心农仓"
@@ -1143,9 +2013,7 @@ msgstr "保存设备"
 msgid "%(farm)s Climate"
 msgstr "%(farm)s 气候监测"
 
-msgid ""
-"Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and "
-"spraying wind advisories."
+msgid "Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and spraying wind advisories."
 msgstr "实时农业气象指标、生长度日 (GDD)、霜冻状态及喷药风速建议。"
 
 msgid "Hyperlocal Agro-Meteorology"
@@ -1155,9 +2023,7 @@ msgstr "精细化局地农业气象"
 msgid "Climate Observatory — %(farm)s"
 msgstr "气候观测站 — %(farm)s"
 
-msgid ""
-"Atmospheric conditions, wind speed, thermal growth units (GDD), and safe "
-"spraying & irrigation windows."
+msgid "Atmospheric conditions, wind speed, thermal growth units (GDD), and safe spraying & irrigation windows."
 msgstr "监测大气实况、风速、热量生长单位 (GDD) 及安全喷药与灌溉作业窗口。"
 
 msgid "Baseline climate data (OpenWeather API key not set)"
@@ -1225,9 +2091,6 @@ msgstr "大气压强"
 
 msgid "No active user found with that username or email."
 msgstr "未找到匹配该用户名或电子邮箱的活跃用户。"
-
-msgid "Whole Orchard (No Specific Parcel)"
-msgstr "全园（不指定具体地块）"
 
 msgid "e.g. 6104337845947852 (only last 4 digits stored)"
 msgstr "例如：6104337845947852（仅存储后 4 位）"
@@ -1330,9 +2193,6 @@ msgstr "采收"
 
 msgid "Fertilizing"
 msgstr "施肥"
-
-msgid "Maintenance"
-msgstr "维护保养"
 
 msgid "Other Operations"
 msgstr "其他作业"
@@ -1515,11 +2375,8 @@ msgstr "%(name)s果园"
 msgid "Welcome to Classic Orchard"
 msgstr "欢迎来到典雅果园"
 
-msgid ""
-"Register your land parcels, team, crops, and financial ledger so analytics "
-"and climate advisories stay live."
-msgstr ""
-"登记您的地块、团队、作物与财务总账，让数据分析与气候建议持续保持实时更新。"
+msgid "Register your land parcels, team, crops, and financial ledger so analytics and climate advisories stay live."
+msgstr "登记您的地块、团队、作物与财务总账，让数据分析与气候建议持续保持实时更新。"
 
 msgid "Onboarding"
 msgstr "入门引导"
@@ -1554,28 +2411,16 @@ msgstr "霜冻预警"
 msgid "Overnight Watch"
 msgstr "夜间低温关注"
 
-msgid "Safe"
-msgstr "安全"
-
 #, python-format
-msgid ""
-"Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone "
-"spraying to calm early morning hours."
-msgstr ""
-"当前风速（%(wind)s 公里/小时）超过安全喷药上限，建议推迟至清晨微风时段再行喷"
-"药防治。"
+msgid "Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone spraying to calm early morning hours."
+msgstr "当前风速（%(wind)s 公里/小时）超过安全喷药上限，建议推迟至清晨微风时段再行喷药防治。"
 
-msgid ""
-"Overnight temperatures may dip near freezing; protect young saplings and "
-"check irrigation lines."
+msgid "Overnight temperatures may dip near freezing; protect young saplings and check irrigation lines."
 msgstr "夜间气温可能逼近冰点，请做好幼树防冻保护并检查灌溉管网。"
 
 #, python-format
-msgid ""
-"Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable "
-"for spraying, pruning, and irrigation."
-msgstr ""
-"当前风速（%(wind)s 公里/小时）与气象条件适宜开展喷药防治、修剪及灌溉作业。"
+msgid "Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable for spraying, pruning, and irrigation."
+msgstr "当前风速（%(wind)s 公里/小时）与气象条件适宜开展喷药防治、修剪及灌溉作业。"
 
 msgid "You do not have permission to manage land parcels."
 msgstr "您没有管理地块的权限。"

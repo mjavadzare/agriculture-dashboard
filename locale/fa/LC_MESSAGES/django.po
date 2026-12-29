@@ -2,10 +2,10 @@
 # Copyright (C) 2026 Classic Orchard
 msgid ""
 msgstr ""
-"Project-Id-Version: Classic Orchard 2.0\n"
+"Project-Id-Version: Classic Orchard 2.1\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 18:55+0330\n"
-"PO-Revision-Date: 2026-12-29 18:30+0000\n"
+"POT-Creation-Date: 2026-12-29 19:10+0330\n"
+"PO-Revision-Date: 2026-12-29 19:15+0000\n"
 "Last-Translator: Classic Orchard i18n Team\n"
 "Language-Team: Persian\n"
 "Language: fa\n"
@@ -63,14 +63,12 @@ msgid ""
 msgstr ""
 "سلام،\n"
 "\n"
-"درخواستی برای بازیابی گذرواژه حساب کاربری شما در باغستان کلاسیک ثبت شده "
-"است.\n"
+"درخواستی برای بازیابی گذرواژه حساب کاربری شما در باغستان کلاسیک ثبت شده است.\n"
 "برای انتخاب گذرواژه جدید، روی پیوند امن و تک‌مصرف زیر کلیک کنید:\n"
 "\n"
 "%(url)s\n"
 "\n"
-"اگر شما این درخواست را ثبت نکرده‌اید، می‌توانید با خیال آسوده این ایمیل را "
-"نادیده بگیرید.\n"
+"اگر شما این درخواست را ثبت نکرده‌اید، می‌توانید با خیال آسوده این ایمیل را نادیده بگیرید.\n"
 
 msgid "Invalid username or password. Please try again."
 msgstr "نام کاربری یا گذرواژه نادرست است. لطفاً دوباره تلاش کنید."
@@ -87,18 +85,636 @@ msgstr "حساب کاربری و فضای کاری باغستان شما ایج�
 msgid "Please review and fix the errors in the registration form."
 msgstr "لطفاً خطاهای موجود در فرم ثبت‌نام را بررسی و برطرف کنید."
 
-msgid ""
-"If an active account matches that identifier, a password reset link has been "
-"emailed."
-msgstr ""
-"اگر حساب کاربری فعالی با این مشخصه وجود داشته باشد، پیوند بازیابی گذرواژه به "
-"ایمیل ارسال شده است."
+msgid "If an active account matches that identifier, a password reset link has been emailed."
+msgstr "اگر حساب کاربری فعالی با این مشخصه وجود داشته باشد، پیوند بازیابی گذرواژه به ایمیل ارسال شده است."
 
 msgid "The password reset link is invalid or has expired."
 msgstr "پیوند بازیابی گذرواژه نامعتبر است یا منقضی شده است."
 
 msgid "Your password has been updated. Please sign in with your new password."
 msgstr "گذرواژه شما به‌روزرسانی شد. لطفاً با گذرواژه جدید وارد شوید."
+
+msgid "Agentic AI Agronomy Copilot"
+msgstr "دستیار عامل‌گرای هوشمند کشاورزی"
+
+msgid "Interactive Copilot (HITL)"
+msgstr "دستیار تعاملی (با تایید انسان)"
+
+msgid "Read-Only Agronomic Audit"
+msgstr "ممیزی تحلیلی فقط‌خواندنی"
+
+msgid "Telemetry Watch Trigger"
+msgstr "پایش خودکار تله‌متری"
+
+msgid "Google Gemini (Tool Calling)"
+msgstr "Google Gemini (فراخوانی ابزار)"
+
+msgid "OpenAI-Compatible / Ollama"
+msgstr "OpenAI-Compatible / Ollama"
+
+msgid "Built-in Precision Agronomy Engine"
+msgstr "موتور داخلی کشاورزی دقیق"
+
+msgid "Running"
+msgstr "در حال اجرا"
+
+msgid "Completed"
+msgstr "تکمیل‌شده"
+
+msgid "Failed"
+msgstr "ناموفق"
+
+msgid "Mission / Question"
+msgstr "مأموریت / پرسش"
+
+msgid "Agent Mode"
+msgstr "حالت ایجنت"
+
+msgid "Reasoning Engine"
+msgstr "موتور استدلال"
+
+msgid "Confidence (%)"
+msgstr "اطمینان (%)"
+
+msgid "Executive Synthesis"
+msgstr "جمع‌بندی اجرایی"
+
+msgid "Tool Execution Trace"
+msgstr "ردپای اجرای ابزارها"
+
+msgid "AI Agent Run"
+msgstr "اجرای ایجنت هوشمند"
+
+msgid "AI Agent Runs"
+msgstr "اجراهای ایجنت هوشمند"
+
+msgid "IoT Irrigation / Actuator Command"
+msgstr "فرمان شیر آبیاری / عملگر IoT"
+
+msgid "Schedule Orchard Operation"
+msgstr "زمان‌بندی عملیات باغ"
+
+msgid "Publish Orchard Alert"
+msgstr "انتشار هشدار باغ"
+
+msgid "Low Risk"
+msgstr "ریسک پایین"
+
+msgid "Medium Risk"
+msgstr "ریسک متوسط"
+
+msgid "High Risk"
+msgstr "ریسک بالا"
+
+msgid "Pending Approval"
+msgstr "در انتظار تایید"
+
+msgid "Approved & Executed"
+msgstr "تایید و اجرا شده"
+
+msgid "Rejected"
+msgstr "رد شده"
+
+msgid "Action Type"
+msgstr "نوع اقدام"
+
+msgid "Proposed Action"
+msgstr "اقدام پیشنهادی"
+
+msgid "Agronomic Rationale"
+msgstr "استدلال کشاورزی"
+
+msgid "AI Action Proposal"
+msgstr "پیشنهاد اقدام هوشمند"
+
+msgid "AI Action Proposals"
+msgstr "پیشنهادهای اقدام هوشمند"
+
+msgid "Agronomic inspection completed."
+msgstr "بازرسی تخصصی کشاورزی کامل شد."
+
+#, python-format
+msgid "Found %(count)s active IoT devices."
+msgstr "%(count)s دستگاه IoT فعال شناسایی شد."
+
+#, python-format
+msgid "ET0=%(et0)s mm/day, VPD=%(vpd)s kPa, Peak Disease=%(dis)s/100, Frost=%(frost)s"
+msgstr "ET0=%(et0)s میلی‌متر/روز، VPD=%(vpd)s کیلوپاسکال، اوج ریسک قارچی=%(dis)s/۱۰۰، سرمازدگی=%(frost)s"
+
+#, python-format
+msgid "Monthly Expense=%(exp)s, Net Balance=%(bal)s %(cur)s"
+msgstr "هزینه ماهانه=%(exp)s، تراز خالص=%(bal)s %(cur)s"
+
+#, python-format
+msgid "%(ops)s open operations, %(workers)s workers ready."
+msgstr "%(ops)s عملیات باز و %(workers)s نیروی کار آماده اعزام."
+
+#, python-format
+msgid "Queued HITL Proposal #%(id)s (pending human approval)."
+msgstr "پیشنهاد شماره %(id)s در صف تایید انسانی (HITL) ثبت شد."
+
+#, python-format
+msgid "Precision Climate & Water Balance: Reference ET0 is %(et0)s mm/day, average canopy VPD is %(vpd)s kPa, daily GDD is %(gdd)s, and frost status is %(frost)s."
+msgstr "تراز اقلیمی و آبی دقیق: تبخیر-تعرق مرجع (ET0) برابر %(et0)s میلی‌متر در روز، میانگین VPD تاج پوشش %(vpd)s کیلوپاسکال، درجه-روز رشد روزانه %(gdd)s و وضعیت سرمازدگی «%(frost)s» است."
+
+#, python-format
+msgid "Water Stress Detected on '%(parcel)s': Soil moisture is %(moist)s%% (deficit %(def)s%%). Recommended net irrigation: %(liters)s L (~%(mins)s min)."
+msgstr "تنش آبی در «%(parcel)s» شناسایی شد: رطوبت خاک %(moist)s%% (کمبود %(def)s%%). آبیاری خالص پیشنهادی: %(liters)s لیتر (حدود %(mins)s دقیقه)."
+
+#, python-format
+msgid "Open Drip Valve — %(parcel)s (%(mins)s min)"
+msgstr "باز کردن شیر آبیاری قطره‌ای — %(parcel)s (%(mins)s دقیقه)"
+
+#, python-format
+msgid "Soil moisture dropped to %(moist)s%% with ET0 %(et0)s mm/day and VPD %(vpd)s kPa. Opening '%(valve)s' replenishes root-zone deficit safely."
+msgstr "رطوبت خاک به %(moist)s%% کاهش یافته و ET0 برابر %(et0)s میلی‌متر/روز و VPD برابر %(vpd)s کیلوپاسکال است. باز کردن «%(valve)s» کمبود ناحیه ریشه را به‌صورت ایمن جبران می‌کند."
+
+#, python-format
+msgid "Schedule Irrigation — %(parcel)s"
+msgstr "زمان‌بندی آبیاری — %(parcel)s"
+
+#, python-format
+msgid "Precision Irrigation — %(parcel)s"
+msgstr "آبیاری دقیق — %(parcel)s"
+
+#, python-format
+msgid "Soil moisture on '%(parcel)s' is %(moist)s%%. No automated valve is linked; schedule manual irrigation crew."
+msgstr "رطوبت خاک در «%(parcel)s» برابر %(moist)s%% است. شیر خودکاری متصل نیست؛ تیم آبیاری دستی زمان‌بندی شود."
+
+#, python-format
+msgid "Fungal Pressure on '%(parcel)s': Risk index %(score)s/100 (leaf wetness %(lw)s%%, RH %(rh)s%%)."
+msgstr "فشار بیماری قارچی در «%(parcel)s»: شاخص ریسک %(score)s/۱۰۰ (خیسی برگ %(lw)s%%، رطوبت نسبی %(rh)s%%)."
+
+#, python-format
+msgid "Preventive Fungicide Window — %(parcel)s"
+msgstr "پنجره سم‌پاشی قارچ‌کش پیشگیرانه — %(parcel)s"
+
+#, python-format
+msgid "Canopy Protection Spray — %(parcel)s"
+msgstr "سم‌پاشی حفاظتی تاج پوشش — %(parcel)s"
+
+#, python-format
+msgid "Fungal risk reached %(score)s/100. Current wind is %(wind)s km/h (%(status)s)."
+msgstr "ریسک قارچی به %(score)s/۱۰۰ رسید. سرعت باد فعلی %(wind)s کیلومتر بر ساعت است (%(status)s)."
+
+msgid "safe spray window"
+msgstr "پنجره ایمن سم‌پاشی"
+
+msgid "wait for calm morning wind"
+msgstr "تا آرام شدن باد صبحگاهی صبر کنید"
+
+#, python-format
+msgid "Root-Zone Chemistry Attention on '%(parcel)s': EC=%(ec)s dS/m, pH=%(ph)s."
+msgstr "نیاز به بررسی شیمی خاک در «%(parcel)s»: شوری EC=%(ec)s دسی‌زیمنس بر متر، pH=%(ph)s."
+
+msgid "Low IoT Sensor Battery Warning"
+msgstr "هشدار کاهش باتری سنسور IoT"
+
+#, python-format
+msgid "Replace or recharge battery soon on: %(names)s."
+msgstr "باتری دستگاه‌های زیر به‌زودی تعویض یا شارژ شود: %(names)s."
+
+msgid "Prevent telemetry gaps during critical irrigation windows."
+msgstr "جلوگیری از قطع داده‌های تله‌متری در بازه‌های حساس آبیاری."
+
+#, python-format
+msgid " Monthly budget utilization is %(pct)s%%."
+msgstr " نرخ مصرف بودجه ماهانه %(pct)s%% است."
+
+#, python-format
+msgid "Operations & Finances: %(ops)s open operations with %(workers)s available workers; net ledger balance is %(bal)s %(cur)s.%(budget)s"
+msgstr "عملیات و امور مالی: %(ops)s عملیات در جریان با %(workers)s نیروی کار آماده؛ تراز خالص دفتر کل %(bal)s %(cur)s است.%(budget)s"
+
+msgid "Connect Field IoT Sensors for Automated Precision Irrigation"
+msgstr "اتصال سنسورهای میدانی IoT برای آبیاری دقیق هوشمند"
+
+msgid "Provision a soil moisture probe or run the Digital Twin Simulator in the IoT Observatory to unlock real-time moisture-driven valve proposals."
+msgstr "برای فعال‌سازی پیشنهادهای لحظه‌ای آبیاری، یک سنسور رطوبت خاک ثبت کنید یا شبیه‌ساز دیجیتال‌تویین را در رصدخانه IoT اجرا نمایید."
+
+msgid "No active IoT sensors were detected in this workspace yet."
+msgstr "هنوز هیچ سنسور IoT فعالی در این فضای کاری شناسایی نشده است."
+
+msgid "Run full precision agronomy, irrigation, and financial health inspection"
+msgstr "اجرای بازرسی کامل کشاورزی دقیق، آبیاری و سلامت مالی باغ"
+
+#, python-format
+msgid "AI Agronomy Agent completed inspection (%(steps)s tool calls)."
+msgstr "ایجنت هوشمند کشاورزی بازرسی را با %(steps)s فراخوانی ابزار به پایان رساند."
+
+msgid "This proposal has already been reviewed."
+msgstr "این پیشنهاد قبلاً بررسی شده است."
+
+msgid "Target IoT valve/pump device was not found in this orchard."
+msgstr "شیر یا پمپ IoT مورد نظر در این باغ یافت نشد."
+
+#, python-format
+msgid "Actuator command #%(id)s queued on '%(device)s' for %(mins)s min."
+msgstr "فرمان عملگر شماره %(id)s روی «%(device)s» به مدت %(mins)s دقیقه در صف قرار گرفت."
+
+#, python-format
+msgid "Approved AI-proposed operation '%(name)s'."
+msgstr "عملیات پیشنهادی هوش مصنوعی «%(name)s» تایید شد."
+
+msgid "Scheduled operation '%(name)s' (#%(id)s)."
+msgstr "عملیات «%(name)s» (شماره %(id)s) زمان‌بندی شد."
+
+#, python-format
+msgid "Published orchard alert #%(id)s."
+msgstr "هشدار باغ شماره %(id)s منتشر شد."
+
+msgid "Rejected by operator."
+msgstr "توسط مدیر باغ رد شد."
+
+msgid "Analyze soil moisture, VPD, and ET0 across all parcels and propose safe irrigation actions"
+msgstr "تحلیل رطوبت خاک، VPD و ET0 در تمام قطعات و پیشنهاد برنامه آبیاری ایمن"
+
+msgid "Assess canopy fungal disease pressure and check if wind allows preventive spraying"
+msgstr "ارزیابی فشار بیماری قارچی تاج پوشش و بررسی ایمنی باد برای سم‌پاشی پیشگیرانه"
+
+msgid "Audit orchard finances, open field operations, and workforce readiness for this week"
+msgstr "ممیزی مالی باغ، عملیات باز میدانی و آمادگی نیروی کار برای این هفته"
+
+#, python-format
+msgid "AI Agronomy Copilot finished %(steps)s tool checks and queued %(proposals)s proposal(s) for review."
+msgstr "دستیار هوشمند کشاورزی %(steps)s بررسی ابزاری را انجام داد و %(proposals)s پیشنهاد برای تایید شما ثبت کرد."
+
+msgid "AI Agent inspection encountered an issue. Please review the run log."
+msgstr "بازرسی ایجنت هوشمند با خطا روبه‌رو شد. لطفاً گزارش اجرا را بررسی کنید."
+
+msgid "You do not have permission to approve and execute AI proposals."
+msgstr "شما مجوز تایید و اجرای پیشنهادهای هوش مصنوعی را ندارید."
+
+msgid "You do not have permission to reject AI proposals."
+msgstr "شما مجوز رد کردن پیشنهادهای هوش مصنوعی را ندارید."
+
+msgid "AI proposal '%(title)s' was rejected."
+msgstr "پیشنهاد هوشمند «%(title)s» رد شد."
+
+msgid "Low Fungal Risk"
+msgstr "ریسک قارچی پایین"
+
+msgid "High Fungal Pressure"
+msgstr "فشار قارچی بالا"
+
+msgid "Moderate Fungal Watch"
+msgstr "پایش قارچی متوسط"
+
+msgid "Balanced Root Zone"
+msgstr "ناحیه ریشه متعادل"
+
+msgid "Nutrient / Salinity Attention"
+msgstr "نیاز به بررسی تغذیه / شوری"
+
+msgid "IoT & Precision Agriculture"
+msgstr "IoT و کشاورزی دقیق"
+
+msgid "Whole Orchard (No Specific Parcel)"
+msgstr "کل باغستان (بدون قطعه مشخص)"
+
+msgid "e.g. Soil Moisture Node — North Block"
+msgstr "مثلاً: سنسور رطوبت خاک — بلوک شمالی"
+
+msgid "e.g. SOIL-01-A1 or DevEUI"
+msgstr "مثلاً: SOIL-01-A1 یا DevEUI"
+
+msgid "All Parcels"
+msgstr "همه قطعات باغ"
+
+msgid "Auto-Select Active Valve"
+msgstr "انتخاب خودکار شیر فعال"
+
+msgid "Soil Moisture & EC/pH Probe"
+msgstr "پراب رطوبت خاک و EC/pH"
+
+msgid "Micro-Climate Weather Station"
+msgstr "ایستگاه هواشناسی خرداقلیم"
+
+msgid "Smart Irrigation Valve / Pump"
+msgstr "شیر / پمپ هوشمند آبیاری"
+
+msgid "Leaf Wetness & Canopy Sensor"
+msgstr "سنسور خیسی برگ و تاج پوشش"
+
+msgid "Water Flow & Pressure Meter"
+msgstr "فلومتر و فشارسنج آب"
+
+msgid "HTTPS REST Webhook"
+msgstr "وب‌هوک HTTPS REST"
+
+msgid "MQTT Gateway Bridge"
+msgstr "پل ارتباطی MQTT"
+
+msgid "LoRaWAN (TTN / ChirpStack)"
+msgstr "LoRaWAN (TTN / ChirpStack)"
+
+msgid "Virtual Digital Twin"
+msgstr "دوقلوی دیجیتال مجازی"
+
+msgid "Online"
+msgstr "آنلاین"
+
+msgid "Offline"
+msgstr "آفلاین"
+
+msgid "Maintenance"
+msgstr "نگهداری و تعمیرات"
+
+msgid "Land Parcel"
+msgstr "قطعه باغ"
+
+msgid "Device Name"
+msgstr "نام دستگاه"
+
+msgid "Hardware ID / EUI"
+msgstr "شناسه سخت‌افزاری / EUI"
+
+msgid "Device Type"
+msgstr "نوع دستگاه"
+
+msgid "Connectivity Protocol"
+msgstr "پروتکل اتصال"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Firmware"
+msgstr "میان‌افزار"
+
+msgid "Battery (%)"
+msgstr "باتری (%)"
+
+msgid "Signal RSSI (dBm)"
+msgstr "قدرت سیگنال RSSI (dBm)"
+
+msgid "Last Seen"
+msgstr "آخرین اتصال"
+
+msgid "Active"
+msgstr "فعال"
+
+msgid "IoT Device"
+msgstr "دستگاه IoT"
+
+msgid "IoT Devices"
+msgstr "دستگاه‌های IoT"
+
+msgid "Recorded At"
+msgstr "زمان ثبت"
+
+msgid "Soil Moisture (%)"
+msgstr "رطوبت خاک (%)"
+
+msgid "Soil Temp (°C)"
+msgstr "دمای خاک (°C)"
+
+msgid "Air Temp (°C)"
+msgstr "دمای هوا (°C)"
+
+msgid "Air Humidity (%)"
+msgstr "رطوبت هوا (%)"
+
+msgid "Soil EC (dS/m)"
+msgstr "شوری خاک EC (dS/m)"
+
+msgid "Soil pH"
+msgstr "اسیدیته خاک (pH)"
+
+msgid "Leaf Wetness (%)"
+msgstr "خیسی برگ (%)"
+
+msgid "Water Flow (L/min)"
+msgstr "دبی آب (لیتر/دقیقه)"
+
+msgid "Sensor Reading"
+msgstr "قرائت سنسور"
+
+msgid "Sensor Readings"
+msgstr "قرائت‌های سنسور"
+
+msgid "Air Temperature (°C)"
+msgstr "دمای هوا (°C)"
+
+msgid "Soil Salinity EC (dS/m)"
+msgstr "شوری خاک EC (dS/m)"
+
+msgid "Less than (<)"
+msgstr "کمتر از (<)"
+
+msgid "Less than or equal (≤)"
+msgstr "کمتر یا مساوی (≤)"
+
+msgid "Greater than (>)"
+msgstr "بیشتر از (>)"
+
+msgid "Greater than or equal (≥)"
+msgstr "بیشتر یا مساوی (≥)"
+
+msgid "Create High-Priority Alert"
+msgstr "ایجاد هشدار با اولویت بالا"
+
+msgid "Queue Irrigation Valve Command"
+msgstr "ارسال فرمان به صف شیر آبیاری"
+
+msgid "Propose Action for Human Approval"
+msgstr "ثبت پیشنهاد برای تایید انسانی"
+
+msgid "Target Parcel"
+msgstr "قطعه هدف"
+
+msgid "Target Actuator Device"
+msgstr "عملگر / شیر هدف"
+
+msgid "Rule Name"
+msgstr "نام قانون"
+
+msgid "Telemetry Metric"
+msgstr "شاخص تله‌متری"
+
+msgid "Condition"
+msgstr "وضعیت فنی"
+
+msgid "Threshold Value"
+msgstr "مقدار آستانه"
+
+msgid "Automated Action"
+msgstr "اقدام خودکار"
+
+msgid "Irrigation Duration (min)"
+msgstr "مدت آبیاری (دقیقه)"
+
+msgid "Cooldown (min)"
+msgstr "زمان وقفه (دقیقه)"
+
+msgid "Enabled"
+msgstr "فعال"
+
+msgid "Automation Rule"
+msgstr "قانون اتوماسیون"
+
+msgid "Automation Rules"
+msgstr "قوانین اتوماسیون"
+
+msgid "Open Irrigation Valve"
+msgstr "باز کردن شیر آبیاری"
+
+msgid "Close Irrigation Valve"
+msgstr "بستن شیر آبیاری"
+
+msgid "Start Pump"
+msgstr "روشن کردن پمپ"
+
+msgid "Stop Pump"
+msgstr "خاموش کردن پمپ"
+
+msgid "Activate Canopy Mist Cooling"
+msgstr "فعال‌سازی مه‌پاش خنک‌کننده"
+
+msgid "Pending Execution"
+msgstr "در صف اجرا"
+
+msgid "Dispatched to Device"
+msgstr "ارسال‌شده به دستگاه"
+
+msgid "Executed"
+msgstr "اجرا شده"
+
+msgid "Cancelled"
+msgstr "لغو شده"
+
+msgid "Manual Operator"
+msgstr "اپراتور دستی"
+
+msgid "AI Agent (Human Approved)"
+msgstr "ایجنت هوشمند (تایید انسانی)"
+
+msgid "Command"
+msgstr "فرمان"
+
+msgid "Duration (min)"
+msgstr "مدت (دقیقه)"
+
+msgid "Actuator Command"
+msgstr "فرمان عملگر"
+
+msgid "Actuator Commands"
+msgstr "فرمان‌های عملگر"
+
+#, python-format
+msgid "IoT Rule Triggered: %(rule)s"
+msgstr "فعال شدن قانون IoT: %(rule)s"
+
+#, python-format
+msgid "Device '%(device)s' reported %(metric)s = %(val)s (threshold %(op)s %(thr)s)."
+msgstr "دستگاه «%(device)s» مقدار %(metric)s = %(val)s گزارش داد (آستانه %(op)s %(thr)s)."
+
+#, python-format
+msgid "Triggered by rule '%(rule)s' (%(val)s)"
+msgstr "فعال‌شده توسط قانون «%(rule)s» (%(val)s)"
+
+#, python-format
+msgid "Automation rule '%(rule)s' queued irrigation on '%(device)s' (%(mins)s min)."
+msgstr "قانون اتوماسیون «%(rule)s» آبیاری روی «%(device)s» را به مدت %(mins)s دقیقه در صف قرار داد."
+
+#, python-format
+msgid "Automated Telemetry Watch: %(rule)s"
+msgstr "پایش خودکار تله‌متری: %(rule)s"
+
+#, python-format
+msgid "Telemetry threshold breached on '%(device)s' (%(metric)s = %(val)s). Awaiting operator approval."
+msgstr "آستانه تله‌متری روی «%(device)s» عبور کرد (%(metric)s = %(val)s). در انتظار تایید مدیر."
+
+#, python-format
+msgid "Approve Irrigation — %(rule)s"
+msgstr "تایید آبیاری — %(rule)s"
+
+#, python-format
+msgid "Sensor '%(device)s' measured %(metric)s at %(val)s. Recommended safe duration: %(mins)s min."
+msgstr "سنسور «%(device)s» مقدار %(metric)s را %(val)s ثبت کرد. مدت ایمن پیشنهادی: %(mins)s دقیقه."
+
+#, python-format
+msgid "Issued '%(cmd)s' on '%(device)s' (%(mins)s min)."
+msgstr "فرمان «%(cmd)s» روی «%(device)s» به مدت %(mins)s دقیقه صادر شد."
+
+msgid "Canopy Temp (°C)"
+msgstr "دمای تاج پوشش (°C)"
+
+msgid "VPD (kPa)"
+msgstr "کمبود فشار بخار VPD (kPa)"
+
+msgid "Soil Moisture & EC Probe — Node A1"
+msgstr "پراب رطوبت و شوری خاک — گره A1"
+
+msgid "Canopy Micro-Climate & Leaf Station — B1"
+msgstr "ایستگاه خرداقلیم و خیسی برگ — B1"
+
+msgid "Smart Drip Valve Controller — Main Line"
+msgstr "کنترلر شیر قطره‌ای هوشمند — خط اصلی"
+
+msgid "Low Soil Moisture Drought Guard"
+msgstr "محافظ خشکسالی و رطوبت پایین خاک"
+
+#, python-format
+msgid "Ingested %(count)s live IoT telemetry packets."
+msgstr "%(count)s بسته تله‌متری زنده IoT دریافت و ثبت شد."
+
+msgid "You do not have permission to provision IoT devices."
+msgstr "شما مجوز ثبت دستگاه IoT ندارید."
+
+msgid "A device with that Hardware ID / EUI already exists in this orchard."
+msgstr "دستگاهی با این شناسه سخت‌افزاری / EUI قبلاً در این باغ ثبت شده است."
+
+#, python-format
+msgid "Provisioned IoT device '%(name)s'."
+msgstr "دستگاه IoT «%(name)s» ثبت و راه‌اندازی شد."
+
+msgid "IoT device '%(name)s' provisioned. Copy its device key now as it will not be shown again."
+msgstr "دستگاه IoT «%(name)s» ثبت شد. کلید سخت‌افزاری آن را همین حالا کپی کنید؛ دیگر نمایش داده نخواهد شد."
+
+msgid "Please check the IoT device details and try again."
+msgstr "لطفاً مشخصات دستگاه IoT را بررسی کرده و دوباره تلاش کنید."
+
+msgid "You do not have permission to remove IoT devices."
+msgstr "شما مجوز حذف دستگاه‌های IoT را ندارید."
+
+#, python-format
+msgid "Removed IoT device '%(name)s'."
+msgstr "دستگاه IoT «%(name)s» حذف شد."
+
+msgid "IoT device '%(name)s' removed."
+msgstr "دستگاه IoT «%(name)s» حذف شد."
+
+msgid "You do not have permission to manage automation rules."
+msgstr "شما مجوز مدیریت قوانین اتوماسیون را ندارید."
+
+#, python-format
+msgid "Created automation rule '%(name)s'."
+msgstr "قانون اتوماسیون «%(name)s» ایجاد شد."
+
+msgid "Automation rule '%(name)s' saved."
+msgstr "قانون اتوماسیون «%(name)s» ذخیره شد."
+
+msgid "Please verify the automation rule parameters."
+msgstr "لطفاً پارامترهای قانون اتوماسیون را بررسی کنید."
+
+msgid "Automation rule '%(name)s' updated."
+msgstr "قانون اتوماسیون «%(name)s» به‌روزرسانی شد."
+
+msgid "You do not have permission to control orchard actuators."
+msgstr "شما مجوز کنترل عملگرها و شیرهای باغ را ندارید."
+
+#, python-format
+msgid "Command '%(cmd)s' queued for '%(device)s'."
+msgstr "فرمان «%(cmd)s» برای «%(device)s» در صف قرار گرفت."
+
+msgid "Please select a valid valve/pump and duration."
+msgstr "لطفاً یک شیر یا پمپ معتبر و مدت‌زمان مناسب انتخاب کنید."
+
+msgid "You do not have permission to run telemetry simulation."
+msgstr "شما مجوز اجرای شبیه‌ساز تله‌متری را ندارید."
+
+#, python-format
+msgid "Digital twin ingested %(count)s live sensor readings."
+msgstr "دوقلوی دیجیتال %(count)s قرائت زنده سنسور را ثبت کرد."
 
 msgid "Classic Orchard Administration"
 msgstr "مدیریت سامانه باغستان کلاسیک"
@@ -122,9 +738,7 @@ msgid "Toggle light and dark theme"
 msgstr "تغییر پوسته روشن و تاریک"
 
 msgid "Enter your username or email to receive a secure single-use reset link."
-msgstr ""
-"نام کاربری یا نشانی ایمیل خود را وارد کنید تا پیوند امن و تک‌مصرف بازیابی "
-"برایتان ارسال شود."
+msgstr "نام کاربری یا نشانی ایمیل خود را وارد کنید تا پیوند امن و تک‌مصرف بازیابی برایتان ارسال شود."
 
 msgid "Send Reset Link"
 msgstr "ارسال پیوند بازیابی"
@@ -153,12 +767,8 @@ msgstr "بازیابی امن حساب کاربری"
 msgid "Protecting your estate data is our foremost priority."
 msgstr "حفاظت از داده‌های باغستان شما نخستین اولویت ماست."
 
-msgid ""
-"Reset tokens are cryptographically hashed, time-limited, and invalidated "
-"immediately after use."
-msgstr ""
-"توکن‌های بازیابی به‌صورت رمزنگاری‌شده ذخیره می‌شوند، محدودیت زمانی دارند و "
-"بلافاصله پس از استفاده باطل می‌گردند."
+msgid "Reset tokens are cryptographically hashed, time-limited, and invalidated immediately after use."
+msgstr "توکن‌های بازیابی به‌صورت رمزنگاری‌شده ذخیره می‌شوند، محدودیت زمانی دارند و بلافاصله پس از استفاده باطل می‌گردند."
 
 msgid "Sign in to Classic Orchard Management"
 msgstr "ورود به مدیریت باغستان کلاسیک"
@@ -169,10 +779,8 @@ msgstr "بازگشت به پیشخوان"
 msgid "Sign In to Estate Ledger"
 msgstr "ورود به دفتر کل باغستان"
 
-msgid ""
-"Access your orchard operations, workforce, finances, and climate observatory."
-msgstr ""
-"به عملیات باغ، نیروی کار، امور مالی و رصدخانه اقلیمی خود دسترسی داشته باشید."
+msgid "Access your orchard operations, workforce, finances, and climate observatory."
+msgstr "به عملیات باغ، نیروی کار، امور مالی و رصدخانه اقلیمی خود دسترسی داشته باشید."
 
 msgid "Enter your username or email"
 msgstr "نام کاربری یا ایمیل خود را وارد کنید"
@@ -201,17 +809,11 @@ msgstr "باغستان پلکانی کوهستانی در روشنای طلای�
 msgid "Classic Estate Ledger"
 msgstr "دفتر کل اصیل باغستان"
 
-msgid ""
-"The timeless harmony of a Persian garden, captured in a precise modern "
-"ledger."
+msgid "The timeless harmony of a Persian garden, captured in a precise modern ledger."
 msgstr "توازن ماندگار باغ ایرانی، ثبت‌شده در دفتر کلی دقیق و امروزی."
 
-msgid ""
-"Manage parcels, workforce, seasonal harvests, financial accounts, and "
-"hyperlocal climate in one serene workspace."
-msgstr ""
-"قطعات باغ، نیروی کار، برداشت‌های فصلی، حساب‌های مالی و اقلیم محلی را در یک "
-"فضای کاری آرام و یکپارچه مدیریت کنید."
+msgid "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace."
+msgstr "قطعات باغ، نیروی کار، برداشت‌های فصلی، حساب‌های مالی و اقلیم محلی را در یک فضای کاری آرام و یکپارچه مدیریت کنید."
 
 msgid "Choose a new password for your Classic Orchard account"
 msgstr "انتخاب گذرواژه جدید برای حساب کاربری باغستان کلاسیک"
@@ -249,11 +851,8 @@ msgstr "ثبت‌نام"
 msgid "Create Account"
 msgstr "ایجاد حساب کاربری"
 
-msgid ""
-"Enter your details to automatically provision your private orchard workspace."
-msgstr ""
-"مشخصات خود را وارد کنید تا فضای کاری اختصاصی باغستان شما به‌طور خودکار آماده "
-"شود."
+msgid "Enter your details to automatically provision your private orchard workspace."
+msgstr "مشخصات خود را وارد کنید تا فضای کاری اختصاصی باغستان شما به‌طور خودکار آماده شود."
 
 msgid "Orchard / Farm Name (optional)"
 msgstr "نام باغ / مزرعه (اختیاری)"
@@ -276,19 +875,111 @@ msgstr "کوشک سنگی و حوض آینه‌ای باغ اصیل ایرانی
 msgid "Every abundant harvest begins with disciplined stewardship and clarity."
 msgstr "هر برداشت پربرکت، از تدبیر منظم و شفافیت آغاز می‌شود."
 
-msgid ""
-"A calm, timeless commercial platform built for orchard owners and modern "
-"agricultural teams worldwide."
-msgstr ""
-"پلتفرمی آرام و ماندگار، ساخته‌شده برای باغداران و تیم‌های نوین کشاورزی در "
-"سراسر جهان."
+msgid "A calm, timeless commercial platform built for orchard owners and modern agricultural teams worldwide."
+msgstr "پلتفرمی آرام و ماندگار، ساخته‌شده برای باغداران و تیم‌های نوین کشاورزی در سراسر جهان."
 
-msgid ""
-"Classic multi-tenant orchard management platform for operations, workforce, "
-"finances, and climate."
-msgstr ""
-"پلتفرم کلاسیک و چندباغی مدیریت باغستان برای عملیات، نیروی کار، امور مالی و "
-"اقلیم."
+msgid "AI Agronomy Copilot"
+msgstr "دستیار هوشمند AI"
+
+#, python-format
+msgid "%(farm)s — Agentic AI Copilot"
+msgstr "%(farm)s — دستیار عامل‌گرای هوشمند"
+
+msgid "Autonomous multi-step Agentic AI Agronomy Copilot with real IoT/FAO-56 tool calling and Human-in-the-Loop approvals."
+msgstr "دستیار عامل‌گرای چندمرحله‌ای کشاورزی با فراخوانی ابزارهای واقعی IoT و FAO-56 و تایید انسانی (HITL)."
+
+msgid "Agentic AI · Perception · Tool Calling · Human-in-the-Loop"
+msgstr "هوش مصنوعی عامل‌گرا · ادراک · فراخوانی ابزار · نظارت انسانی"
+
+msgid "AI Agronomy Copilot & Action Queue"
+msgstr "دستیار هوشمند کشاورزی و صف تایید اقدامات"
+
+msgid "Autonomous orchard intelligence that inspects live IoT sensors, FAO-56 water balance, disease pressure, and finances — proposing safe actions for your one-click approval."
+msgstr "هوش باغداری خودکار که سنسورهای زنده IoT، تراز آبی FAO-56، فشار بیماری‌ها و امور مالی را تحلیل می‌کند و اقدامات ایمن را برای تایید تک‌کلیکی شما پیشنهاد می‌دهد."
+
+msgid "IoT Observatory"
+msgstr "رصدخانه IoT"
+
+msgid "Launch Agentic Agronomy Inspection"
+msgstr "شروع بازرسی هوشمند عامل‌گرا"
+
+msgid "Ask a complex operational question or launch a full multi-tool orchard patrol"
+msgstr "یک پرسش تخصصی مطرح کنید یا پایش کامل چندابزاری باغ را آغاز نمایید"
+
+msgid "HITL Safe Mode"
+msgstr "حالت ایمن تایید انسانی"
+
+msgid "e.g. Inspect soil moisture, VPD, disease risk, and propose today’s irrigation plan..."
+msgstr "مثلاً: رطوبت خاک، VPD و ریسک قارچی را بررسی کن و برنامه آبیاری امروز را پیشنهاد بده..."
+
+msgid "Run AI Inspection"
+msgstr "اجرای بازرسی هوشمند"
+
+msgid "Quick Missions:"
+msgstr "مأموریت‌های سریع:"
+
+msgid "Pending Human-in-the-Loop Approvals"
+msgstr "پیشنهادهای در انتظار تایید انسانی (HITL)"
+
+msgid "No irrigation valve or field operation is executed until an authorized operator approves it"
+msgstr "هیچ شیر آبیاری یا عملیات میدانی پیش از تایید مدیر مجاز اجرا نمی‌شود"
+
+msgid "pending"
+msgstr "در انتظار"
+
+msgid "Approve & Execute"
+msgstr "تایید و اجرا"
+
+msgid "Reject"
+msgstr "رد کردن"
+
+msgid "Requires Owner, Manager, or Agronomist role to approve."
+msgstr "تایید نیازمند نقش مالک، مدیر اجرایی یا کارشناس کشاورزی است."
+
+msgid "No pending AI proposals"
+msgstr "پیشنهاد هوش مصنوعی در صف تایید وجود ندارد"
+
+msgid "Run an AI Agronomy Inspection above to analyze sensors, climate, and finances and generate actionable proposals."
+msgstr "برای تحلیل سنسورها، اقلیم و امور مالی و دریافت پیشنهادهای اجرایی، بازرسی هوشمند بالا را اجرا کنید."
+
+msgid "Latest Executive Synthesis"
+msgstr "آخرین جمع‌بندی اجرایی"
+
+msgid "Confidence"
+msgstr "اطمینان"
+
+msgid "No AI inspections recorded yet"
+msgstr "هنوز بازرسی هوشمندی ثبت نشده است"
+
+msgid "Click a quick mission above to run your first multi-tool orchard inspection."
+msgstr "روی یکی از مأموریت‌های سریع بالا کلیک کنید تا نخستین بازرسی چندابزاری باغ اجرا شود."
+
+msgid "Agentic ReAct Tool Execution Trace"
+msgstr "ردپای اجرای ابزارهای ReAct ایجنت"
+
+msgid "Transparent audit log of every tool invoked by the AI Agent"
+msgstr "گزارش شفاف تمام ابزارهایی که ایجنت هوشمند فراخوانی کرده است"
+
+msgid "steps"
+msgstr "گام"
+
+msgid "No tool trace yet"
+msgstr "هنوز ردپای ابزاری ثبت نشده است"
+
+msgid "Every sensor lookup, FAO-56 calculation, and proposal call is logged here step-by-step."
+msgstr "هر استعلام سنسور، محاسبه FAO-56 و ثبت پیشنهاد به‌صورت گام‌به‌گام اینجا نمایش داده می‌شود."
+
+msgid "Human-in-the-Loop Decision Audit"
+msgstr "ممیزی تصمیمات تایید انسانی"
+
+msgid "Approved, executed, and rejected AI recommendations"
+msgstr "پیشنهادهای تاییدشده، اجراشده و ردشده هوش مصنوعی"
+
+msgid "Execution Outcome"
+msgstr "نتیجه اجرا"
+
+msgid "Classic multi-tenant orchard management platform for operations, workforce, finances, and climate."
+msgstr "پلتفرم کلاسیک و چندباغی مدیریت باغستان برای عملیات، نیروی کار، امور مالی و اقلیم."
 
 msgid "Classic Orchard"
 msgstr "باغستان کلاسیک"
@@ -322,6 +1013,12 @@ msgstr "رصدخانه اقلیمی"
 
 msgid "Alerts & Reminders"
 msgstr "هشدارها و یادآورها"
+
+msgid "Smart Ag & AI"
+msgstr "کشاورزی نوین و AI"
+
+msgid "IoT & Precision Ag"
+msgstr "IoT و کشاورزی دقیق"
 
 msgid "Management & API"
 msgstr "مدیریت و API"
@@ -363,12 +1060,8 @@ msgstr "تنظیمات باغ"
 msgid "%(farm)s Finances"
 msgstr "امور مالی %(farm)s"
 
-msgid ""
-"Manage masked bank accounts, budgets, and live orchard income and expense "
-"ledger."
-msgstr ""
-"مدیریت حساب‌های بانکی پوشش‌داده‌شده، بودجه‌ها و دفتر کل زنده درآمد و هزینه‌های "
-"باغ."
+msgid "Manage masked bank accounts, budgets, and live orchard income and expense ledger."
+msgstr "مدیریت حساب‌های بانکی پوشش‌داده‌شده، بودجه‌ها و دفتر کل زنده درآمد و هزینه‌های باغ."
 
 msgid "Treasury & Accounting"
 msgstr "خزانه‌داری و حسابداری"
@@ -376,11 +1069,8 @@ msgstr "خزانه‌داری و حسابداری"
 msgid "Billing, Accounts & Financial Ledger"
 msgstr "امور مالی، حساب‌ها و دفتر کل مالی"
 
-msgid ""
-"Log harvest revenue and orchard expenses with atomic account balance updates."
-msgstr ""
-"درآمد فروش محصول و هزینه‌های باغ را با به‌روزرسانی آنی و دقیق مانده حساب‌ها ثبت "
-"کنید."
+msgid "Log harvest revenue and orchard expenses with atomic account balance updates."
+msgstr "درآمد فروش محصول و هزینه‌های باغ را با به‌روزرسانی آنی و دقیق مانده حساب‌ها ثبت کنید."
 
 msgid "Export CSV"
 msgstr "خروجی CSV"
@@ -443,9 +1133,7 @@ msgid "No bank cards added yet"
 msgstr "هنوز کارت بانکی ثبت نشده است"
 
 msgid "Add your orchard accounts so every transaction automatically balances."
-msgstr ""
-"حساب‌های بانکی باغ خود را بیفزایید تا هر تراکنش به‌طور خودکار در تراز حساب "
-"اعمال شود."
+msgstr "حساب‌های بانکی باغ خود را بیفزایید تا هر تراکنش به‌طور خودکار در تراز حساب اعمال شود."
 
 msgid "General Transaction Ledger"
 msgstr "دفتر کل تراکنش‌ها"
@@ -520,11 +1208,8 @@ msgstr "ثبت سند"
 msgid "%(farm)s Overview"
 msgstr "نمای کلی %(farm)s"
 
-msgid ""
-"Live commercial overview of orchard finances, workforce, operations, and "
-"activity chronicle."
-msgstr ""
-"نمای کلی زنده از امور مالی، نیروی کار، عملیات و رویدادنامه فعالیت‌های باغستان."
+msgid "Live commercial overview of orchard finances, workforce, operations, and activity chronicle."
+msgstr "نمای کلی زنده از امور مالی، نیروی کار، عملیات و رویدادنامه فعالیت‌های باغستان."
 
 msgid "ha"
 msgstr "هکتار"
@@ -534,12 +1219,8 @@ msgid "Welcome, %(user)s"
 msgstr "خوش آمدید، %(user)s"
 
 #, python-format
-msgid ""
-"Live summary of financial balance, workforce readiness, operations, and "
-"recent chronicle for %(farm)s."
-msgstr ""
-"خلاصه زنده تراز مالی، آمادگی نیروی کار، عملیات جاری و رویدادنامه اخیر "
-"%(farm)s."
+msgid "Live summary of financial balance, workforce readiness, operations, and recent chronicle for %(farm)s."
+msgstr "خلاصه زنده تراز مالی، آمادگی نیروی کار، عملیات جاری و رویدادنامه اخیر %(farm)s."
 
 msgid "New Operation"
 msgstr "عملیات جدید"
@@ -568,9 +1249,6 @@ msgstr "آماده اعزام به باغ"
 #, python-format
 msgid "Total registered: %(count)s"
 msgstr "کل ثبت‌شده: %(count)s"
-
-msgid "Active"
-msgstr "فعال"
 
 msgid "Completed Operations"
 msgstr "عملیات تکمیل‌شده"
@@ -662,9 +1340,6 @@ msgstr "ساعت"
 msgid "Unassigned"
 msgstr "تعیین‌نشده"
 
-msgid "Completed"
-msgstr "تکمیل‌شده"
-
 msgid "In Progress"
 msgstr "در حال اجرا"
 
@@ -674,12 +1349,8 @@ msgstr "آیا این عملیات حذف شود؟"
 msgid "No operations logged yet"
 msgstr "هنوز عملیاتی ثبت نشده است"
 
-msgid ""
-"Click 'New Operation' to schedule seasonal orchard work such as pruning, "
-"spraying, irrigation, or harvest."
-msgstr ""
-"برای برنامه‌ریزی کارهای فصلی باغ مانند هرس، سم‌پاشی، آبیاری یا برداشت محصول، "
-"روی «عملیات جدید» کلیک کنید."
+msgid "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest."
+msgstr "برای برنامه‌ریزی کارهای فصلی باغ مانند هرس، سم‌پاشی، آبیاری یا برداشت محصول، روی «عملیات جدید» کلیک کنید."
 
 msgid "Live Orchard Chronicle"
 msgstr "رویدادنامه زنده باغستان"
@@ -694,11 +1365,8 @@ msgstr "%(ago)s پیش"
 msgid "No activity recorded yet"
 msgstr "هنوز فعالیتی ثبت نشده است"
 
-msgid ""
-"Every operation or financial transaction will automatically appear in this "
-"live chronicle."
-msgstr ""
-"هر عملیات یا تراکنش مالی به‌طور خودکار در این رویدادنامه زنده ثبت می‌شود."
+msgid "Every operation or financial transaction will automatically appear in this live chronicle."
+msgstr "هر عملیات یا تراکنش مالی به‌طور خودکار در این رویدادنامه زنده ثبت می‌شود."
 
 msgid "Create New Operation"
 msgstr "ایجاد عملیات جدید"
@@ -708,9 +1376,6 @@ msgstr "بستن"
 
 msgid "Operation Title"
 msgstr "عنوان عملیات"
-
-msgid "Land Parcel"
-msgstr "قطعه باغ"
 
 msgid "Work Hours"
 msgstr "ساعات کار"
@@ -754,11 +1419,8 @@ msgstr "ذخیره تغییرات"
 msgid "%(farm)s Workspace"
 msgstr "فضای کاری %(farm)s"
 
-msgid ""
-"Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer "
-"tokens."
-msgstr ""
-"مدیریت تنظیمات چندباغی، نقش‌های دسترسی تیم (RBAC) و کلیدهای Bearer در OpenAPI."
+msgid "Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer tokens."
+msgstr "مدیریت تنظیمات چندباغی، نقش‌های دسترسی تیم (RBAC) و کلیدهای Bearer در OpenAPI."
 
 msgid "Multi-Tenant Organization Settings"
 msgstr "تنظیمات سازمانی چندباغی"
@@ -766,13 +1428,8 @@ msgstr "تنظیمات سازمانی چندباغی"
 msgid "Orchard Profile, Team & API Keys"
 msgstr "مشخصات باغستان، تیم و کلیدهای API"
 
-msgid ""
-"Configure coordinates and currency, create new orchard workspaces, assign "
-"team roles (RBAC), and connect mobile apps via OpenAPI."
-msgstr ""
-"مختصات جغرافیایی و واحد پول را تنظیم کنید، فضای کاری باغستان جدید بسازید، "
-"نقش‌های تیم (RBAC) را تعیین نمایید و اپلیکیشن‌های موبایل را از طریق OpenAPI "
-"متصل کنید."
+msgid "Configure coordinates and currency, create new orchard workspaces, assign team roles (RBAC), and connect mobile apps via OpenAPI."
+msgstr "مختصات جغرافیایی و واحد پول را تنظیم کنید، فضای کاری باغستان جدید بسازید، نقش‌های تیم (RBAC) را تعیین نمایید و اپلیکیشن‌های موبایل را از طریق OpenAPI متصل کنید."
 
 msgid "Interactive API Docs"
 msgstr "مستندات تعاملی API"
@@ -845,9 +1502,7 @@ msgid "API Access Keys (Mobile & Integrations)"
 msgstr "کلیدهای دسترسی API (موبایل و یکپارچه‌سازی)"
 
 msgid "Keys are stored hashed and authenticate via Bearer Auth"
-msgstr ""
-"کلیدها به‌صورت رمزنگاری‌شده (هش) ذخیره می‌شوند و از طریق Bearer Auth احراز هویت "
-"می‌گردند"
+msgstr "کلیدها به‌صورت رمزنگاری‌شده (هش) ذخیره می‌شوند و از طریق Bearer Auth احراز هویت می‌گردند"
 
 msgid "Revoke"
 msgstr "لغو دسترسی"
@@ -864,6 +1519,211 @@ msgstr "ایجاد فضای کاری باغستان جدید"
 msgid "Create Workspace"
 msgstr "ایجاد فضای کاری"
 
+#, python-format
+msgid "%(farm)s — IoT Observatory"
+msgstr "%(farm)s — رصدخانه IoT"
+
+msgid "Live IoT field sensors, FAO-56 evapotranspiration, VPD, disease risk, automation rules, and smart irrigation control."
+msgstr "سنسورهای میدانی IoT، تبخیر-تعرق FAO-56، کمبود فشار بخار VPD، ریسک بیماری، قوانین اتوماسیون و کنترل آبیاری هوشمند."
+
+msgid "Precision Agriculture & Edge Telemetry"
+msgstr "کشاورزی دقیق و تله‌متری لبه‌ای"
+
+msgid "IoT Field Sensors & Smart Irrigation"
+msgstr "سنسورهای میدانی IoT و آبیاری هوشمند"
+
+msgid "Monitor root-zone soil moisture, EC/pH, canopy VPD, FAO-56 crop water demand (ET0/ETc), and safety-guarded irrigation controllers."
+msgstr "پایش رطوبت ناحیه ریشه، شوری و اسیدیته خاک، VPD تاج پوشش، نیاز آبی گیاه (ET0/ETc) و کنترلرهای ایمن آبیاری."
+
+msgid "Simulate Live Telemetry"
+msgstr "شبیه‌سازی تله‌متری زنده"
+
+msgid "Add IoT Device"
+msgstr "افزودن دستگاه IoT"
+
+msgid "Control Valve"
+msgstr "کنترل شیر آبیاری"
+
+#, python-format
+msgid "Provisioned hardware ingestion key for '%(name)s' (shown only once):"
+msgstr "کلید سخت‌افزاری ثبت داده برای «%(name)s» (تنها یک‌بار نمایش داده می‌شود):"
+
+msgid "POST telemetry JSON to"
+msgstr "ارسال JSON تله‌متری با متد POST به"
+
+msgid "with header"
+msgstr "با هدر"
+
+msgid "Precision Agriculture KPIs"
+msgstr "شاخص‌های کلیدی کشاورزی دقیق"
+
+msgid "Online IoT Nodes"
+msgstr "گره‌های IoT آنلاین"
+
+msgid "of %(total)s nodes"
+msgstr "از %(total)s گره"
+
+#, python-format
+msgid "%(count)s readings (24h)"
+msgstr "%(count)s قرائت (۲۴ ساعت)"
+
+msgid "Low Battery"
+msgstr "باتری ضعیف"
+
+msgid "Healthy"
+msgstr "سالم"
+
+msgid "Avg Soil Moisture"
+msgstr "میانگین رطوبت خاک"
+
+#, python-format
+msgid "Target root-zone: 38–48%%"
+msgstr "بازه مطلوب ریشه: ۳۸–۴۸%%"
+
+msgid "Root Zone"
+msgstr "ناحیه ریشه"
+
+msgid "FAO-56 Reference ET0"
+msgstr "تبخیر-تعرق مرجع FAO-56"
+
+msgid "mm/day"
+msgstr "میلی‌متر/روز"
+
+msgid "Canopy VPD"
+msgstr "VPD تاج پوشش"
+
+msgid "FAO-56"
+msgstr "FAO-56"
+
+msgid "Peak Fungal Risk"
+msgstr "اوج ریسک قارچی"
+
+msgid "Leaf wetness & humidity index"
+msgstr "شاخص خیسی برگ و رطوبت"
+
+msgid "High"
+msgstr "بالا"
+
+msgid "Watch"
+msgstr "پایش"
+
+msgid "Safe"
+msgstr "ایمن"
+
+msgid "Live Root-Zone Moisture & VPD Curve"
+msgstr "منحنی زنده رطوبت ریشه و VPD"
+
+msgid "Recent telemetry stream across orchard sensor nodes"
+msgstr "جریان اخیر داده‌های تله‌متری گره‌های سنسور باغ"
+
+msgid "Ask AI Copilot"
+msgstr "پرسش از دستیار AI"
+
+msgid "IoT sensor telemetry chart"
+msgstr "نمودار تله‌متری سنسورهای IoT"
+
+msgid "Actuator Command Queue"
+msgstr "صف فرمان‌های عملگر"
+
+msgid "Audited irrigation valve & pump dispatches"
+msgstr "گزارش فرمان‌های ارسال‌شده به شیرها و پمپ‌ها"
+
+msgid "min"
+msgstr "دقیقه"
+
+msgid "No actuator commands yet"
+msgstr "هنوز فرمانی برای عملگرها ثبت نشده است"
+
+msgid "Commands issued manually, by rules, or approved via AI Copilot appear here."
+msgstr "فرمان‌های دستی، خودکار یا تاییدشده از طریق دستیار AI در اینجا نمایش داده می‌شوند."
+
+msgid "Per-Parcel Precision Agronomy & Irrigation Plan"
+msgstr "برنامه کشاورزی دقیق و آبیاری به‌تفکیک قطعه"
+
+msgid "Real-time crop water balance (ETc), moisture deficit, VPD, fungal pressure, and EC/pH health"
+msgstr "تراز آبی زنده محصول (ETc)، کمبود رطوبت، VPD، فشار قارچی و سلامت شیمیایی خاک"
+
+msgid "Parcel Name"
+msgstr "نام قطعه"
+
+msgid "Soil Moisture (%%)"
+msgstr "رطوبت خاک (%%)"
+
+msgid "Crop ETc"
+msgstr "نیاز آبی ETc"
+
+msgid "Recommended Irrigation"
+msgstr "آبیاری پیشنهادی"
+
+msgid "Fungal Risk"
+msgstr "ریسک قارچی"
+
+msgid "Root-Zone EC / pH"
+msgstr "EC / pH ناحیه ریشه"
+
+msgid "No land parcels registered"
+msgstr "هیچ قطعه باغی ثبت نشده است"
+
+msgid "Add orchard blocks in Registers & Tables to compute per-parcel ETc and irrigation recommendations."
+msgstr "برای محاسبه ETc و برنامه آبیاری هر قطعه، بلوک‌های باغ را در بخش دفاتر و جداول ثبت کنید."
+
+msgid "Connected Field Devices"
+msgstr "دستگاه‌های میدانی متصل"
+
+msgid "Authenticated via SHA-256 X-Device-Key (HTTP, MQTT, LoRaWAN)"
+msgstr "احراز هویت با کلید هش‌شده X-Device-Key (HTTP، MQTT، LoRaWAN)"
+
+msgid "Type & Protocol"
+msgstr "نوع و پروتکل"
+
+msgid "Battery / Signal"
+msgstr "باتری / سیگنال"
+
+msgid "Remove this IoT device?"
+msgstr "این دستگاه IoT حذف شود؟"
+
+msgid "No IoT devices registered yet"
+msgstr "هنوز دستگاه IoT ثبت نشده است"
+
+msgid "Click 'Simulate Live Telemetry' to bootstrap digital-twin sensors, or provision a physical ESP32/LoRaWAN node."
+msgstr "برای راه‌اندازی سریع دوقلوی دیجیتال روی «شبیه‌سازی تله‌متری زنده» کلیک کنید یا یک گره واقعی ESP32/LoRaWAN ثبت نمایید."
+
+msgid "Safety-Guarded Automation Rules"
+msgstr "قوانین اتوماسیون با محافظ ایمنی"
+
+msgid "Threshold triggers with cooldown & frost-lock protection"
+msgstr "قوانین آستانه‌ای مجهز به زمان وقفه و قفل ایمنی سرمازدگی"
+
+msgid "Trigger Condition"
+msgstr "شرط فعال‌سازی"
+
+msgid "Paused"
+msgstr "متوقف"
+
+msgid "No automation rules configured"
+msgstr "هنوز قانون اتوماسیونی تعریف نشده است"
+
+msgid "Create threshold rules to alert operators or propose irrigation actions automatically."
+msgstr "قوانین آستانه‌ای بسازید تا هشدارها یا پیشنهادهای آبیاری به‌صورت خودکار تولید شوند."
+
+msgid "Provision New IoT Device"
+msgstr "ثبت دستگاه IoT جدید"
+
+msgid "Provision & Issue Key"
+msgstr "ثبت و صدور کلید"
+
+msgid "Create Automation Rule"
+msgstr "ایجاد قانون اتوماسیون"
+
+msgid "Save Rule"
+msgstr "ذخیره قانون"
+
+msgid "Manual Irrigation / Valve Command"
+msgstr "فرمان دستی آبیاری / شیر"
+
+msgid "Queue Command"
+msgstr "ثبت فرمان در صف"
+
 msgid "Please review and fix the following errors:"
 msgstr "لطفاً خطاهای زیر را بررسی و برطرف کنید:"
 
@@ -871,9 +1731,7 @@ msgstr "لطفاً خطاهای زیر را بررسی و برطرف کنید:"
 msgid "%(farm)s Alerts"
 msgstr "هشدارهای %(farm)s"
 
-msgid ""
-"Manage climate, irrigation, spraying, and equipment reminders for your "
-"orchard."
+msgid "Manage climate, irrigation, spraying, and equipment reminders for your orchard."
 msgstr "مدیریت یادآورهای اقلیمی، آبیاری، سم‌پاشی و تجهیزات برای باغستان شما."
 
 msgid "Proactive Monitoring"
@@ -883,11 +1741,8 @@ msgid "Operational Alerts & Reminders"
 msgstr "هشدارها و یادآورهای عملیاتی"
 
 #, python-format
-msgid ""
-"Track seasonal irrigation, spraying, maintenance, and financial reminders "
-"for %(farm)s."
-msgstr ""
-"یادآورهای فصلی آبیاری، سم‌پاشی، نگهداری و امور مالی %(farm)s را پیگیری کنید."
+msgid "Track seasonal irrigation, spraying, maintenance, and financial reminders for %(farm)s."
+msgstr "یادآورهای فصلی آبیاری، سم‌پاشی، نگهداری و امور مالی %(farm)s را پیگیری کنید."
 
 msgid "Mark all as read"
 msgstr "علامت‌گذاری همه به‌عنوان خوانده‌شده"
@@ -914,9 +1769,7 @@ msgstr "خوانده شد"
 msgid "No alerts or reminders yet"
 msgstr "هنوز هشدار یا یادآوری ثبت نشده است"
 
-msgid ""
-"Create reminders for spraying windows, equipment maintenance, or seasonal "
-"deadlines."
+msgid "Create reminders for spraying windows, equipment maintenance, or seasonal deadlines."
 msgstr "برای زمان‌بندی سم‌پاشی، سرویس تجهیزات یا سررسیدهای فصلی یادآور بسازید."
 
 msgid "Create New Reminder"
@@ -941,9 +1794,7 @@ msgstr "انتخاب زبان"
 msgid "%(farm)s Registers"
 msgstr "دفاتر %(farm)s"
 
-msgid ""
-"Manage land parcels, orchard workforce, crops, and agricultural equipment "
-"registers."
+msgid "Manage land parcels, orchard workforce, crops, and agricultural equipment registers."
 msgstr "مدیریت دفاتر قطعات باغ، نیروی کار، محصولات و تجهیزات کشاورزی."
 
 msgid "Unified Resource Archive"
@@ -992,9 +1843,6 @@ msgstr "قطعات و بلوک‌های باغ"
 msgid "Area, primary crop, tree count, and irrigation method per block"
 msgstr "مساحت، محصول اصلی، تعداد درختان و روش آبیاری هر قطعه"
 
-msgid "Parcel Name"
-msgstr "نام قطعه"
-
 msgid "Primary Crop"
 msgstr "محصول اصلی"
 
@@ -1013,12 +1861,8 @@ msgstr "خاک"
 msgid "Delete this parcel?"
 msgstr "آیا این قطعه باغ حذف شود؟"
 
-msgid "No land parcels registered"
-msgstr "هیچ قطعه باغی ثبت نشده است"
-
 msgid "Add orchard blocks to link crops and operations accurately."
-msgstr ""
-"قطعات باغ را ثبت کنید تا محصولات و عملیات به‌دقت به آن‌ها پیوند داده شوند."
+msgstr "قطعات باغ را ثبت کنید تا محصولات و عملیات به‌دقت به آن‌ها پیوند داده شوند."
 
 msgid "Workforce & Specialists"
 msgstr "نیروی کار و متخصصان"
@@ -1038,9 +1882,6 @@ msgstr "مهارت / نقش"
 msgid "Daily Wage"
 msgstr "دستمزد روزانه"
 
-msgid "Status"
-msgstr "وضعیت"
-
 msgid "Last Collaboration"
 msgstr "آخرین همکاری"
 
@@ -1057,8 +1898,7 @@ msgid "No workers registered"
 msgstr "هیچ نیروی کاری ثبت نشده است"
 
 msgid "Add your orchard team to assign them to seasonal operations."
-msgstr ""
-"اعضای تیم باغ خود را ثبت کنید تا بتوانید آن‌ها را به عملیات فصلی اختصاص دهید."
+msgstr "اعضای تیم باغ خود را ثبت کنید تا بتوانید آن‌ها را به عملیات فصلی اختصاص دهید."
 
 msgid "Products & Crops"
 msgstr "محصولات و برداشت‌ها"
@@ -1088,8 +1928,7 @@ msgid "No products registered"
 msgstr "هیچ محصولی ثبت نشده است"
 
 msgid "Register orchard crops to track yield estimates and budgets."
-msgstr ""
-"محصولات باغ را ثبت کنید تا برآورد برداشت و بودجه آن‌ها را پیگیری نمایید."
+msgstr "محصولات باغ را ثبت کنید تا برآورد برداشت و بودجه آن‌ها را پیگیری نمایید."
 
 msgid "Equipment & Machinery Inventory"
 msgstr "فهرست تجهیزات و ماشین‌آلات"
@@ -1102,9 +1941,6 @@ msgstr "قلم"
 
 msgid "Quantity"
 msgstr "تعداد"
-
-msgid "Condition"
-msgstr "وضعیت فنی"
 
 msgid "Central Barn"
 msgstr "انبار مرکزی"
@@ -1177,12 +2013,8 @@ msgstr "ذخیره تجهیز"
 msgid "%(farm)s Climate"
 msgstr "اقلیم %(farm)s"
 
-msgid ""
-"Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and "
-"spraying wind advisories."
-msgstr ""
-"شاخص‌های زنده اقلیم کشاورزی، درجه-روز رشد (GDD)، وضعیت سرمازدگی و توصیه‌های "
-"باد برای سم‌پاشی."
+msgid "Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and spraying wind advisories."
+msgstr "شاخص‌های زنده اقلیم کشاورزی، درجه-روز رشد (GDD)، وضعیت سرمازدگی و توصیه‌های باد برای سم‌پاشی."
 
 msgid "Hyperlocal Agro-Meteorology"
 msgstr "هواشناسی کشاورزی محلی"
@@ -1191,11 +2023,8 @@ msgstr "هواشناسی کشاورزی محلی"
 msgid "Climate Observatory — %(farm)s"
 msgstr "رصدخانه اقلیمی — %(farm)s"
 
-msgid ""
-"Atmospheric conditions, wind speed, thermal growth units (GDD), and safe "
-"spraying & irrigation windows."
-msgstr ""
-"وضعیت جوی، سرعت باد، درجه-روز رشد (GDD) و بازه‌های ایمن برای سم‌پاشی و آبیاری."
+msgid "Atmospheric conditions, wind speed, thermal growth units (GDD), and safe spraying & irrigation windows."
+msgstr "وضعیت جوی، سرعت باد، درجه-روز رشد (GDD) و بازه‌های ایمن برای سم‌پاشی و آبیاری."
 
 msgid "Baseline climate data (OpenWeather API key not set)"
 msgstr "داده‌های اقلیمی پایه (کلید API سرویس OpenWeather تنظیم نشده است)"
@@ -1262,9 +2091,6 @@ msgstr "فشار هوا"
 
 msgid "No active user found with that username or email."
 msgstr "هیچ کاربر فعالی با این نام کاربری یا نشانی ایمیل یافت نشد."
-
-msgid "Whole Orchard (No Specific Parcel)"
-msgstr "کل باغستان (بدون قطعه مشخص)"
 
 msgid "e.g. 6104337845947852 (only last 4 digits stored)"
 msgstr "مثلاً 6104337845947852 (تنها ۴ رقم پایانی ذخیره می‌شود)"
@@ -1367,9 +2193,6 @@ msgstr "برداشت محصول"
 
 msgid "Fertilizing"
 msgstr "کوددهی"
-
-msgid "Maintenance"
-msgstr "نگهداری و تعمیرات"
 
 msgid "Other Operations"
 msgstr "سایر عملیات"
@@ -1552,12 +2375,8 @@ msgstr "باغستان %(name)s"
 msgid "Welcome to Classic Orchard"
 msgstr "به باغستان کلاسیک خوش آمدید"
 
-msgid ""
-"Register your land parcels, team, crops, and financial ledger so analytics "
-"and climate advisories stay live."
-msgstr ""
-"قطعات باغ، تیم، محصولات و دفتر کل مالی خود را ثبت کنید تا تحلیل‌ها و توصیه‌های "
-"اقلیمی همیشه زنده بمانند."
+msgid "Register your land parcels, team, crops, and financial ledger so analytics and climate advisories stay live."
+msgstr "قطعات باغ، تیم، محصولات و دفتر کل مالی خود را ثبت کنید تا تحلیل‌ها و توصیه‌های اقلیمی همیشه زنده بمانند."
 
 msgid "Onboarding"
 msgstr "راه‌اندازی اولیه"
@@ -1592,31 +2411,16 @@ msgstr "هشدار سرمازدگی"
 msgid "Overnight Watch"
 msgstr "پایش شبانه"
 
-msgid "Safe"
-msgstr "ایمن"
+#, python-format
+msgid "Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone spraying to calm early morning hours."
+msgstr "سرعت باد (%(wind)s کیلومتر بر ساعت) از حد ایمن سم‌پاشی بیشتر است؛ سم‌پاشی را به ساعات آرام بامداد موکول کنید."
+
+msgid "Overnight temperatures may dip near freezing; protect young saplings and check irrigation lines."
+msgstr "دمای شبانه ممکن است به نزدیکی نقطه انجماد برسد؛ از نهال‌های جوان محافظت کنید و خطوط آبیاری را بررسی نمایید."
 
 #, python-format
-msgid ""
-"Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone "
-"spraying to calm early morning hours."
-msgstr ""
-"سرعت باد (%(wind)s کیلومتر بر ساعت) از حد ایمن سم‌پاشی بیشتر است؛ سم‌پاشی را "
-"به ساعات آرام بامداد موکول کنید."
-
-msgid ""
-"Overnight temperatures may dip near freezing; protect young saplings and "
-"check irrigation lines."
-msgstr ""
-"دمای شبانه ممکن است به نزدیکی نقطه انجماد برسد؛ از نهال‌های جوان محافظت کنید "
-"و خطوط آبیاری را بررسی نمایید."
-
-#, python-format
-msgid ""
-"Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable "
-"for spraying, pruning, and irrigation."
-msgstr ""
-"سرعت باد (%(wind)s کیلومتر بر ساعت) و شرایط کنونی جوی برای سم‌پاشی، هرس و "
-"آبیاری مساعد است."
+msgid "Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable for spraying, pruning, and irrigation."
+msgstr "سرعت باد (%(wind)s کیلومتر بر ساعت) و شرایط کنونی جوی برای سم‌پاشی، هرس و آبیاری مساعد است."
 
 msgid "You do not have permission to manage land parcels."
 msgstr "شما دسترسی مدیریت قطعات باغ را ندارید."
@@ -1903,9 +2707,7 @@ msgid "Team membership for '%(user)s' saved."
 msgstr "عضویت تیمی برای «%(user)s» ذخیره شد."
 
 msgid "New API key generated. Copy it now as it will not be shown again."
-msgstr ""
-"کلید API جدید ساخته شد. همین اکنون آن را کپی کنید، زیرا دوباره نمایش داده "
-"نخواهد شد."
+msgstr "کلید API جدید ساخته شد. همین اکنون آن را کپی کنید، زیرا دوباره نمایش داده نخواهد شد."
 
 msgid "API key revoked."
 msgstr "کلید API لغو شد."
