@@ -30,8 +30,17 @@ erDiagram
     Farm ||--o{ FinancialTransaction : "records"
     Farm ||--o{ OrchardAlert : "triggers"
     Farm ||--o{ ActivityLog : "audits"
+    Farm ||--o{ IoTDevice : "connects"
+    Farm ||--o{ AutomationRule : "automates"
+    Farm ||--o{ ActuatorCommand : "dispatches"
+    Farm ||--o{ AgentRun : "audits_ai"
+    Farm ||--o{ AgentActionProposal : "queues_hitl"
     Parcel ||--o{ Project : "hosts"
     Parcel ||--o{ Product : "produces"
+    Parcel ||--o{ IoTDevice : "monitors"
+    IoTDevice ||--o{ SensorReading : "streams"
+    IoTDevice ||--o{ ActuatorCommand : "executes"
+    AgentRun ||--o{ AgentActionProposal : "proposes"
     Worker }o--o{ Project : "assigned"
     Card ||--o{ FinancialTransaction : "balances"
 ```
@@ -51,6 +60,12 @@ erDiagram
 | `website` | `Card` | PCI-safe bank account record: on save, full card numbers are automatically stripped and stored exclusively as `•••• •••• •••• <last4>` plus `card_last4`. |
 | `website` | `FinancialTransaction` | Immutable income/expense ledger entries linked optionally to a `Card`, `Project`, or `Product`. |
 | `website` | `OrchardAlert` / `ActivityLog` | Operational reminders (`info`, `success`, `warning`, `danger`) and tenant-scoped audit trail. |
+| `iot` | `IoTDevice` | Physical or digital-twin sensor/actuator node authenticated via SHA-256 hashed `X-Device-Key` (`iot_...`), tracking protocol, battery, and RSSI. |
+| `iot` | `SensorReading` | Time-series indexed telemetry packet (soil moisture, soil/air temp, RH, EC, pH, leaf wetness, water flow). |
+| `iot` | `AutomationRule` | Threshold trigger with cooldown and frost-lock (`≤ 1.5 °C`) safety interlock supporting alerts, HITL AI proposals, or valve commands. |
+| `iot` | `ActuatorCommand` | Audited valve/pump command queue supporting edge polling (`pending` → `dispatched`) and hardware ACK (`executed`/`failed`/`cancelled`). |
+| `agent` | `AgentRun` | Persisted ReAct execution record storing goal, mode, engine (`gemini`/`openai`/`neuro_symbolic`), confidence, latency, executive synthesis, and tool execution trace. |
+| `agent` | `AgentActionProposal` | Human-in-the-Loop (HITL) proposal (`actuator_command`, `schedule_operation`, `create_alert`) gated by explicit RBAC-checked approval before atomic execution. |
 
 ---
 
@@ -66,8 +81,8 @@ Tenant resolution executes automatically on every authenticated request:
 
 | Capability | `owner` | `manager` | `agronomist` | `accountant` | `worker` |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| View dashboard, registers, ledger, weather & alerts | ✅ | ✅ | ✅ | ✅ | ✅ |
-| `can_manage_operations` (Parcels, Workers, Operations, Crops, Equipment) | ✅ | ✅ | ✅ | ❌ | ❌ |
+| View dashboard, registers, ledger, weather, IoT telemetry & AI runs | ✅ | ✅ | ✅ | ✅ | ✅ |
+| `can_manage_operations` (Parcels, Workers, Operations, IoT Devices/Rules/Valves, **Approve/Reject AI HITL Proposals**) | ✅ | ✅ | ✅ | ❌ | ❌ |
 | `can_manage_finance` (Bank Cards, Ledger Transactions, Financial Mutations) | ✅ | ✅ | ❌ | ✅ | ❌ |
 | `can_manage_farm` (Farm Settings, Coordinates, Team RBAC Invites) | ✅ | ✅ | ❌ | ❌ | ❌ |
 | Issue / Revoke personal API Tokens | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -85,17 +100,11 @@ All financial entries are processed through `create_financial_transaction()` in 
 
 ---
 
-## 5. Agro-Climate Intelligence & Spatial Caching
+## 5. Agro-Climate, Precision Agronomy (IoT) & Agentic AI
 
-`fetch_farm_weather(farm)` in `website/services.py` provides hyperlocal meteorological insights:
-
-- **Spatial & Language Cache Key**: Coordinates are rounded to `0.01°` (~1.1 km grid cell) and combined with the mapped OpenWeatherMap language code (`orchard_weather_cell_{lat}_{lon}_{owm_lang}_v3`) for 15 minutes (`900s`), minimizing external API quota usage across neighboring farms while avoiding cross-language cache leakage.
-- **Graceful Fallback**: If `openweather_apikey` is unset or the upstream service is unreachable, the service degrades gracefully to a labeled baseline climate payload rather than crashing.
-- **Growing Degree Days (GDD)**: Computed daily using standard temperate orchard phenology (base temperature 10 °C):
-  $$\text{GDD}_{\text{daily}} = \max\!\left(0,\; \frac{T_{\max} + T_{\min}}{2} - 10\right)$$
-- **Decision Advisories**:
-  - **Frost Risk**: `Frost Warning` ($T_{\min} \le 0^\circ\text{C}$), `Overnight Watch` ($0^\circ\text{C} < T_{\min} \le 3^\circ\text{C}$), `Safe` ($T_{\min} > 3^\circ\text{C}$).
-  - **Spraying Wind Threshold**: Flags spraying unsafe when wind speed exceeds `15 km/h` (converted from `m/s * 3.6`) with locale-formatted speed values.
+- **Agro-Climate Spatial Caching (`website/services.py`)**: `fetch_farm_weather(farm)` caches OpenWeatherMap telemetry by `0.01°` grid cell + language (`orchard_weather_cell_{lat}_{lon}_{owm_lang}_v3`) for 15 minutes with offline graceful fallback, daily GDD (`base 10 °C`), frost status, and `15 km/h` spraying advisories.
+- **IoT & FAO-56 Precision Physics (`iot/agronomy.py`, `iot/services.py`)**: Computes Tetens canopy VPD, FAO-56 Hargreaves $ET_0$, per-parcel $ET_c$ and moisture-deficit irrigation sizing (capped at 120 min), Mills-inspired fungal risk index, EC/pH root-zone health, and cooldown + frost-lock automation rules. See [docs/iot.md](iot.md).
+- **Hybrid Agentic AI Copilot (`agent/providers.py`, `agent/tools.py`, `agent/services.py`)**: Executes a multi-step ReAct loop over 7 tenant-scoped tools with Gemini, OpenAI/Ollama, or the zero-key Neuro-Symbolic engine, strictly queuing every mutating recommendation into a Human-in-the-Loop approval gate. See [docs/agentic-ai.md](agentic-ai.md).
 
 ---
 
@@ -105,7 +114,8 @@ All financial entries are processed through `create_financial_transaction()` in 
 | :--- | :--- |
 | Duplicate-email authentication bypass | `EmailOrUsernameBackend` (`account/backends.py`) iterates matching active accounts and requires `user.check_password(password)` before authenticating. |
 | IDOR password reset takeover | `reset_password_view` (`account/views.py`) resolves the user exclusively from the SHA-256 hash of the URL token; tampered POST fields (such as `user_id`) are ignored. |
-| Token replay or DB leak | Password reset tokens expire after 1 hour (`Profile.issue_reset_token`), are stored as SHA-256 digests, and are cleared immediately upon use. |
+| Token replay or DB leak | Password reset tokens, user `APIToken` keys, and hardware `X-Device-Key` credentials are stored exclusively as SHA-256 digests (`hmac.compare_digest` / indexed hash lookup). |
 | User enumeration on password reset | `forget_password_view` always returns an identical generic confirmation message regardless of account existence. |
 | Logout CSRF | `logout_view` enforces `@require_POST` with CSRF protection (`405 Method Not Allowed` on `GET`). |
-| Cross-tenant data leakage | All web/API querysets filter strictly by `farm=active_farm`; direct PK lookups use `get_object_or_404(..., farm=farm)`. |
+| Cross-tenant data leakage | All web/API/tool querysets filter strictly by `farm=active_farm`; direct PK lookups use `get_object_or_404(..., farm=farm)`. |
+| Unsupervised AI physical actuation | ReAct tools can only create `PENDING` `AgentActionProposal` records; valve dispatch and operation creation require explicit RBAC-checked human approval (`can_manage_operations`) and frost-lock safety validation. |

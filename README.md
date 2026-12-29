@@ -20,10 +20,12 @@
 ## Key Capabilities
 
 - **Multi-Tenant Architecture & RBAC** — Operate multiple isolated orchard workspaces (`Farm`) with fine-grained role-based permissions (`Owner`, `Operations Manager`, `Agronomist`, `Accountant`, `Field Worker`) enforced across every web view and REST endpoint.
+- **IoT & Precision Agriculture Observatory (`/iot/`)** — Provision physical field sensors & smart valves via SHA-256 `X-Device-Key` authentication (HTTPS webhook, MQTT gateway bridge `scripts/mqtt_bridge.py`, LoRaWAN), compute deterministic **FAO-56** $ET_0$/$ET_c$, Tetens canopy VPD, fungal disease pressure, and EC/pH health, and run cooldown + frost-lock (`≤ 1.5 °C`) safety-guarded automation rules.
+- **Hybrid Agentic AI Agronomy Copilot (`/copilot/`)** — Multi-step **ReAct** tool-calling agent supporting **Google Gemini**, **OpenAI-Compatible / Local Ollama**, and a zero-key built-in **Neuro-Symbolic Precision Agronomy Engine** (with automatic graceful failover) — strictly governed by **Human-in-the-Loop (HITL)** RBAC approval cards before any valve or field operation executes.
 - **Complete Agricultural Domain Model** — Manage land parcels & blocks (`Parcel`), skilled workforce (`Worker`), seasonal operations (`Project`), crop inventory & yield forecasts (`Product`), machinery (`Tools`), proactive alerts (`OrchardAlert`), and an immutable audit chronicle (`ActivityLog`).
 - **Precision Financial Ledger & PCI-Safe Cards** — Exact `DecimalField` accounting with `@transaction.atomic` income/expense entries that automatically balance linked bank accounts, PCI-masked card storage (`•••• •••• •••• 7852`), multi-currency support (`IRT`, `IRR`, `USD`, `EUR`), and UTF-8 Excel-friendly CSV exports.
 - **Hyperlocal Climate Observatory** — Spatially and language-cached OpenWeatherMap telemetry (with graceful offline fallback), daily Growing Degree Days (`GDD`, base 10 °C), overnight frost risk monitoring, and wind-speed safe spraying advisories (`< 15 km/h`).
-- **OpenAPI 3.1 REST API (`/api/v1/*`)** — Built with Django Ninja and Pydantic v2, supporting SHA-256 hashed Bearer tokens (`APIToken`), session authentication, `X-Farm-ID` tenant switching, and interactive Swagger docs at `/api/docs`.
+- **OpenAPI 3.1 REST API (`/api/v1/*`)** — Built with Django Ninja and Pydantic v2, supporting SHA-256 hashed Bearer tokens (`APIToken`), hardware `X-Device-Key` ingestion/command polling, `X-Farm-ID` tenant switching, and interactive Swagger docs at `/api/docs`.
 - **9-Language Internationalization & Soft SIL OFL Typography** — Full native localization across **9 languages** (`fa`, `en`, `ar`, `de`, `fr`, `nl`, `zh-hans`, `ja`, `ko`) with automatic RTL/LTR layout mirroring, locale-aware numerals/dates, and soft open-source SIL OFL 1.1 fonts (including self-hosted `Mikhak VF` for zero-CDN Persian/Arabic rendering).
 - **Hardened Security & Production Infra** — Duplicate-email-safe authentication backend, SHA-256 single-use expiring password reset tokens, CSRF-protected POST-only logout, WhiteNoise fingerprinted static assets, multi-stage `Dockerfile`, `docker-compose.yml` (PostgreSQL 16 + Redis 7), and GitHub Actions CI.
 
@@ -34,18 +36,25 @@
 ```mermaid
 flowchart LR
     Web["Web Browser (9 Languages · RTL/LTR)"] --> Django
-    Mobile["Mobile / IoT Client (Bearer + X-Farm-ID)"] --> API
+    Mobile["Mobile Client (Bearer + X-Farm-ID)"] --> API
+    Edge["ESP32 / LoRaWAN / MQTT Bridge (X-Device-Key)"] --> IoTAPI
 
     subgraph Platform["Classic Orchard — Django 5.2 LTS Modular Monolith"]
         Django["Django Views & BiDi Templates"] --> MW["ActiveFarmMiddleware & RBAC"]
         API["Django Ninja OpenAPI 3.1 (/api/v1/*)"] --> MW
+        IoTAPI["IoT Telemetry & Actuator API (/api/v1/iot/*)"] --> IoTSvc["Precision Agronomy (FAO-56 / VPD) & Rules"]
         MW --> Services["Domain, Ledger & Agro-Climate Services"]
+        MW --> Agent["Hybrid Agentic AI Copilot (ReAct + HITL)"]
+        Agent --> IoTSvc
+        Agent --> Services
         Services --> Models["Tenant-Scoped ORM Models"]
+        IoTSvc --> Models
     end
 
     Models --> DB[("PostgreSQL 16 / SQLite")]
     Services --> Cache[("Redis 7 Cache")]
     Services --> Weather["OpenWeatherMap API (Optional)"]
+    Agent --> LLM["Gemini / OpenAI / Ollama (Optional)"]
 ```
 
 See [docs/architecture.md](docs/architecture.md) for the complete ER diagram, tenant isolation invariants, and RBAC permission matrix.
@@ -92,6 +101,8 @@ python manage.py runserver
 ```
 
 - **Web Application:** `http://127.0.0.1:8000/`
+- **IoT & Precision Agriculture Observatory:** `http://127.0.0.1:8000/iot/`
+- **Agentic AI Agronomy Copilot:** `http://127.0.0.1:8000/copilot/`
 - **Interactive OpenAPI Docs (Swagger):** `http://127.0.0.1:8000/api/docs`
 - **Django Admin:** `http://127.0.0.1:8000/admin/`
 
@@ -110,7 +121,7 @@ The container automatically compiles gettext translations at build time, runs da
 ## Running Tests & Quality Checks
 
 ```bash
-# Run the full automated test suite (security, multi-tenancy, RBAC, ledger, API, 9-language i18n)
+# Run the full automated test suite (security, multi-tenancy, RBAC, ledger, IoT/FAO-56, Agentic AI HITL, 9-language i18n)
 pytest -v
 
 # Verify Django system checks and zero unmigrated model drift
@@ -126,11 +137,14 @@ python manage.py makemigrations --check --dry-run
 agriculture-dashboard/
 ├── account/                # Hardened auth backend, hashed reset tokens, Bearer APIToken
 ├── website/                # Multi-tenant models, service layer, CRUD views, Ninja API v1, tests
-├── mysite/                 # Core Django 5.2 settings, split dev/prod modules, URL routing
-├── templates/              # BiDi HTML templates, language switcher, CRUD modals, admin theme
+├── iot/                    # Hardware device provisioning, FAO-56 physics, rules, actuator queue, IoT API
+├── agent/                  # Hybrid Gemini/OpenAI/Neuro-Symbolic ReAct Copilot, 7 tools, HITL queue, Agent API
+├── scripts/                # Edge MQTT-to-HTTP gateway bridge (mqtt_bridge.py) for ESP32 / LoRaWAN fleets
+├── mysite/                 # Core Django 5.2 settings, split dev/prod modules, URL & API router wiring
+├── templates/              # BiDi HTML templates (Dashboard, IoT Observatory, AI Copilot, CRUD modals)
 ├── statics/                # Vanilla CSS design system, JS, bespoke artwork, self-hosted Mikhak VF
-├── locale/                 # Validated gettext .po catalogs for 8 non-English languages (578 strings each)
-├── docs/                   # Architecture, API reference, deployment runbook, i18n guide
+├── locale/                 # Validated gettext .po catalogs for 8 non-English languages (864 strings each)
+├── docs/                   # Architecture, API reference, IoT guide, Agentic AI guide, deployment, i18n
 ├── .github/workflows/      # Commercial CI pipeline (gettext, checks, migration drift, pytest)
 ├── Dockerfile              # Multi-stage production container (non-root user)
 └── docker-compose.yml      # Full PostgreSQL 16 + Redis 7 + Django stack
@@ -143,7 +157,9 @@ agriculture-dashboard/
 | Document | Description |
 | :--- | :--- |
 | [docs/architecture.md](docs/architecture.md) | Multi-tenancy design, ER diagram, RBAC matrix, ledger atomicity & agro-climate model |
-| [docs/api.md](docs/api.md) | REST API v1 authentication, `X-Farm-ID` scoping, endpoints & `curl`/Python examples |
+| [docs/iot.md](docs/iot.md) | IoT hardware provisioning, `X-Device-Key` webhook, MQTT bridge, FAO-56 physics & frost-lock safety |
+| [docs/agentic-ai.md](docs/agentic-ai.md) | Hybrid Gemini/OpenAI/Ollama/Neuro-Symbolic ReAct engine, 7 tools & HITL RBAC governance |
+| [docs/api.md](docs/api.md) | REST API v1 authentication, `X-Farm-ID` scoping, IoT & AI endpoints, and `curl`/Python examples |
 | [docs/deployment.md](docs/deployment.md) | Environment variable reference, Docker/Gunicorn deployment & production security checklist |
 | [docs/i18n.md](docs/i18n.md) | 9-language localization workflow, adding new languages, BiDi CSS & SIL OFL font guide |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Development workflow, coding standards, commit conventions & PR checklist |

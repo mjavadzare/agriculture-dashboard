@@ -90,6 +90,41 @@ X-Farm-ID: 1
 | `GET` | `/api/v1/transactions` | Any member | List up to the latest 100 ledger transactions for the active farm. |
 | `POST` | `/api/v1/transactions` | `can_manage_finance` | Atomically record an `income` or `expense` transaction (`amount > 0`) and adjust any linked `card_id` balance (`201 Created`). |
 
+### IoT & Precision Agriculture (`/api/v1/iot/*`)
+
+User-authenticated tenant management endpoints (Bearer `APIToken` or Django session):
+
+| Method | Path | Permission | Description |
+| :--- | :--- | :--- | :--- |
+| `GET` | `/api/v1/iot/devices` | Any member | List active IoT field sensors and smart irrigation controllers. |
+| `POST` | `/api/v1/iot/devices` | `can_manage_operations` | Provision a new IoT device and return its one-time `raw_device_key` (`iot_...`, `201 Created`). |
+| `GET` | `/api/v1/iot/analytics` | Any member | Live FAO-56 $ET_0$, canopy VPD, per-parcel $ET_c$ irrigation plans, disease risk, EC/pH, and telemetry chart series. |
+| `POST` | `/api/v1/iot/simulate` | `can_manage_operations` | Run the digital-twin telemetry simulator to bootstrap sensors and live readings. |
+| `GET` | `/api/v1/iot/rules` | Any member | List configured safety-guarded automation rules. |
+| `POST` | `/api/v1/iot/rules` | `can_manage_operations` | Create a threshold automation rule (`201 Created`). |
+| `GET` | `/api/v1/iot/commands` | Any member | List the latest 50 audited valve/pump actuator commands. |
+| `POST` | `/api/v1/iot/commands` | `can_manage_operations` | Manually queue an actuator command (`201 Created`). |
+
+Hardware edge-node endpoints authenticated exclusively via **`X-Device-Key: iot_...`** (see [docs/iot.md](iot.md)):
+
+| Method | Path | Auth | Description |
+| :--- | :--- | :---: | :--- |
+| `POST` | `/api/v1/iot/telemetry` | `X-Device-Key` | Stream a live sensor reading packet, update device health, and evaluate automation rules (`201 Created`). |
+| `GET` | `/api/v1/iot/commands/pending` | `X-Device-Key` | Poll pending actuator commands queued for this device and mark them `dispatched`. |
+| `POST` | `/api/v1/iot/commands/{command_id}/ack` | `X-Device-Key` | Acknowledge command completion (`executed`, `failed`, or `cancelled`). |
+
+### Agentic AI Agronomy Copilot (`/api/v1/agent/*`)
+
+See [docs/agentic-ai.md](agentic-ai.md) for hybrid LLM provider setup and tool schemas.
+
+| Method | Path | Permission | Description |
+| :--- | :--- | :--- | :--- |
+| `GET` | `/api/v1/agent/status` | Any member | Active reasoning provider (`gemini`, `openai`, `neuro_symbolic`), model name, and pending HITL proposal count. |
+| `GET` | `/api/v1/agent/runs` | Any member | List the latest 20 persisted `AgentRun` executions with ReAct tool traces and proposals. |
+| `POST` | `/api/v1/agent/runs` | Any member | Launch a new ReAct orchard inspection (`mode`: `copilot` or `audit_only`, `201 Created`). |
+| `POST` | `/api/v1/agent/proposals/{proposal_id}/approve` | `can_manage_operations` | Atomically approve and execute a pending HITL proposal (queues `ActuatorCommand`, creates `Project`, or publishes `OrchardAlert`). |
+| `POST` | `/api/v1/agent/proposals/{proposal_id}/reject` | `can_manage_operations` | Reject a pending HITL proposal with audit attribution. |
+
 ---
 
 ## Code Examples
