@@ -1,0 +1,1839 @@
+# Classic Orchard Management Platform — Dutch translation.
+# Copyright (C) 2026 Classic Orchard
+msgid ""
+msgstr ""
+"Project-Id-Version: Classic Orchard 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 18:26+0330\n"
+"PO-Revision-Date: 2026-12-29 18:30+0000\n"
+"Last-Translator: Classic Orchard i18n Team\n"
+"Language-Team: Dutch\n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "First Name"
+msgstr "Voornaam"
+
+msgid "Last Name"
+msgstr "Achternaam"
+
+msgid "Email Address"
+msgstr "E-mailadres"
+
+msgid "Username"
+msgstr "Gebruikersnaam"
+
+msgid "Orchard / Farm Name"
+msgstr "Naam boomgaard / bedrijf"
+
+msgid "This email address is already registered."
+msgstr "Dit e-mailadres is al geregistreerd."
+
+msgid "This username is already taken."
+msgstr "Deze gebruikersnaam is al in gebruik."
+
+msgid "Username or Email Address"
+msgstr "Gebruikersnaam of e-mailadres"
+
+msgid "New Password"
+msgstr "Nieuw wachtwoord"
+
+msgid "Confirm New Password"
+msgstr "Nieuw wachtwoord bevestigen"
+
+msgid "The two password fields did not match."
+msgstr "De twee wachtwoordvelden komen niet overeen."
+
+msgid "Password Reset — Classic Orchard Management"
+msgstr "Wachtwoord herstellen — Klassieke Boomgaard Beheer"
+
+#, python-format
+msgid ""
+"Hello,\n"
+"\n"
+"A password reset was requested for your Classic Orchard account.\n"
+"Click the secure single-use link below to choose a new password:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"If you did not request this, you can safely ignore this email.\n"
+msgstr ""
+"Hallo,\n"
+"\n"
+"Er is een wachtwoordherstel aangevraagd voor uw Klassieke Boomgaard-account.\n"
+"Klik op de onderstaande beveiligde link voor eenmalig gebruik om een nieuw wachtwoord te kiezen:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Als u dit niet heeft aangevraagd, kunt u deze e-mail veilig negeren.\n"
+
+msgid "Invalid username or password. Please try again."
+msgstr "Ongeldige gebruikersnaam of ongeldig wachtwoord. Probeer het opnieuw."
+
+msgid "You have been signed out successfully."
+msgstr "U bent succesvol uitgelogd."
+
+msgid "That username or email address is already registered."
+msgstr "Die gebruikersnaam of dat e-mailadres is al geregistreerd."
+
+msgid "Your account and orchard workspace have been created. Please sign in."
+msgstr "Uw account en boomgaardwerkruimte zijn aangemaakt. Log in om verder te gaan."
+
+msgid "Please review and fix the errors in the registration form."
+msgstr "Controleer en herstel de fouten in het registratieformulier."
+
+msgid "If an active account matches that identifier, a password reset link has been emailed."
+msgstr "Als er een actief account overeenkomt met deze gegevens, is er een link voor wachtwoordherstel per e-mail verzonden."
+
+msgid "The password reset link is invalid or has expired."
+msgstr "De link voor wachtwoordherstel is ongeldig of verlopen."
+
+msgid "Your password has been updated. Please sign in with your new password."
+msgstr "Uw wachtwoord is bijgewerkt. Log in met uw nieuwe wachtwoord."
+
+msgid "Classic Orchard Administration"
+msgstr "Klassieke Boomgaard Administratie"
+
+msgid "Orchard Platform Admin Panel"
+msgstr "Beheerpaneel Boomgaardplatform"
+
+msgid "Reset your Classic Orchard account password"
+msgstr "Herstel het wachtwoord van uw Klassieke Boomgaard-account"
+
+msgid "Password Recovery"
+msgstr "Wachtwoordherstel"
+
+msgid "Orchard Management"
+msgstr "Boomgaardbeheer"
+
+msgid "Back to Sign In"
+msgstr "Terug naar inloggen"
+
+msgid "Toggle light and dark theme"
+msgstr "Wisselen tussen licht en donker thema"
+
+msgid "Enter your username or email to receive a secure single-use reset link."
+msgstr "Voer uw gebruikersnaam of e-mailadres in om een beveiligde herstellink voor eenmalig gebruik te ontvangen."
+
+msgid "Send Reset Link"
+msgstr "Herstellink verzenden"
+
+msgid "Remembered your password?"
+msgstr "Weet u uw wachtwoord weer?"
+
+msgid "Sign In"
+msgstr "Inloggen"
+
+msgid "Classic Orchard Commercial Platform"
+msgstr "Commercieel Platform Klassieke Boomgaard"
+
+msgid "Ancient Persian Chaharbagh"
+msgstr "Oud-Perzische Chaharbagh"
+
+msgid "Ancient Persian Chaharbagh garden and limestone water channels"
+msgstr "Oud-Perzische Chaharbagh-tuin met kalkstenen waterkanalen"
+
+msgid "Orchard Crest"
+msgstr "Wapen van de boomgaard"
+
+msgid "Secure Account Recovery"
+msgstr "Veilig accountherstel"
+
+msgid "Protecting your estate data is our foremost priority."
+msgstr "De bescherming van uw landgoedgegevens heeft onze hoogste prioriteit."
+
+msgid "Reset tokens are cryptographically hashed, time-limited, and invalidated immediately after use."
+msgstr "Hersteltokens worden cryptografisch gehasht, zijn tijdelijk geldig en worden direct na gebruik ongeldig gemaakt."
+
+msgid "Sign in to Classic Orchard Management"
+msgstr "Inloggen bij Klassieke Boomgaard Beheer"
+
+msgid "Back to Dashboard"
+msgstr "Terug naar dashboard"
+
+msgid "Sign In to Estate Ledger"
+msgstr "Inloggen bij het landgoedgrootboek"
+
+msgid "Access your orchard operations, workforce, finances, and climate observatory."
+msgstr "Krijg toegang tot uw boomgaardwerkzaamheden, personeel, financiën en klimaatobservatorium."
+
+msgid "Enter your username or email"
+msgstr "Voer uw gebruikersnaam of e-mailadres in"
+
+msgid "Password"
+msgstr "Wachtwoord"
+
+msgid "Forgot password?"
+msgstr "Wachtwoord vergeten?"
+
+msgid "Show password"
+msgstr "Wachtwoord tonen"
+
+msgid "New to Classic Orchard?"
+msgstr "Nieuw bij Klassieke Boomgaard?"
+
+msgid "Create an account"
+msgstr "Account aanmaken"
+
+#, python-format
+msgid "Crafted with love by %(author)s for his dear father."
+msgstr "Met liefde vervaardigd door %(author)s voor zijn dierbare vader."
+
+msgid "Orchard Landscape"
+msgstr "Boomgaardlandschap"
+
+msgid "Golden hour terraced orchard in the mountains"
+msgstr "Terrasvormige bergboomgaard tijdens het gouden uur"
+
+msgid "Classic Estate Ledger"
+msgstr "Klassiek Landgoedgrootboek"
+
+msgid "The timeless harmony of a Persian garden, captured in a precise modern ledger."
+msgstr "De tijdloze harmonie van een Perzische tuin, vastgelegd in een nauwkeurig modern grootboek."
+
+msgid "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace."
+msgstr "Beheer percelen, personeel, seizoensoogsten, financiële rekeningen en hyperlokaal klimaat in één rustige werkruimte."
+
+msgid "Choose a new password for your Classic Orchard account"
+msgstr "Kies een nieuw wachtwoord voor uw Klassieke Boomgaard-account"
+
+msgid "Set New Password"
+msgstr "Nieuw wachtwoord instellen"
+
+msgid "Choose a strong password (at least 8 characters) for your account."
+msgstr "Kies een sterk wachtwoord (minimaal 8 tekens) voor uw account."
+
+msgid "Min 8 characters"
+msgstr "Minimaal 8 tekens"
+
+msgid "Repeat password"
+msgstr "Herhaal wachtwoord"
+
+msgid "Save New Password"
+msgstr "Nieuw wachtwoord opslaan"
+
+msgid "Account Protection"
+msgstr "Accountbeveiliging"
+
+msgid "Secure access to your orchard ledger anytime, anywhere."
+msgstr "Altijd en overal veilige toegang tot uw boomgaardgrootboek."
+
+msgid "Once your new password is saved, this reset link expires automatically."
+msgstr "Zodra uw nieuwe wachtwoord is opgeslagen, verloopt deze herstellink automatisch."
+
+msgid "Create a Classic Orchard workspace account"
+msgstr "Maak een werkruimteaccount aan bij Klassieke Boomgaard"
+
+msgid "Sign Up"
+msgstr "Registreren"
+
+msgid "Create Account"
+msgstr "Account aanmaken"
+
+msgid "Enter your details to automatically provision your private orchard workspace."
+msgstr "Vul uw gegevens in om automatisch uw eigen boomgaardwerkruimte in te richten."
+
+msgid "Orchard / Farm Name (optional)"
+msgstr "Naam boomgaard / bedrijf (optioneel)"
+
+msgid "Confirm Password"
+msgstr "Wachtwoord bevestigen"
+
+msgid "Create Workspace Account"
+msgstr "Werkruimteaccount aanmaken"
+
+msgid "Already have an account?"
+msgstr "Heeft u al een account?"
+
+msgid "Ancient Persian Garden Pavilion"
+msgstr "Oud-Perzisch tuinpaviljoen"
+
+msgid "Ancient Persian stone pavilion and reflecting pool"
+msgstr "Oud-Perzisch stenen paviljoen met spiegelvijver"
+
+msgid "Every abundant harvest begins with disciplined stewardship and clarity."
+msgstr "Elke rijke oogst begint met gedisciplineerd rentmeesterschap en helderheid."
+
+msgid "A calm, timeless commercial platform built for orchard owners and modern agricultural teams worldwide."
+msgstr "Een rustig, tijdloos commercieel platform gebouwd voor boomgaardeigenaren en moderne landbouwteams wereldwijd."
+
+msgid "Classic multi-tenant orchard management platform for operations, workforce, finances, and climate."
+msgstr "Klassiek multi-tenant boomgaardbeheerplatform voor werkzaamheden, personeel, financiën en klimaat."
+
+msgid "Classic Orchard"
+msgstr "Klassieke Boomgaard"
+
+msgid "Main Navigation"
+msgstr "Hoofdnavigatie"
+
+msgid "Close menu"
+msgstr "Menu sluiten"
+
+msgid "Active Orchard"
+msgstr "Actieve boomgaard"
+
+msgid "Switch active orchard"
+msgstr "Actieve boomgaard wijzigen"
+
+msgid "Main"
+msgstr "Hoofdmenu"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Registers & Tables"
+msgstr "Registers & Tabellen"
+
+msgid "Billing & Ledger"
+msgstr "Facturatie & Grootboek"
+
+msgid "Climate Observatory"
+msgstr "Klimaatobservatorium"
+
+msgid "Alerts & Reminders"
+msgstr "Meldingen & Herinneringen"
+
+msgid "Management & API"
+msgstr "Beheer & API"
+
+msgid "Farm, Team & API"
+msgstr "Bedrijf, Team & API"
+
+msgid "OpenAPI Docs"
+msgstr "OpenAPI-documentatie"
+
+msgid "System Admin"
+msgstr "Systeembeheer"
+
+msgid "Sign Out"
+msgstr "Uitloggen"
+
+msgid "Open menu"
+msgstr "Menu openen"
+
+msgid "Breadcrumb"
+msgstr "Kruimelpad"
+
+msgid "Estate"
+msgstr "Landgoed"
+
+msgid "Today"
+msgstr "Vandaag"
+
+msgid "Switch to light parchment theme"
+msgstr "Overschakelen naar licht perkamentthema"
+
+msgid "Switch to orchard night theme"
+msgstr "Overschakelen naar donker boomgaardthema"
+
+#, python-format
+msgid "%(farm)s Finances"
+msgstr "%(farm)s — Financiën"
+
+msgid "Manage masked bank accounts, budgets, and live orchard income and expense ledger."
+msgstr "Beheer gemaskeerde bankrekeningen, budgetten en het actuele grootboek voor inkomsten en uitgaven van uw boomgaard."
+
+msgid "Treasury & Accounting"
+msgstr "Kasbeheer & Boekhouding"
+
+msgid "Billing, Accounts & Financial Ledger"
+msgstr "Facturatie, rekeningen & Financieel Grootboek"
+
+msgid "Log harvest revenue and orchard expenses with atomic account balance updates."
+msgstr "Registreer oogstopbrengsten en boomgaardkosten met directe, sluitende saldobijwerkingen."
+
+msgid "Export CSV"
+msgstr "Exporteren als CSV"
+
+msgid "Add Bank Card"
+msgstr "Bankpas toevoegen"
+
+msgid "Record Transaction"
+msgstr "Transactie boeken"
+
+msgid "Primary Orchard Account"
+msgstr "Hoofdrekening boomgaard"
+
+msgid "Account Title"
+msgstr "Rekeningnaam"
+
+msgid "No card added"
+msgstr "Geen pas toegevoegd"
+
+msgid "Live Balance"
+msgstr "Actueel saldo"
+
+msgid "Bank logo"
+msgstr "Banklogo"
+
+msgid "Monthly Income"
+msgstr "Maandelijkse inkomsten"
+
+msgid "Total harvest sales & deposits"
+msgstr "Totale oogstverkoop & stortingen"
+
+msgid "Total Account Balance"
+msgstr "Totaal rekeningsaldo"
+
+msgid "Monthly expenses"
+msgstr "Maandelijkse uitgaven"
+
+msgid "Registered Bank Accounts"
+msgstr "Geregistreerde bankrekeningen"
+
+msgid "For security, only the final 4 digits are stored (PCI-safe)"
+msgstr "Uit veiligheidsoverwegingen worden alleen de laatste 4 cijfers opgeslagen (PCI-veilig)"
+
+msgid "accounts"
+msgstr "rekeningen"
+
+msgid "Balance"
+msgstr "Saldo"
+
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "Delete this bank card?"
+msgstr "Deze bankpas verwijderen?"
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+msgid "No bank cards added yet"
+msgstr "Nog geen bankpassen toegevoegd"
+
+msgid "Add your orchard accounts so every transaction automatically balances."
+msgstr "Voeg uw boomgaardrekeningen toe zodat elke transactie automatisch wordt verrekend."
+
+msgid "General Transaction Ledger"
+msgstr "Algemeen transactiegrootboek"
+
+msgid "Verified income and expense entries"
+msgstr "Geverifieerde inkomsten- en uitgavenboekingen"
+
+msgid "Entry"
+msgstr "Boeking"
+
+msgid "No transactions recorded yet"
+msgstr "Nog geen transacties geregistreerd"
+
+msgid "Record your first sale or expense to populate live analytics."
+msgstr "Registreer uw eerste verkoop of uitgave om de actuele analyses te vullen."
+
+msgid "Add Bank Account / Card"
+msgstr "Bankrekening / bankpas toevoegen"
+
+msgid "Account / Holder Title"
+msgstr "Naam rekening / rekeninghouder"
+
+msgid "Bank Name"
+msgstr "Banknaam"
+
+msgid "Card Number (only last 4 digits stored)"
+msgstr "Kaartnummer (alleen laatste 4 cijfers opgeslagen)"
+
+msgid "Opening Balance"
+msgstr "Beginsaldo"
+
+msgid "Set as primary account"
+msgstr "Instellen als hoofdrekening"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Save Account"
+msgstr "Rekening opslaan"
+
+msgid "Record Ledger Transaction"
+msgstr "Grootboektransactie boeken"
+
+msgid "Transaction Type"
+msgstr "Transactietype"
+
+msgid "Category"
+msgstr "Categorie"
+
+msgid "Description"
+msgstr "Omschrijving"
+
+msgid "Amount"
+msgstr "Bedrag"
+
+msgid "Linked Account / Card"
+msgstr "Gekoppelde rekening / pas"
+
+msgid "Linked Product"
+msgstr "Gekoppeld product"
+
+msgid "Linked Operation"
+msgstr "Gekoppelde werkzaamheid"
+
+msgid "Notes"
+msgstr "Notities"
+
+msgid "Record Entry"
+msgstr "Boeking opslaan"
+
+#, python-format
+msgid "%(farm)s Overview"
+msgstr "%(farm)s — Overzicht"
+
+msgid "Live commercial overview of orchard finances, workforce, operations, and activity chronicle."
+msgstr "Actueel commercieel overzicht van boomgaardfinanciën, personeel, werkzaamheden en activiteitenkroniek."
+
+msgid "ha"
+msgstr "ha"
+
+#, python-format
+msgid "Welcome, %(user)s"
+msgstr "Welkom, %(user)s"
+
+#, python-format
+msgid "Live summary of financial balance, workforce readiness, operations, and recent chronicle for %(farm)s."
+msgstr "Actueel overzicht van de financiële balans, inzetbaarheid van het personeel, werkzaamheden en recente kroniek voor %(farm)s."
+
+msgid "New Operation"
+msgstr "Nieuwe werkzaamheid"
+
+msgid "Financial Ledger"
+msgstr "Financieel Grootboek"
+
+msgid "Key Orchard Indicators"
+msgstr "Kernindicatoren boomgaard"
+
+msgid "Monthly Expenses"
+msgstr "Maandelijkse uitgaven"
+
+msgid "vs. last month"
+msgstr "t.o.v. vorige maand"
+
+msgid "Live"
+msgstr "Actueel"
+
+msgid "Available Workers"
+msgstr "Beschikbare medewerkers"
+
+msgid "ready for field"
+msgstr "inzetbaar op het veld"
+
+#, python-format
+msgid "Total registered: %(count)s"
+msgstr "Totaal geregistreerd: %(count)s"
+
+msgid "Active"
+msgstr "Actief"
+
+msgid "Completed Operations"
+msgstr "Voltooide werkzaamheden"
+
+#, python-format
+msgid "of %(total)s operations"
+msgstr "van %(total)s werkzaamheden"
+
+msgid "parcels"
+msgstr "percelen"
+
+msgid "products"
+msgstr "producten"
+
+msgid "Annual Revenue"
+msgstr "Jaaromzet"
+
+msgid "Net balance"
+msgstr "Nettosaldo"
+
+msgid "Balanced"
+msgstr "In balans"
+
+msgid "Live Orchard Analytics"
+msgstr "Actuele boomgaardanalyses"
+
+msgid "7-Day Work Hours"
+msgstr "Werkuren (7 dagen)"
+
+msgid "Logged field operation hours"
+msgstr "Geregistreerde velduren"
+
+msgid "This Week"
+msgstr "Deze week"
+
+msgid "Weekly work hours chart"
+msgstr "Grafiek met wekelijkse werkuren"
+
+msgid "6-Month Revenue & Cost"
+msgstr "Omzet & kosten (6 maanden)"
+
+#, python-format
+msgid "Measured in %(unit)s"
+msgstr "Gemeten in %(unit)s"
+
+msgid "Ledger"
+msgstr "Grootboek"
+
+msgid "Monthly revenue and expense chart"
+msgstr "Grafiek van maandelijkse omzet en uitgaven"
+
+msgid "Monthly Operations"
+msgstr "Maandelijkse werkzaamheden"
+
+msgid "Logged orchard activities (6 mo)"
+msgstr "Geregistreerde boomgaardactiviteiten (6 mnd)"
+
+msgid "Seasonal"
+msgstr "Seizoensgebonden"
+
+msgid "Monthly operations chart"
+msgstr "Grafiek van maandelijkse werkzaamheden"
+
+msgid "Operations & Projects Ledger"
+msgstr "Overzicht werkzaamheden & projecten"
+
+#, python-format
+msgid "%(done)s of %(total)s operations completed"
+msgstr "%(done)s van %(total)s werkzaamheden voltooid"
+
+msgid "Operation"
+msgstr "Werkzaamheid"
+
+msgid "Team"
+msgstr "Team"
+
+msgid "Budget"
+msgstr "Budget"
+
+msgid "Progress"
+msgstr "Voortgang"
+
+msgid "Actions"
+msgstr "Acties"
+
+msgid "hrs"
+msgstr "uur"
+
+msgid "Unassigned"
+msgstr "Niet toegewezen"
+
+msgid "Completed"
+msgstr "Voltooid"
+
+msgid "In Progress"
+msgstr "In uitvoering"
+
+msgid "Delete this operation?"
+msgstr "Deze werkzaamheid verwijderen?"
+
+msgid "No operations logged yet"
+msgstr "Nog geen werkzaamheden geregistreerd"
+
+msgid "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest."
+msgstr "Klik op 'Nieuwe werkzaamheid' om seizoensgebonden boomgaardwerk zoals snoeien, spuiten, irrigatie of oogst in te plannen."
+
+msgid "Live Orchard Chronicle"
+msgstr "Actuele boomgaardkroniek"
+
+msgid "Audit trail of recent orchard activity"
+msgstr "Overzicht van recente boomgaardactiviteiten"
+
+#, python-format
+msgid "%(ago)s ago"
+msgstr "%(ago)s geleden"
+
+msgid "No activity recorded yet"
+msgstr "Nog geen activiteiten vastgelegd"
+
+msgid "Every operation or financial transaction will automatically appear in this live chronicle."
+msgstr "Elke werkzaamheid of financiële transactie verschijnt automatisch in deze actuele kroniek."
+
+msgid "Create New Operation"
+msgstr "Nieuwe werkzaamheid aanmaken"
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "Operation Title"
+msgstr "Titel van werkzaamheid"
+
+msgid "Land Parcel"
+msgstr "Perceel"
+
+msgid "Work Hours"
+msgstr "Werkuren"
+
+#, python-format
+msgid "Completion (0–100%%)"
+msgstr "Voltooiing (0–100%%)"
+
+msgid "Target Date"
+msgstr "Streefdatum"
+
+msgid "Assigned Team (Workers)"
+msgstr "Toegewezen team (medewerkers)"
+
+msgid "Add workers in the Registers section first."
+msgstr "Voeg eerst medewerkers toe in de sectie Registers."
+
+msgid "Save Operation"
+msgstr "Werkzaamheid opslaan"
+
+msgid "Edit Record"
+msgstr "Gegevens bewerken"
+
+#, python-format
+msgid "Editing record in %(farm)s"
+msgstr "Gegevens bewerken in %(farm)s"
+
+msgid "Back"
+msgstr "Terug"
+
+msgid "Update Details"
+msgstr "Gegevens bijwerken"
+
+msgid "Changes immediately update your dashboard analytics and ledger."
+msgstr "Wijzigingen worden direct doorgevoerd in uw dashboardanalyses en grootboek."
+
+msgid "Save Changes"
+msgstr "Wijzigingen opslaan"
+
+msgid "Farm Settings"
+msgstr "Bedrijfsinstellingen"
+
+#, python-format
+msgid "%(farm)s Workspace"
+msgstr "%(farm)s — Werkruimte"
+
+msgid "Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer tokens."
+msgstr "Beheer multi-tenant boomgaardinstellingen, RBAC-teamrollen en OpenAPI Bearer-tokens."
+
+msgid "Multi-Tenant Organization Settings"
+msgstr "Multi-tenant organisatie-instellingen"
+
+msgid "Orchard Profile, Team & API Keys"
+msgstr "Boomgaardprofiel, team & API-sleutels"
+
+msgid "Configure coordinates and currency, create new orchard workspaces, assign team roles (RBAC), and connect mobile apps via OpenAPI."
+msgstr "Configureer coördinaten en valuta, maak nieuwe boomgaardwerkruimtes aan, wijs teamrollen (RBAC) toe en koppel mobiele apps via OpenAPI."
+
+msgid "Interactive API Docs"
+msgstr "Interactieve API-documentatie"
+
+msgid "Create New Orchard"
+msgstr "Nieuwe boomgaard aanmaken"
+
+msgid "Your new API token has been issued (shown only once):"
+msgstr "Uw nieuwe API-token is aangemaakt (wordt slechts eenmaal getoond):"
+
+msgid "Send header"
+msgstr "Stuur header"
+
+msgid "and optional"
+msgstr "en optioneel"
+
+msgid "Active Orchard Profile & Coordinates"
+msgstr "Profiel & coördinaten van actieve boomgaard"
+
+msgid "Plan"
+msgstr "Abonnement"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Region"
+msgstr "Regio"
+
+msgid "Total Area (ha)"
+msgstr "Totale oppervlakte (ha)"
+
+msgid "Latitude"
+msgstr "Breedtegraad"
+
+msgid "Longitude"
+msgstr "Lengtegraad"
+
+msgid "Currency"
+msgstr "Valuta"
+
+msgid "Monthly Budget Cap"
+msgstr "Maandelijks budgetplafond"
+
+msgid "Save Orchard Settings"
+msgstr "Boomgaardinstellingen opslaan"
+
+msgid "Only owners or operations managers can edit orchard settings."
+msgstr "Alleen eigenaren of bedrijfsleiders kunnen boomgaardinstellingen bewerken."
+
+msgid "Orchard Team & Access Control (RBAC)"
+msgstr "Boomgaardteam & toegangsbeheer (RBAC)"
+
+#, python-format
+msgid "Authorized members for %(farm)s"
+msgstr "Geautoriseerde leden voor %(farm)s"
+
+msgid "members"
+msgstr "leden"
+
+msgid "Member Username or Email"
+msgstr "Gebruikersnaam of e-mailadres van lid"
+
+msgid "Role & Access Level"
+msgstr "Rol & toegangsniveau"
+
+msgid "Add / Update Member"
+msgstr "Lid toevoegen / bijwerken"
+
+msgid "API Access Keys (Mobile & Integrations)"
+msgstr "API-toegangssleutels (mobiel & integraties)"
+
+msgid "Keys are stored hashed and authenticate via Bearer Auth"
+msgstr "Sleutels worden gehasht opgeslagen en authenticeren via Bearer Auth"
+
+msgid "Revoke"
+msgstr "Intrekken"
+
+msgid "New Key Title"
+msgstr "Titel nieuwe sleutel"
+
+msgid "Issue API Key"
+msgstr "API-sleutel aanmaken"
+
+msgid "Create New Orchard Workspace"
+msgstr "Nieuwe boomgaardwerkruimte aanmaken"
+
+msgid "Create Workspace"
+msgstr "Werkruimte aanmaken"
+
+msgid "Please review and fix the following errors:"
+msgstr "Controleer en herstel de volgende fouten:"
+
+#, python-format
+msgid "%(farm)s Alerts"
+msgstr "%(farm)s — Meldingen"
+
+msgid "Manage climate, irrigation, spraying, and equipment reminders for your orchard."
+msgstr "Beheer herinneringen voor klimaat, irrigatie, gewasbescherming en apparatuur voor uw boomgaard."
+
+msgid "Proactive Monitoring"
+msgstr "Proactieve bewaking"
+
+msgid "Operational Alerts & Reminders"
+msgstr "Operationele meldingen & herinneringen"
+
+#, python-format
+msgid "Track seasonal irrigation, spraying, maintenance, and financial reminders for %(farm)s."
+msgstr "Volg seizoensgebonden herinneringen voor irrigatie, gewasbescherming, onderhoud en financiën voor %(farm)s."
+
+msgid "Mark all as read"
+msgstr "Alles als gelezen markeren"
+
+msgid "New Reminder"
+msgstr "Nieuwe herinnering"
+
+msgid "Alerts & Reminders Feed"
+msgstr "Overzicht meldingen & herinneringen"
+
+#, python-format
+msgid "%(unread)s unread of %(total)s alerts"
+msgstr "%(unread)s ongelezen van %(total)s meldingen"
+
+msgid "unread"
+msgstr "ongelezen"
+
+msgid "All caught up"
+msgstr "Alles bijgewerkt"
+
+msgid "Mark Read"
+msgstr "Als gelezen markeren"
+
+msgid "No alerts or reminders yet"
+msgstr "Nog geen meldingen of herinneringen"
+
+msgid "Create reminders for spraying windows, equipment maintenance, or seasonal deadlines."
+msgstr "Maak herinneringen aan voor spuitvensters, machineonderhoud of seizoensdeadlines."
+
+msgid "Create New Reminder"
+msgstr "Nieuwe herinnering aanmaken"
+
+msgid "Alert Title"
+msgstr "Titel melding"
+
+msgid "Severity"
+msgstr "Prioriteit"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Save Reminder"
+msgstr "Herinnering opslaan"
+
+msgid "Select language"
+msgstr "Taal selecteren"
+
+#, python-format
+msgid "%(farm)s Registers"
+msgstr "%(farm)s — Registers"
+
+msgid "Manage land parcels, orchard workforce, crops, and agricultural equipment registers."
+msgstr "Beheer registers voor percelen, boomgaardpersoneel, gewassen en landbouwapparatuur."
+
+msgid "Unified Resource Archive"
+msgstr "Centraal middelenarchief"
+
+msgid "Parcels, Workforce, Crops & Equipment"
+msgstr "Percelen, personeel, gewassen & apparatuur"
+
+#, python-format
+msgid "Add, edit, search, and export CSV records for all assets of %(farm)s."
+msgstr "Voeg gegevens toe, bewerk, doorzoek en exporteer CSV-bestanden voor alle middelen van %(farm)s."
+
+msgid "Worker"
+msgstr "Medewerker"
+
+msgid "Product"
+msgstr "Product"
+
+msgid "Equipment"
+msgstr "Apparatuur"
+
+msgid "Search parcels, workers, skills, products, or tools..."
+msgstr "Zoek op percelen, medewerkers, vaardigheden, producten of gereedschap..."
+
+msgid "Search registers"
+msgstr "Registers doorzoeken"
+
+msgid "Filter registers"
+msgstr "Registers filteren"
+
+msgid "All Registers"
+msgstr "Alle registers"
+
+msgid "Parcels"
+msgstr "Percelen"
+
+msgid "Workers"
+msgstr "Medewerkers"
+
+msgid "Products"
+msgstr "Producten"
+
+msgid "Land Parcels & Blocks"
+msgstr "Percelen & blokken"
+
+msgid "Area, primary crop, tree count, and irrigation method per block"
+msgstr "Oppervlakte, hoofdgewas, aantal bomen en irrigatiemethode per blok"
+
+msgid "Parcel Name"
+msgstr "Perceelnaam"
+
+msgid "Primary Crop"
+msgstr "Hoofdgewas"
+
+msgid "Area (ha)"
+msgstr "Oppervlakte (ha)"
+
+msgid "Trees"
+msgstr "Bomen"
+
+msgid "Irrigation"
+msgstr "Irrigatie"
+
+msgid "Soil"
+msgstr "Bodem"
+
+msgid "Delete this parcel?"
+msgstr "Dit perceel verwijderen?"
+
+msgid "No land parcels registered"
+msgstr "Geen percelen geregistreerd"
+
+msgid "Add orchard blocks to link crops and operations accurately."
+msgstr "Voeg boomgaardblokken toe om gewassen en werkzaamheden nauwkeurig te koppelen."
+
+msgid "Workforce & Specialists"
+msgstr "Personeel & Specialisten"
+
+msgid "Contact info, skills, daily wages, and availability"
+msgstr "Contactgegevens, vaardigheden, dagloon en beschikbaarheid"
+
+msgid "registered"
+msgstr "geregistreerd"
+
+msgid "Name & Phone"
+msgstr "Naam & telefoon"
+
+msgid "Skill / Role"
+msgstr "Vaardigheid / functie"
+
+msgid "Daily Wage"
+msgstr "Dagloon"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Last Collaboration"
+msgstr "Laatste inzet"
+
+msgid "Available"
+msgstr "Beschikbaar"
+
+msgid "Unavailable"
+msgstr "Niet beschikbaar"
+
+msgid "Delete this worker?"
+msgstr "Deze medewerker verwijderen?"
+
+msgid "No workers registered"
+msgstr "Geen medewerkers geregistreerd"
+
+msgid "Add your orchard team to assign them to seasonal operations."
+msgstr "Voeg uw boomgaardteam toe om hen toe te wijzen aan seizoenswerkzaamheden."
+
+msgid "Products & Crops"
+msgstr "Producten & gewassen"
+
+msgid "Allocated budget, yield forecast, and seasonal growth progress"
+msgstr "Toegewezen budget, opbrengstprognose en seizoensvoortgang"
+
+msgid "Est. Yield"
+msgstr "Verw. opbrengst"
+
+msgid "Season Progress"
+msgstr "Seizoensvoortgang"
+
+msgid "Whole Orchard"
+msgstr "Gehele boomgaard"
+
+msgid "kg"
+msgstr "kg"
+
+msgid "Growth"
+msgstr "Groei"
+
+msgid "Delete this product?"
+msgstr "Dit product verwijderen?"
+
+msgid "No products registered"
+msgstr "Geen producten geregistreerd"
+
+msgid "Register orchard crops to track yield estimates and budgets."
+msgstr "Registreer boomgaardgewassen om opbrengstramingen en budgetten bij te houden."
+
+msgid "Equipment & Machinery Inventory"
+msgstr "Inventaris apparatuur & machines"
+
+msgid "Stock quantities and maintenance condition"
+msgstr "Voorraadaantallen en onderhoudsstaat"
+
+msgid "items"
+msgstr "stuks"
+
+msgid "Quantity"
+msgstr "Aantal"
+
+msgid "Condition"
+msgstr "Staat"
+
+msgid "Central Barn"
+msgstr "Centrale schuur"
+
+msgid "Delete this equipment?"
+msgstr "Deze apparatuur verwijderen?"
+
+msgid "No equipment registered"
+msgstr "Geen apparatuur geregistreerd"
+
+msgid "Record sprayers, pumps, and orchard machinery here."
+msgstr "Registreer hier spuitmachines, pompen en boomgaardmachines."
+
+msgid "Add Land Parcel"
+msgstr "Perceel toevoegen"
+
+msgid "Tree Count"
+msgstr "Aantal bomen"
+
+msgid "Irrigation Method"
+msgstr "Irrigatiemethode"
+
+msgid "Soil Texture"
+msgstr "Bodemtextuur"
+
+msgid "Save Parcel"
+msgstr "Perceel opslaan"
+
+msgid "Add Worker"
+msgstr "Medewerker toevoegen"
+
+msgid "Full Name"
+msgstr "Volledige naam"
+
+msgid "Phone Number"
+msgstr "Telefoonnummer"
+
+msgid "Available for work"
+msgstr "Beschikbaar voor werk"
+
+msgid "Save Worker"
+msgstr "Medewerker opslaan"
+
+msgid "Add Product"
+msgstr "Product toevoegen"
+
+msgid "Product Name"
+msgstr "Productnaam"
+
+msgid "Estimated Yield (kg)"
+msgstr "Geschatte opbrengst (kg)"
+
+#, python-format
+msgid "Season Progress (%%)"
+msgstr "Seizoensvoortgang (%%)"
+
+msgid "Save Product"
+msgstr "Product opslaan"
+
+msgid "Add Equipment"
+msgstr "Apparatuur toevoegen"
+
+msgid "Equipment Name"
+msgstr "Naam apparatuur"
+
+msgid "Save Equipment"
+msgstr "Apparatuur opslaan"
+
+#, python-format
+msgid "%(farm)s Climate"
+msgstr "%(farm)s — Klimaat"
+
+msgid "Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and spraying wind advisories."
+msgstr "Actuele agroklimaatgegevens, Groeigraaddagen (GDD), vorststatus en windadviezen voor gewasbescherming."
+
+msgid "Hyperlocal Agro-Meteorology"
+msgstr "Hyperlokale agrometeorologie"
+
+#, python-format
+msgid "Climate Observatory — %(farm)s"
+msgstr "Klimaatobservatorium — %(farm)s"
+
+msgid "Atmospheric conditions, wind speed, thermal growth units (GDD), and safe spraying & irrigation windows."
+msgstr "Atmosferische omstandigheden, windsnelheid, warmte-eenheden (GDD) en veilige vensters voor spuiten en irrigatie."
+
+msgid "Baseline climate data (OpenWeather API key not set)"
+msgstr "Basisklimaatgegevens (OpenWeather API-sleutel niet ingesteld)"
+
+msgid "Live spatially cached feed"
+msgstr "Actuele ruimtelijk gecachte weerfeed"
+
+msgid "Edit Coordinates"
+msgstr "Coördinaten bewerken"
+
+msgid "Current Weather"
+msgstr "Actueel weer"
+
+msgid "Ancient Persian stone Qanat and reflecting water basin at sunrise"
+msgstr "Oud-Perzische stenen qanat en spiegelend waterbassin bij zonsopgang"
+
+msgid "Smart Field Operations Advisory"
+msgstr "Slim advies voor veldwerkzaamheden"
+
+msgid "Climate Parameters"
+msgstr "Klimaatparameters"
+
+msgid "Feels Like & Daily Range"
+msgstr "Gevoelstemperatuur & dagbereik"
+
+msgid "Min"
+msgstr "Min"
+
+msgid "Max"
+msgstr "Max"
+
+msgid "Relative Humidity"
+msgstr "Relatieve luchtvochtigheid"
+
+msgid "Key indicator for fungal disease pressure"
+msgstr "Belangrijke indicator voor schimmeldruk"
+
+msgid "Wind Speed"
+msgstr "Windsnelheid"
+
+msgid "km/h"
+msgstr "km/u"
+
+msgid "Safe spraying limit: under 15 km/h"
+msgstr "Veilige spuitgrens: onder 15 km/u"
+
+msgid "Daily Growing Degree Days (GDD)"
+msgstr "Dagelijkse Groeigraaddagen (GDD)"
+
+msgid "thermal units (base 10°C)"
+msgstr "warmte-eenheden (basis 10°C)"
+
+msgid "Phenology model for pome & vineyard crops"
+msgstr "Fenologiemodel voor pitfruit en wijnbouw"
+
+msgid "Orchard Coordinates"
+msgstr "Boomgaardcoördinaten"
+
+msgid "Frost Risk Status"
+msgstr "Vorstrisicostatus"
+
+msgid "Atmospheric pressure"
+msgstr "Luchtdruk"
+
+msgid "No active user found with that username or email."
+msgstr "Geen actieve gebruiker gevonden met die gebruikersnaam of dat e-mailadres."
+
+msgid "Whole Orchard (No Specific Parcel)"
+msgstr "Gehele boomgaard (geen specifiek perceel)"
+
+msgid "e.g. 6104337845947852 (only last 4 digits stored)"
+msgstr "bijv. 6104337845947852 (alleen laatste 4 cijfers opgeslagen)"
+
+msgid "Cash / No Card"
+msgstr "Contant / Geen pas"
+
+msgid "Unlinked Operation"
+msgstr "Niet-gekoppelde werkzaamheid"
+
+msgid "Unlinked Product"
+msgstr "Niet-gekoppeld product"
+
+msgid "API Key Title"
+msgstr "Titel API-sleutel"
+
+msgid "e.g. Orchard Mobile App"
+msgstr "bijv. Mobiele Boomgaard-app"
+
+msgid "Toman"
+msgstr "Toman"
+
+msgid "Rial"
+msgstr "Rial"
+
+msgid "USD"
+msgstr "USD"
+
+msgid "EUR"
+msgstr "EUR"
+
+msgid "Free"
+msgstr "Gratis"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Enterprise"
+msgstr "Enterprise"
+
+msgid "Subscription Plan"
+msgstr "Abonnement"
+
+msgid "Farm / Orchard"
+msgstr "Bedrijf / Boomgaard"
+
+msgid "Farms & Orchards"
+msgstr "Bedrijven & Boomgaarden"
+
+msgid "Owner"
+msgstr "Eigenaar"
+
+msgid "Operations Manager"
+msgstr "Bedrijfsleider"
+
+msgid "Agronomist"
+msgstr "Agronoom"
+
+msgid "Accountant"
+msgstr "Accountant"
+
+msgid "Field Worker"
+msgstr "Veldmedewerker"
+
+msgid "Farm Membership"
+msgstr "Bedrijfslidmaatschap"
+
+msgid "Farm Memberships"
+msgstr "Bedrijfslidmaatschappen"
+
+msgid "Drip Irrigation"
+msgstr "Druppelirrigatie"
+
+msgid "Surface / Furrow"
+msgstr "Oppervlakte- / Vorenirrigatie"
+
+msgid "Sprinkler"
+msgstr "Beregening"
+
+msgid "Rainfed"
+msgstr "Regenafhankelijk"
+
+msgid "Parcel / Block Name"
+msgstr "Naam perceel / blok"
+
+msgid "Land Parcels"
+msgstr "Percelen"
+
+msgid "Worker Name"
+msgstr "Naam medewerker"
+
+msgid "Spraying"
+msgstr "Gewasbescherming / Spuiten"
+
+msgid "Pruning"
+msgstr "Snoeien"
+
+msgid "Harvest"
+msgstr "Oogst"
+
+msgid "Fertilizing"
+msgstr "Bemesting"
+
+msgid "Maintenance"
+msgstr "Onderhoud"
+
+msgid "Other Operations"
+msgstr "Overige werkzaamheden"
+
+msgid "Operation / Project Title"
+msgstr "Titel werkzaamheid / project"
+
+msgid "Allocated Budget"
+msgstr "Toegewezen budget"
+
+msgid "Completion (%)"
+msgstr "Voltooiing (%)"
+
+msgid "Project"
+msgstr "Project"
+
+msgid "Projects"
+msgstr "Projecten"
+
+msgid "Product Status"
+msgstr "Productstatus"
+
+msgid "Product Statuses"
+msgstr "Productstatussen"
+
+msgid "Season Progress (%)"
+msgstr "Seizoensvoortgang (%)"
+
+msgid "Equipment Status"
+msgstr "Apparatuurstatus"
+
+msgid "Equipment Statuses"
+msgstr "Apparatuurstatussen"
+
+msgid "Tool / Equipment Name"
+msgstr "Naam gereedschap / apparatuur"
+
+msgid "Equipment & Tools"
+msgstr "Apparatuur & gereedschap"
+
+msgid "Masked Card Number"
+msgstr "Gemaskeerd kaartnummer"
+
+msgid "Account Balance"
+msgstr "Rekeningsaldo"
+
+msgid "Primary Account"
+msgstr "Hoofdrekening"
+
+msgid "Bank Card"
+msgstr "Bankpas"
+
+msgid "Bank Cards"
+msgstr "Bankpassen"
+
+msgid "Income / Deposit"
+msgstr "Inkomsten / Storting"
+
+msgid "Expense / Withdrawal"
+msgstr "Uitgaven / Opname"
+
+msgid "Harvest Sale"
+msgstr "Oogstverkoop"
+
+msgid "Labor Wages"
+msgstr "Loonkosten"
+
+msgid "Pesticides & Crop Protection"
+msgstr "Gewasbeschermingsmiddelen"
+
+msgid "Fertilizer & Nutrition"
+msgstr "Meststoffen & plantenvoeding"
+
+msgid "Water & Irrigation"
+msgstr "Water & irrigatie"
+
+msgid "Equipment & Repairs"
+msgstr "Apparatuur & reparaties"
+
+msgid "Insurance & Admin"
+msgstr "Verzekeringen & administratie"
+
+msgid "Other"
+msgstr "Overig"
+
+msgid "Date & Time"
+msgstr "Datum & tijd"
+
+msgid "Financial Transaction"
+msgstr "Financiële transactie"
+
+msgid "Financial Transactions"
+msgstr "Financiële transacties"
+
+msgid "Info"
+msgstr "Info"
+
+msgid "Success"
+msgstr "Succes"
+
+msgid "Warning"
+msgstr "Waarschuwing"
+
+msgid "High Priority"
+msgstr "Hoge prioriteit"
+
+msgid "Orchard Alert"
+msgstr "Boomgaardmelding"
+
+msgid "Orchard Alerts"
+msgstr "Boomgaardmeldingen"
+
+msgid "Orchard Event"
+msgstr "Boomgaardgebeurtenis"
+
+msgid "Activity Chronicle"
+msgstr "Activiteitenkroniek"
+
+msgid "Jan"
+msgstr "Jan"
+
+msgid "Feb"
+msgstr "Feb"
+
+msgid "Mar"
+msgstr "Mrt"
+
+msgid "Apr"
+msgstr "Apr"
+
+msgid "May"
+msgstr "Mei"
+
+msgid "Jun"
+msgstr "Jun"
+
+msgid "Jul"
+msgstr "Jul"
+
+msgid "Aug"
+msgstr "Aug"
+
+msgid "Sep"
+msgstr "Sep"
+
+msgid "Oct"
+msgstr "Okt"
+
+msgid "Nov"
+msgstr "Nov"
+
+msgid "Dec"
+msgstr "Dec"
+
+msgid "Mon"
+msgstr "Ma"
+
+msgid "Tue"
+msgstr "Di"
+
+msgid "Wed"
+msgstr "Wo"
+
+msgid "Thu"
+msgstr "Do"
+
+msgid "Fri"
+msgstr "Vr"
+
+msgid "Sat"
+msgstr "Za"
+
+msgid "Sun"
+msgstr "Zo"
+
+#, python-format
+msgid "%(name)s Orchard"
+msgstr "Boomgaard van %(name)s"
+
+msgid "Welcome to Classic Orchard"
+msgstr "Welkom bij Klassieke Boomgaard"
+
+msgid "Register your land parcels, team, crops, and financial ledger so analytics and climate advisories stay live."
+msgstr "Registreer uw percelen, team, gewassen en financieel grootboek zodat analyses en klimaatadviezen actueel blijven."
+
+msgid "Onboarding"
+msgstr "Introductie"
+
+#, python-format
+msgid "Workspace '%(farm)s' was created."
+msgstr "Werkruimte '%(farm)s' is aangemaakt."
+
+msgid "Income"
+msgstr "Inkomsten"
+
+msgid "Expense"
+msgstr "Uitgaven"
+
+#, python-format
+msgid "Recorded %(kind)s '%(title)s' (%(amount)s %(currency)s)"
+msgstr "%(kind)s '%(title)s' geboekt (%(amount)s %(currency)s)"
+
+#, python-format
+msgid "Million %(currency)s"
+msgstr "Miljoen %(currency)s"
+
+msgid "Operations Count"
+msgstr "Aantal werkzaamheden"
+
+msgid "Clear to partly cloudy"
+msgstr "Helder tot licht bewolkt"
+
+msgid "Frost Warning"
+msgstr "Vorstwaarschuwing"
+
+msgid "Overnight Watch"
+msgstr "Nachtvorstbewaking"
+
+msgid "Safe"
+msgstr "Veilig"
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone spraying to calm early morning hours."
+msgstr "De windsnelheid (%(wind)s km/u) overschrijdt de veilige spuitgrens; stel het spuiten uit tot windstille vroege ochtenduren."
+
+msgid "Overnight temperatures may dip near freezing; protect young saplings and check irrigation lines."
+msgstr "Nachttemperaturen kunnen dalen tot rond het vriespunt; bescherm jonge aanplant en controleer irrigatielijnen."
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable for spraying, pruning, and irrigation."
+msgstr "De windsnelheid (%(wind)s km/u) en de huidige weersomstandigheden zijn gunstig voor gewasbescherming, snoeien en irrigatie."
+
+msgid "You do not have permission to manage land parcels."
+msgstr "U heeft geen toestemming om percelen te beheren."
+
+#, python-format
+msgid "Parcel '%(name)s' was registered."
+msgstr "Perceel '%(name)s' is geregistreerd."
+
+#, python-format
+msgid "Parcel '%(name)s' saved successfully."
+msgstr "Perceel '%(name)s' succesvol opgeslagen."
+
+msgid "Please check the land parcel details and try again."
+msgstr "Controleer de perceelgegevens en probeer het opnieuw."
+
+msgid "You do not have permission to edit land parcels."
+msgstr "U heeft geen toestemming om percelen te bewerken."
+
+#, python-format
+msgid "Parcel '%(name)s' was updated."
+msgstr "Perceel '%(name)s' is bijgewerkt."
+
+msgid "Parcel updated successfully."
+msgstr "Perceel succesvol bijgewerkt."
+
+#, python-format
+msgid "Edit Parcel: %(name)s"
+msgstr "Perceel bewerken: %(name)s"
+
+msgid "You do not have permission to delete land parcels."
+msgstr "U heeft geen toestemming om percelen te verwijderen."
+
+#, python-format
+msgid "Parcel '%(name)s' was deleted."
+msgstr "Perceel '%(name)s' is verwijderd."
+
+#, python-format
+msgid "Parcel '%(name)s' deleted."
+msgstr "Perceel '%(name)s' verwijderd."
+
+msgid "You do not have permission to manage workers."
+msgstr "U heeft geen toestemming om medewerkers te beheren."
+
+#, python-format
+msgid "Worker '%(name)s' was added."
+msgstr "Medewerker '%(name)s' is toegevoegd."
+
+#, python-format
+msgid "Worker '%(name)s' saved successfully."
+msgstr "Medewerker '%(name)s' succesvol opgeslagen."
+
+msgid "Please check the worker details and try again."
+msgstr "Controleer de gegevens van de medewerker en probeer het opnieuw."
+
+msgid "You do not have permission to edit workers."
+msgstr "U heeft geen toestemming om medewerkers te bewerken."
+
+#, python-format
+msgid "Worker '%(name)s' was updated."
+msgstr "Medewerker '%(name)s' is bijgewerkt."
+
+msgid "Worker updated successfully."
+msgstr "Medewerker succesvol bijgewerkt."
+
+#, python-format
+msgid "Edit Worker: %(name)s"
+msgstr "Medewerker bewerken: %(name)s"
+
+msgid "You do not have permission to delete workers."
+msgstr "U heeft geen toestemming om medewerkers te verwijderen."
+
+#, python-format
+msgid "Worker '%(name)s' was removed."
+msgstr "Medewerker '%(name)s' is verwijderd."
+
+#, python-format
+msgid "Worker '%(name)s' deleted."
+msgstr "Medewerker '%(name)s' verwijderd."
+
+msgid "You do not have permission to create operations."
+msgstr "U heeft geen toestemming om werkzaamheden aan te maken."
+
+#, python-format
+msgid "Operation '%(name)s' created (%(pct)s%%)."
+msgstr "Werkzaamheid '%(name)s' aangemaakt (%(pct)s%%)."
+
+#, python-format
+msgid "Operation '%(name)s' created successfully."
+msgstr "Werkzaamheid '%(name)s' succesvol aangemaakt."
+
+msgid "Please review the operation details and try again."
+msgstr "Controleer de gegevens van de werkzaamheid en probeer het opnieuw."
+
+msgid "You do not have permission to edit operations."
+msgstr "U heeft geen toestemming om werkzaamheden te bewerken."
+
+#, python-format
+msgid "Operation '%(name)s' updated."
+msgstr "Werkzaamheid '%(name)s' bijgewerkt."
+
+msgid "Operation updated successfully."
+msgstr "Werkzaamheid succesvol bijgewerkt."
+
+#, python-format
+msgid "Edit Operation: %(name)s"
+msgstr "Werkzaamheid bewerken: %(name)s"
+
+msgid "You do not have permission to delete operations."
+msgstr "U heeft geen toestemming om werkzaamheden te verwijderen."
+
+#, python-format
+msgid "Operation '%(name)s' deleted."
+msgstr "Werkzaamheid '%(name)s' verwijderd."
+
+msgid "You do not have permission to manage products."
+msgstr "U heeft geen toestemming om producten te beheren."
+
+#, python-format
+msgid "Product '%(name)s' registered."
+msgstr "Product '%(name)s' geregistreerd."
+
+#, python-format
+msgid "Product '%(name)s' saved successfully."
+msgstr "Product '%(name)s' succesvol opgeslagen."
+
+msgid "Please check the product details and try again."
+msgstr "Controleer de productgegevens en probeer het opnieuw."
+
+msgid "You do not have permission to edit products."
+msgstr "U heeft geen toestemming om producten te bewerken."
+
+#, python-format
+msgid "Product '%(name)s' updated."
+msgstr "Product '%(name)s' bijgewerkt."
+
+msgid "Product updated successfully."
+msgstr "Product succesvol bijgewerkt."
+
+#, python-format
+msgid "Edit Product: %(name)s"
+msgstr "Product bewerken: %(name)s"
+
+msgid "You do not have permission to delete products."
+msgstr "U heeft geen toestemming om producten te verwijderen."
+
+#, python-format
+msgid "Product '%(name)s' deleted."
+msgstr "Product '%(name)s' verwijderd."
+
+msgid "You do not have permission to manage equipment."
+msgstr "U heeft geen toestemming om apparatuur te beheren."
+
+#, python-format
+msgid "Equipment '%(name)s' added."
+msgstr "Apparatuur '%(name)s' toegevoegd."
+
+#, python-format
+msgid "Equipment '%(name)s' saved successfully."
+msgstr "Apparatuur '%(name)s' succesvol opgeslagen."
+
+msgid "Please check the equipment details and try again."
+msgstr "Controleer de gegevens van de apparatuur en probeer het opnieuw."
+
+msgid "You do not have permission to edit equipment."
+msgstr "U heeft geen toestemming om apparatuur te bewerken."
+
+#, python-format
+msgid "Equipment '%(name)s' updated."
+msgstr "Apparatuur '%(name)s' bijgewerkt."
+
+msgid "Equipment updated successfully."
+msgstr "Apparatuur succesvol bijgewerkt."
+
+#, python-format
+msgid "Edit Equipment: %(name)s"
+msgstr "Apparatuur bewerken: %(name)s"
+
+msgid "You do not have permission to delete equipment."
+msgstr "U heeft geen toestemming om apparatuur te verwijderen."
+
+#, python-format
+msgid "Equipment '%(name)s' removed."
+msgstr "Apparatuur '%(name)s' verwijderd."
+
+#, python-format
+msgid "Equipment '%(name)s' deleted."
+msgstr "Apparatuur '%(name)s' verwijderd."
+
+msgid "You do not have permission to manage bank cards."
+msgstr "U heeft geen toestemming om bankpassen te beheren."
+
+#, python-format
+msgid "Bank account '%(name)s' registered."
+msgstr "Bankrekening '%(name)s' geregistreerd."
+
+#, python-format
+msgid "Bank card '%(name)s' saved securely (masked)."
+msgstr "Bankpas '%(name)s' veilig opgeslagen (gemaskeerd)."
+
+msgid "Please check the bank card details and try again."
+msgstr "Controleer de gegevens van de bankpas en probeer het opnieuw."
+
+msgid "You do not have permission to edit bank cards."
+msgstr "U heeft geen toestemming om bankpassen te bewerken."
+
+#, python-format
+msgid "Bank account '%(name)s' updated."
+msgstr "Bankrekening '%(name)s' bijgewerkt."
+
+msgid "Bank card updated successfully."
+msgstr "Bankpas succesvol bijgewerkt."
+
+#, python-format
+msgid "Edit Card: %(name)s"
+msgstr "Pas bewerken: %(name)s"
+
+msgid "You do not have permission to delete bank cards."
+msgstr "U heeft geen toestemming om bankpassen te verwijderen."
+
+#, python-format
+msgid "Bank account '%(name)s' deleted."
+msgstr "Bankrekening '%(name)s' verwijderd."
+
+#, python-format
+msgid "Bank card '%(name)s' deleted."
+msgstr "Bankpas '%(name)s' verwijderd."
+
+msgid "You do not have permission to record financial transactions."
+msgstr "U heeft geen toestemming om financiële transacties te boeken."
+
+#, python-format
+msgid "Transaction '%(title)s' recorded in ledger."
+msgstr "Transactie '%(title)s' geboekt in het grootboek."
+
+msgid "Please check the transaction details and try again."
+msgstr "Controleer de transactiegegevens en probeer het opnieuw."
+
+#, python-format
+msgid "Reminder '%(title)s' added."
+msgstr "Herinnering '%(title)s' toegevoegd."
+
+msgid "New reminder saved successfully."
+msgstr "Nieuwe herinnering succesvol opgeslagen."
+
+msgid "Please fill in the reminder title and message."
+msgstr "Vul de titel en het bericht van de herinnering in."
+
+msgid "All alerts marked as read."
+msgstr "Alle meldingen gemarkeerd als gelezen."
+
+msgid "You do not have access to that orchard workspace."
+msgstr "U heeft geen toegang tot die boomgaardwerkruimte."
+
+#, python-format
+msgid "Switched active workspace to '%(farm)s'."
+msgstr "Actieve werkruimte gewijzigd naar '%(farm)s'."
+
+#, python-format
+msgid "New orchard workspace '%(farm)s' created and activated."
+msgstr "Nieuwe boomgaardwerkruimte '%(farm)s' aangemaakt en geactiveerd."
+
+msgid "Please verify the new orchard workspace details."
+msgstr "Controleer de gegevens van de nieuwe boomgaardwerkruimte."
+
+msgid "Only owners or managers can update farm settings."
+msgstr "Alleen eigenaren of bedrijfsleiders kunnen bedrijfsinstellingen bijwerken."
+
+#, python-format
+msgid "Farm settings for '%(farm)s' were updated."
+msgstr "Bedrijfsinstellingen voor '%(farm)s' zijn bijgewerkt."
+
+msgid "Farm settings saved successfully."
+msgstr "Bedrijfsinstellingen succesvol opgeslagen."
+
+msgid "Only owners or managers can manage team members."
+msgstr "Alleen eigenaren of bedrijfsleiders kunnen teamleden beheren."
+
+#, python-format
+msgid "Member '%(user)s' assigned role %(role)s."
+msgstr "Lid '%(user)s' heeft de rol %(role)s toegewezen gekregen."
+
+#, python-format
+msgid "Team membership for '%(user)s' saved."
+msgstr "Teamlidmaatschap voor '%(user)s' opgeslagen."
+
+msgid "New API key generated. Copy it now as it will not be shown again."
+msgstr "Nieuwe API-sleutel gegenereerd. Kopieer deze nu, want hij wordt niet opnieuw getoond."
+
+msgid "API key revoked."
+msgstr "API-sleutel ingetrokken."
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Type"
+msgstr "Type"
+
+#, python-format
+msgid "Amount (%(currency)s)"
+msgstr "Bedrag (%(currency)s)"
+
+msgid "Card"
+msgstr "Pas"
+
+msgid "Cash"
+msgstr "Contant"
+
+msgid "Section"
+msgstr "Sectie"
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "Amount / Budget"
+msgstr "Bedrag / Budget"

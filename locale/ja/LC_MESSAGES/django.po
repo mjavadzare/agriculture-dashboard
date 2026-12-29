@@ -1,0 +1,1839 @@
+# Classic Orchard Management Platform — Japanese translation.
+# Copyright (C) 2026 Classic Orchard
+msgid ""
+msgstr ""
+"Project-Id-Version: Classic Orchard 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 18:26+0330\n"
+"PO-Revision-Date: 2026-12-29 18:30+0000\n"
+"Last-Translator: Classic Orchard i18n Team\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "First Name"
+msgstr "名"
+
+msgid "Last Name"
+msgstr "姓"
+
+msgid "Email Address"
+msgstr "メールアドレス"
+
+msgid "Username"
+msgstr "ユーザー名"
+
+msgid "Orchard / Farm Name"
+msgstr "果樹園・農園名"
+
+msgid "This email address is already registered."
+msgstr "このメールアドレスはすでに登録されています。"
+
+msgid "This username is already taken."
+msgstr "このユーザー名はすでに使用されています。"
+
+msgid "Username or Email Address"
+msgstr "ユーザー名またはメールアドレス"
+
+msgid "New Password"
+msgstr "新しいパスワード"
+
+msgid "Confirm New Password"
+msgstr "新しいパスワード（確認）"
+
+msgid "The two password fields did not match."
+msgstr "2つのパスワードが一致しません。"
+
+msgid "Password Reset — Classic Orchard Management"
+msgstr "パスワード再設定 — クラシック果樹園管理"
+
+#, python-format
+msgid ""
+"Hello,\n"
+"\n"
+"A password reset was requested for your Classic Orchard account.\n"
+"Click the secure single-use link below to choose a new password:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"If you did not request this, you can safely ignore this email.\n"
+msgstr ""
+"こんにちは。\n"
+"\n"
+"お客様のクラシック果樹園アカウントのパスワード再設定がリクエストされました。\n"
+"以下の安全な1回限りのリンクをクリックして、新しいパスワードを設定してください。\n"
+"\n"
+"%(url)s\n"
+"\n"
+"このリクエストに心当たりがない場合は、このメールをそのまま破棄していただいて問題ありません。\n"
+
+msgid "Invalid username or password. Please try again."
+msgstr "ユーザー名またはパスワードが正しくありません。もう一度お試しください。"
+
+msgid "You have been signed out successfully."
+msgstr "正常にサインアウトしました。"
+
+msgid "That username or email address is already registered."
+msgstr "そのユーザー名またはメールアドレスはすでに登録されています。"
+
+msgid "Your account and orchard workspace have been created. Please sign in."
+msgstr "アカウントと果樹園ワークスペースが作成されました。サインインしてください。"
+
+msgid "Please review and fix the errors in the registration form."
+msgstr "登録フォームの入力内容を確認し、エラーを修正してください。"
+
+msgid "If an active account matches that identifier, a password reset link has been emailed."
+msgstr "該当する有効なアカウントが存在する場合、パスワード再設定リンクをメールで送信しました。"
+
+msgid "The password reset link is invalid or has expired."
+msgstr "パスワード再設定リンクが無効か、有効期限が切れています。"
+
+msgid "Your password has been updated. Please sign in with your new password."
+msgstr "パスワードが更新されました。新しいパスワードでサインインしてください。"
+
+msgid "Classic Orchard Administration"
+msgstr "クラシック果樹園 管理サイト"
+
+msgid "Orchard Platform Admin Panel"
+msgstr "果樹園プラットフォーム 管理パネル"
+
+msgid "Reset your Classic Orchard account password"
+msgstr "クラシック果樹園アカウントのパスワードを再設定"
+
+msgid "Password Recovery"
+msgstr "パスワードの復旧"
+
+msgid "Orchard Management"
+msgstr "果樹園管理"
+
+msgid "Back to Sign In"
+msgstr "サインインに戻る"
+
+msgid "Toggle light and dark theme"
+msgstr "ライト・ダークテーマを切り替え"
+
+msgid "Enter your username or email to receive a secure single-use reset link."
+msgstr "ユーザー名またはメールアドレスを入力すると、安全な1回限りの再設定リンクをお送りします。"
+
+msgid "Send Reset Link"
+msgstr "再設定リンクを送信"
+
+msgid "Remembered your password?"
+msgstr "パスワードを思い出しましたか？"
+
+msgid "Sign In"
+msgstr "サインイン"
+
+msgid "Classic Orchard Commercial Platform"
+msgstr "クラシック果樹園 商業プラットフォーム"
+
+msgid "Ancient Persian Chaharbagh"
+msgstr "古代ペルシャのチャハルバーグ庭園"
+
+msgid "Ancient Persian Chaharbagh garden and limestone water channels"
+msgstr "古代ペルシャのチャハルバーグ庭園と石灰岩の水路"
+
+msgid "Orchard Crest"
+msgstr "果樹園の紋章"
+
+msgid "Secure Account Recovery"
+msgstr "安全なアカウント復旧"
+
+msgid "Protecting your estate data is our foremost priority."
+msgstr "お客様の農園データを保護することは、私たちの最優先事項です。"
+
+msgid "Reset tokens are cryptographically hashed, time-limited, and invalidated immediately after use."
+msgstr "再設定トークンは暗号学的にハッシュ化され、有効期限付きで、使用後ただちに無効化されます。"
+
+msgid "Sign in to Classic Orchard Management"
+msgstr "クラシック果樹園管理にサインイン"
+
+msgid "Back to Dashboard"
+msgstr "ダッシュボードに戻る"
+
+msgid "Sign In to Estate Ledger"
+msgstr "農園台帳にサインイン"
+
+msgid "Access your orchard operations, workforce, finances, and climate observatory."
+msgstr "果樹園の作業、作業員、財務、および気象観測所へアクセスします。"
+
+msgid "Enter your username or email"
+msgstr "ユーザー名またはメールアドレスを入力"
+
+msgid "Password"
+msgstr "パスワード"
+
+msgid "Forgot password?"
+msgstr "パスワードをお忘れですか？"
+
+msgid "Show password"
+msgstr "パスワードを表示"
+
+msgid "New to Classic Orchard?"
+msgstr "クラシック果樹園は初めてですか？"
+
+msgid "Create an account"
+msgstr "アカウントを作成"
+
+#, python-format
+msgid "Crafted with love by %(author)s for his dear father."
+msgstr "%(author)sより、愛する父へ感謝と愛情を込めて。"
+
+msgid "Orchard Landscape"
+msgstr "果樹園の風景"
+
+msgid "Golden hour terraced orchard in the mountains"
+msgstr "夕暮れ時の山間の段々果樹園"
+
+msgid "Classic Estate Ledger"
+msgstr "クラシック農園台帳"
+
+msgid "The timeless harmony of a Persian garden, captured in a precise modern ledger."
+msgstr "ペルシャ庭園の時代を超えた調和を、緻密な現代の台帳に。"
+
+msgid "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace."
+msgstr "区画、作業員、季節の収穫、財務口座、そして局地気象を、ひとつの落ち着いたワークスペースで一元管理できます。"
+
+msgid "Choose a new password for your Classic Orchard account"
+msgstr "クラシック果樹園アカウントの新しいパスワードを設定"
+
+msgid "Set New Password"
+msgstr "新しいパスワードを設定"
+
+msgid "Choose a strong password (at least 8 characters) for your account."
+msgstr "アカウント用に8文字以上の安全なパスワードを設定してください。"
+
+msgid "Min 8 characters"
+msgstr "8文字以上"
+
+msgid "Repeat password"
+msgstr "パスワードを再入力"
+
+msgid "Save New Password"
+msgstr "新しいパスワードを保存"
+
+msgid "Account Protection"
+msgstr "アカウント保護"
+
+msgid "Secure access to your orchard ledger anytime, anywhere."
+msgstr "いつでもどこからでも、農園台帳へ安全にアクセスできます。"
+
+msgid "Once your new password is saved, this reset link expires automatically."
+msgstr "新しいパスワードが保存されると、この再設定リンクは自動的に失効します。"
+
+msgid "Create a Classic Orchard workspace account"
+msgstr "クラシック果樹園ワークスペースのアカウントを作成"
+
+msgid "Sign Up"
+msgstr "新規登録"
+
+msgid "Create Account"
+msgstr "アカウント作成"
+
+msgid "Enter your details to automatically provision your private orchard workspace."
+msgstr "必要事項を入力すると、専用の果樹園ワークスペースが自動的に構築されます。"
+
+msgid "Orchard / Farm Name (optional)"
+msgstr "果樹園・農園名（任意）"
+
+msgid "Confirm Password"
+msgstr "パスワード（確認）"
+
+msgid "Create Workspace Account"
+msgstr "ワークスペースアカウントを作成"
+
+msgid "Already have an account?"
+msgstr "すでにアカウントをお持ちですか？"
+
+msgid "Ancient Persian Garden Pavilion"
+msgstr "古代ペルシャの庭園楼閣"
+
+msgid "Ancient Persian stone pavilion and reflecting pool"
+msgstr "古代ペルシャの石造りの楼閣と水鏡の池"
+
+msgid "Every abundant harvest begins with disciplined stewardship and clarity."
+msgstr "すべての豊かな収穫は、規律ある管理と明晰な見通しから始まります。"
+
+msgid "A calm, timeless commercial platform built for orchard owners and modern agricultural teams worldwide."
+msgstr "世界中の果樹園オーナーと現代の農業チームのために設計された、落ち着きと気品を備えた商業プラットフォームです。"
+
+msgid "Classic multi-tenant orchard management platform for operations, workforce, finances, and climate."
+msgstr "作業・作業員・財務・気象を一元管理する、マルチテナント対応のクラシック果樹園管理プラットフォーム。"
+
+msgid "Classic Orchard"
+msgstr "クラシック果樹園"
+
+msgid "Main Navigation"
+msgstr "メインナビゲーション"
+
+msgid "Close menu"
+msgstr "メニューを閉じる"
+
+msgid "Active Orchard"
+msgstr "選択中の果樹園"
+
+msgid "Switch active orchard"
+msgstr "果樹園を切り替え"
+
+msgid "Main"
+msgstr "メイン"
+
+msgid "Dashboard"
+msgstr "ダッシュボード"
+
+msgid "Registers & Tables"
+msgstr "台帳・一覧表"
+
+msgid "Billing & Ledger"
+msgstr "請求・財務元帳"
+
+msgid "Climate Observatory"
+msgstr "気象観測所"
+
+msgid "Alerts & Reminders"
+msgstr "アラート・通知"
+
+msgid "Management & API"
+msgstr "管理・API"
+
+msgid "Farm, Team & API"
+msgstr "農園・チーム・API"
+
+msgid "OpenAPI Docs"
+msgstr "OpenAPIドキュメント"
+
+msgid "System Admin"
+msgstr "システム管理"
+
+msgid "Sign Out"
+msgstr "サインアウト"
+
+msgid "Open menu"
+msgstr "メニューを開く"
+
+msgid "Breadcrumb"
+msgstr "パンくずリスト"
+
+msgid "Estate"
+msgstr "農園"
+
+msgid "Today"
+msgstr "今日"
+
+msgid "Switch to light parchment theme"
+msgstr "ライト（羊皮紙）テーマに切り替え"
+
+msgid "Switch to orchard night theme"
+msgstr "ダーク（夜間の果樹園）テーマに切り替え"
+
+#, python-format
+msgid "%(farm)s Finances"
+msgstr "%(farm)s 財務"
+
+msgid "Manage masked bank accounts, budgets, and live orchard income and expense ledger."
+msgstr "マスク処理された銀行口座、予算、およびリアルタイムの果樹園収支元帳を管理します。"
+
+msgid "Treasury & Accounting"
+msgstr "出納・会計"
+
+msgid "Billing, Accounts & Financial Ledger"
+msgstr "請求・口座・財務元帳"
+
+msgid "Log harvest revenue and orchard expenses with atomic account balance updates."
+msgstr "収穫収益や果樹園の支出を記録し、整合性を保ちながら口座残高を自動更新します。"
+
+msgid "Export CSV"
+msgstr "CSV出力"
+
+msgid "Add Bank Card"
+msgstr "銀行カードを追加"
+
+msgid "Record Transaction"
+msgstr "取引を記録"
+
+msgid "Primary Orchard Account"
+msgstr "メイン農園口座"
+
+msgid "Account Title"
+msgstr "口座名義・名称"
+
+msgid "No card added"
+msgstr "カード未登録"
+
+msgid "Live Balance"
+msgstr "現在残高"
+
+msgid "Bank logo"
+msgstr "銀行ロゴ"
+
+msgid "Monthly Income"
+msgstr "月間収入"
+
+msgid "Total harvest sales & deposits"
+msgstr "収穫売上・入金の合計"
+
+msgid "Total Account Balance"
+msgstr "総口座残高"
+
+msgid "Monthly expenses"
+msgstr "月間支出"
+
+msgid "Registered Bank Accounts"
+msgstr "登録済み銀行口座"
+
+msgid "For security, only the final 4 digits are stored (PCI-safe)"
+msgstr "セキュリティ保護のため、末尾4桁のみを保存します（PCI準拠）"
+
+msgid "accounts"
+msgstr "口座"
+
+msgid "Balance"
+msgstr "残高"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Delete this bank card?"
+msgstr "この銀行カードを削除してもよろしいですか？"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "No bank cards added yet"
+msgstr "銀行カードはまだ登録されていません"
+
+msgid "Add your orchard accounts so every transaction automatically balances."
+msgstr "農園の口座を登録すると、すべての取引で残高が自動的に反映されます。"
+
+msgid "General Transaction Ledger"
+msgstr "総勘定取引元帳"
+
+msgid "Verified income and expense entries"
+msgstr "確認済みの収入・支出記帳履歴"
+
+msgid "Entry"
+msgstr "記帳"
+
+msgid "No transactions recorded yet"
+msgstr "取引はまだ記録されていません"
+
+msgid "Record your first sale or expense to populate live analytics."
+msgstr "最初の売上または支出を記録すると、リアルタイム分析が表示されます。"
+
+msgid "Add Bank Account / Card"
+msgstr "銀行口座・カードを追加"
+
+msgid "Account / Holder Title"
+msgstr "口座名称・名義"
+
+msgid "Bank Name"
+msgstr "銀行名"
+
+msgid "Card Number (only last 4 digits stored)"
+msgstr "カード番号（末尾4桁のみ保存）"
+
+msgid "Opening Balance"
+msgstr "初期残高"
+
+msgid "Set as primary account"
+msgstr "メイン口座に設定する"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Save Account"
+msgstr "口座を保存"
+
+msgid "Record Ledger Transaction"
+msgstr "財務元帳に取引を記録"
+
+msgid "Transaction Type"
+msgstr "取引種別"
+
+msgid "Category"
+msgstr "カテゴリ"
+
+msgid "Description"
+msgstr "摘要・内容"
+
+msgid "Amount"
+msgstr "金額"
+
+msgid "Linked Account / Card"
+msgstr "関連口座・カード"
+
+msgid "Linked Product"
+msgstr "関連作物"
+
+msgid "Linked Operation"
+msgstr "関連作業"
+
+msgid "Notes"
+msgstr "備考"
+
+msgid "Record Entry"
+msgstr "取引を記帳"
+
+#, python-format
+msgid "%(farm)s Overview"
+msgstr "%(farm)s 概要"
+
+msgid "Live commercial overview of orchard finances, workforce, operations, and activity chronicle."
+msgstr "果樹園の財務、作業員、作業進捗、および活動履歴をリアルタイムで俯瞰する商業概要。"
+
+msgid "ha"
+msgstr "ha"
+
+#, python-format
+msgid "Welcome, %(user)s"
+msgstr "ようこそ、%(user)s さん"
+
+#, python-format
+msgid "Live summary of financial balance, workforce readiness, operations, and recent chronicle for %(farm)s."
+msgstr "%(farm)sの収支状況、作業員の稼働体制、進行中の作業、および最新の活動履歴をリアルタイムで確認できます。"
+
+msgid "New Operation"
+msgstr "新規作業"
+
+msgid "Financial Ledger"
+msgstr "財務元帳"
+
+msgid "Key Orchard Indicators"
+msgstr "主要果樹園指標"
+
+msgid "Monthly Expenses"
+msgstr "月間支出"
+
+msgid "vs. last month"
+msgstr "前月比"
+
+msgid "Live"
+msgstr "リアルタイム"
+
+msgid "Available Workers"
+msgstr "稼働可能な作業員"
+
+msgid "ready for field"
+msgstr "名稼働可能"
+
+#, python-format
+msgid "Total registered: %(count)s"
+msgstr "総登録数: %(count)s名"
+
+msgid "Active"
+msgstr "稼働中"
+
+msgid "Completed Operations"
+msgstr "完了した作業"
+
+#, python-format
+msgid "of %(total)s operations"
+msgstr "件 / 全%(total)s件"
+
+msgid "parcels"
+msgstr "区画"
+
+msgid "products"
+msgstr "作物"
+
+msgid "Annual Revenue"
+msgstr "年間収益"
+
+msgid "Net balance"
+msgstr "純残高"
+
+msgid "Balanced"
+msgstr "均衡"
+
+msgid "Live Orchard Analytics"
+msgstr "リアルタイム果樹園分析"
+
+msgid "7-Day Work Hours"
+msgstr "直近7日間の作業時間"
+
+msgid "Logged field operation hours"
+msgstr "記録された圃場作業時間"
+
+msgid "This Week"
+msgstr "今週"
+
+msgid "Weekly work hours chart"
+msgstr "週間作業時間グラフ"
+
+msgid "6-Month Revenue & Cost"
+msgstr "直近6ヶ月の収益とコスト"
+
+#, python-format
+msgid "Measured in %(unit)s"
+msgstr "単位: %(unit)s"
+
+msgid "Ledger"
+msgstr "元帳"
+
+msgid "Monthly revenue and expense chart"
+msgstr "月別収益・支出グラフ"
+
+msgid "Monthly Operations"
+msgstr "月別作業数"
+
+msgid "Logged orchard activities (6 mo)"
+msgstr "記録された果樹園作業（過去6ヶ月）"
+
+msgid "Seasonal"
+msgstr "季節別"
+
+msgid "Monthly operations chart"
+msgstr "月別作業数グラフ"
+
+msgid "Operations & Projects Ledger"
+msgstr "作業・プロジェクト台帳"
+
+#, python-format
+msgid "%(done)s of %(total)s operations completed"
+msgstr "全%(total)s件中 %(done)s件の作業が完了"
+
+msgid "Operation"
+msgstr "作業"
+
+msgid "Team"
+msgstr "担当チーム"
+
+msgid "Budget"
+msgstr "予算"
+
+msgid "Progress"
+msgstr "進捗"
+
+msgid "Actions"
+msgstr "操作"
+
+msgid "hrs"
+msgstr "時間"
+
+msgid "Unassigned"
+msgstr "未割り当て"
+
+msgid "Completed"
+msgstr "完了"
+
+msgid "In Progress"
+msgstr "進行中"
+
+msgid "Delete this operation?"
+msgstr "この作業を削除してもよろしいですか？"
+
+msgid "No operations logged yet"
+msgstr "作業はまだ登録されていません"
+
+msgid "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest."
+msgstr "「新規作業」をクリックして、剪定・農薬散布・灌漑・収穫などの季節作業を登録してください。"
+
+msgid "Live Orchard Chronicle"
+msgstr "果樹園リアルタイム活動履歴"
+
+msgid "Audit trail of recent orchard activity"
+msgstr "最近の果樹園活動の監査ログ"
+
+#, python-format
+msgid "%(ago)s ago"
+msgstr "%(ago)s前"
+
+msgid "No activity recorded yet"
+msgstr "活動履歴はまだありません"
+
+msgid "Every operation or financial transaction will automatically appear in this live chronicle."
+msgstr "登録されたすべての作業や財務取引は、この活動履歴に自動で記録されます。"
+
+msgid "Create New Operation"
+msgstr "新規作業を作成"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Operation Title"
+msgstr "作業名"
+
+msgid "Land Parcel"
+msgstr "区画"
+
+msgid "Work Hours"
+msgstr "作業時間"
+
+#, python-format
+msgid "Completion (0–100%%)"
+msgstr "進捗率 (0–100%%)"
+
+msgid "Target Date"
+msgstr "予定日"
+
+msgid "Assigned Team (Workers)"
+msgstr "担当チーム（作業員）"
+
+msgid "Add workers in the Registers section first."
+msgstr "先に「台帳・一覧表」セクションで作業員を登録してください。"
+
+msgid "Save Operation"
+msgstr "作業を保存"
+
+msgid "Edit Record"
+msgstr "レコード編集"
+
+#, python-format
+msgid "Editing record in %(farm)s"
+msgstr "%(farm)sのレコードを編集"
+
+msgid "Back"
+msgstr "戻る"
+
+msgid "Update Details"
+msgstr "詳細を更新"
+
+msgid "Changes immediately update your dashboard analytics and ledger."
+msgstr "変更内容はダッシュボードの分析と財務元帳に即座に反映されます。"
+
+msgid "Save Changes"
+msgstr "変更を保存"
+
+msgid "Farm Settings"
+msgstr "農園設定"
+
+#, python-format
+msgid "%(farm)s Workspace"
+msgstr "%(farm)s ワークスペース"
+
+msgid "Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer tokens."
+msgstr "マルチテナント果樹園の設定、ロールベースアクセス制御（RBAC）、およびOpenAPI Bearerトークンを管理します。"
+
+msgid "Multi-Tenant Organization Settings"
+msgstr "マルチテナント組織設定"
+
+msgid "Orchard Profile, Team & API Keys"
+msgstr "果樹園プロフィール・チーム・APIキー"
+
+msgid "Configure coordinates and currency, create new orchard workspaces, assign team roles (RBAC), and connect mobile apps via OpenAPI."
+msgstr "位置座標と通貨を設定し、新しい果樹園ワークスペースの作成、チーム権限（RBAC）の割り当て、OpenAPIによるモバイルアプリ連携を行えます。"
+
+msgid "Interactive API Docs"
+msgstr "対話型APIドキュメント"
+
+msgid "Create New Orchard"
+msgstr "新規果樹園を作成"
+
+msgid "Your new API token has been issued (shown only once):"
+msgstr "新しいAPIトークンが発行されました（この画面でのみ表示されます）:"
+
+msgid "Send header"
+msgstr "送信ヘッダー:"
+
+msgid "and optional"
+msgstr "および任意ヘッダー:"
+
+msgid "Active Orchard Profile & Coordinates"
+msgstr "選択中の果樹園プロフィール・位置座標"
+
+msgid "Plan"
+msgstr "プラン"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Region"
+msgstr "地域"
+
+msgid "Total Area (ha)"
+msgstr "総面積 (ha)"
+
+msgid "Latitude"
+msgstr "緯度"
+
+msgid "Longitude"
+msgstr "経度"
+
+msgid "Currency"
+msgstr "通貨"
+
+msgid "Monthly Budget Cap"
+msgstr "月間予算上限"
+
+msgid "Save Orchard Settings"
+msgstr "果樹園設定を保存"
+
+msgid "Only owners or operations managers can edit orchard settings."
+msgstr "果樹園設定を編集できるのは、オーナーまたは作業マネージャーのみです。"
+
+msgid "Orchard Team & Access Control (RBAC)"
+msgstr "果樹園チーム・アクセス制御 (RBAC)"
+
+#, python-format
+msgid "Authorized members for %(farm)s"
+msgstr "%(farm)sの認証済みメンバー"
+
+msgid "members"
+msgstr "名"
+
+msgid "Member Username or Email"
+msgstr "メンバーのユーザー名またはメールアドレス"
+
+msgid "Role & Access Level"
+msgstr "役割・アクセス権限"
+
+msgid "Add / Update Member"
+msgstr "メンバーを追加・更新"
+
+msgid "API Access Keys (Mobile & Integrations)"
+msgstr "APIアクセスキー（モバイル・外部連携用）"
+
+msgid "Keys are stored hashed and authenticate via Bearer Auth"
+msgstr "キーはハッシュ化して安全に保存され、Bearer認証に使用されます"
+
+msgid "Revoke"
+msgstr "無効化"
+
+msgid "New Key Title"
+msgstr "新しいキーの名称"
+
+msgid "Issue API Key"
+msgstr "APIキーを発行"
+
+msgid "Create New Orchard Workspace"
+msgstr "新規果樹園ワークスペースを作成"
+
+msgid "Create Workspace"
+msgstr "ワークスペースを作成"
+
+msgid "Please review and fix the following errors:"
+msgstr "以下のエラーを確認し、修正してください:"
+
+#, python-format
+msgid "%(farm)s Alerts"
+msgstr "%(farm)s アラート"
+
+msgid "Manage climate, irrigation, spraying, and equipment reminders for your orchard."
+msgstr "果樹園の気象、灌漑、農薬散布、および農機具メンテナンスのリマインダーを管理します。"
+
+msgid "Proactive Monitoring"
+msgstr "予防的モニタリング"
+
+msgid "Operational Alerts & Reminders"
+msgstr "運用アラート・リマインダー"
+
+#, python-format
+msgid "Track seasonal irrigation, spraying, maintenance, and financial reminders for %(farm)s."
+msgstr "%(farm)sの季節ごとの灌漑、農薬散布、保守点検、財務リマインダーを一覧管理します。"
+
+msgid "Mark all as read"
+msgstr "すべて既読にする"
+
+msgid "New Reminder"
+msgstr "新規リマインダー"
+
+msgid "Alerts & Reminders Feed"
+msgstr "アラート・リマインダー一覧"
+
+#, python-format
+msgid "%(unread)s unread of %(total)s alerts"
+msgstr "全%(total)s件中 %(unread)s件が未読"
+
+msgid "unread"
+msgstr "件未読"
+
+msgid "All caught up"
+msgstr "すべて確認済み"
+
+msgid "Mark Read"
+msgstr "既読にする"
+
+msgid "No alerts or reminders yet"
+msgstr "アラートやリマインダーはまだありません"
+
+msgid "Create reminders for spraying windows, equipment maintenance, or seasonal deadlines."
+msgstr "農薬散布の適期、農機具の点検、季節作業の締切などのリマインダーを作成しましょう。"
+
+msgid "Create New Reminder"
+msgstr "新規リマインダーを作成"
+
+msgid "Alert Title"
+msgstr "アラート件名"
+
+msgid "Severity"
+msgstr "重要度"
+
+msgid "Details"
+msgstr "詳細"
+
+msgid "Save Reminder"
+msgstr "リマインダーを保存"
+
+msgid "Select language"
+msgstr "言語を選択"
+
+#, python-format
+msgid "%(farm)s Registers"
+msgstr "%(farm)s 台帳"
+
+msgid "Manage land parcels, orchard workforce, crops, and agricultural equipment registers."
+msgstr "区画管理、作業員・専門家、作物、および農機具の台帳を一元管理します。"
+
+msgid "Unified Resource Archive"
+msgstr "統合リソース台帳"
+
+msgid "Parcels, Workforce, Crops & Equipment"
+msgstr "区画管理・作業員・作物・農機具"
+
+#, python-format
+msgid "Add, edit, search, and export CSV records for all assets of %(farm)s."
+msgstr "%(farm)sの全資産レコードの追加、編集、検索、およびCSV出力を行えます。"
+
+msgid "Worker"
+msgstr "作業員"
+
+msgid "Product"
+msgstr "作物"
+
+msgid "Equipment"
+msgstr "農機具"
+
+msgid "Search parcels, workers, skills, products, or tools..."
+msgstr "区画、作業員、技能、作物、農機具を検索..."
+
+msgid "Search registers"
+msgstr "台帳を検索"
+
+msgid "Filter registers"
+msgstr "台帳を絞り込み"
+
+msgid "All Registers"
+msgstr "すべての台帳"
+
+msgid "Parcels"
+msgstr "区画管理"
+
+msgid "Workers"
+msgstr "作業員"
+
+msgid "Products"
+msgstr "作物"
+
+msgid "Land Parcels & Blocks"
+msgstr "区画管理・ブロック"
+
+msgid "Area, primary crop, tree count, and irrigation method per block"
+msgstr "ブロックごとの面積、主要作物、樹本数、灌漑方式"
+
+msgid "Parcel Name"
+msgstr "区画名"
+
+msgid "Primary Crop"
+msgstr "主要作物"
+
+msgid "Area (ha)"
+msgstr "面積 (ha)"
+
+msgid "Trees"
+msgstr "樹本数"
+
+msgid "Irrigation"
+msgstr "灌漑"
+
+msgid "Soil"
+msgstr "土壌"
+
+msgid "Delete this parcel?"
+msgstr "この区画を削除してもよろしいですか？"
+
+msgid "No land parcels registered"
+msgstr "区画はまだ登録されていません"
+
+msgid "Add orchard blocks to link crops and operations accurately."
+msgstr "果樹園の区画を登録して、作物や作業を正確に紐づけましょう。"
+
+msgid "Workforce & Specialists"
+msgstr "作業員・専門家"
+
+msgid "Contact info, skills, daily wages, and availability"
+msgstr "連絡先、専門技能、日当、稼働状況"
+
+msgid "registered"
+msgstr "名登録済み"
+
+msgid "Name & Phone"
+msgstr "氏名・電話番号"
+
+msgid "Skill / Role"
+msgstr "技能・役割"
+
+msgid "Daily Wage"
+msgstr "日当"
+
+msgid "Status"
+msgstr "ステータス"
+
+msgid "Last Collaboration"
+msgstr "最終稼働日"
+
+msgid "Available"
+msgstr "稼働可能"
+
+msgid "Unavailable"
+msgstr "稼働不可"
+
+msgid "Delete this worker?"
+msgstr "この作業員を削除してもよろしいですか？"
+
+msgid "No workers registered"
+msgstr "作業員はまだ登録されていません"
+
+msgid "Add your orchard team to assign them to seasonal operations."
+msgstr "作業員を登録して、季節ごとの農園作業に割り当てましょう。"
+
+msgid "Products & Crops"
+msgstr "作物・農産物"
+
+msgid "Allocated budget, yield forecast, and seasonal growth progress"
+msgstr "配分予算、収量予測、および季節生育進捗"
+
+msgid "Est. Yield"
+msgstr "予想収量"
+
+msgid "Season Progress"
+msgstr "シーズン進捗"
+
+msgid "Whole Orchard"
+msgstr "果樹園全体"
+
+msgid "kg"
+msgstr "kg"
+
+msgid "Growth"
+msgstr "生育"
+
+msgid "Delete this product?"
+msgstr "この作物を削除してもよろしいですか？"
+
+msgid "No products registered"
+msgstr "作物はまだ登録されていません"
+
+msgid "Register orchard crops to track yield estimates and budgets."
+msgstr "果樹園の作物を登録して、予想収量と予算を管理しましょう。"
+
+msgid "Equipment & Machinery Inventory"
+msgstr "農機具・設備在庫"
+
+msgid "Stock quantities and maintenance condition"
+msgstr "保有数量および整備状態"
+
+msgid "items"
+msgstr "点"
+
+msgid "Quantity"
+msgstr "数量"
+
+msgid "Condition"
+msgstr "状態"
+
+msgid "Central Barn"
+msgstr "中央納屋"
+
+msgid "Delete this equipment?"
+msgstr "この農機具を削除してもよろしいですか？"
+
+msgid "No equipment registered"
+msgstr "農機具はまだ登録されていません"
+
+msgid "Record sprayers, pumps, and orchard machinery here."
+msgstr "散布機、ポンプ、その他の果樹園用機械をここに登録します。"
+
+msgid "Add Land Parcel"
+msgstr "区画を追加"
+
+msgid "Tree Count"
+msgstr "樹本数"
+
+msgid "Irrigation Method"
+msgstr "灌漑方式"
+
+msgid "Soil Texture"
+msgstr "土性・土壌タイプ"
+
+msgid "Save Parcel"
+msgstr "区画を保存"
+
+msgid "Add Worker"
+msgstr "作業員を追加"
+
+msgid "Full Name"
+msgstr "氏名"
+
+msgid "Phone Number"
+msgstr "電話番号"
+
+msgid "Available for work"
+msgstr "作業可能"
+
+msgid "Save Worker"
+msgstr "作業員を保存"
+
+msgid "Add Product"
+msgstr "作物を追加"
+
+msgid "Product Name"
+msgstr "作物名"
+
+msgid "Estimated Yield (kg)"
+msgstr "予想収量 (kg)"
+
+#, python-format
+msgid "Season Progress (%%)"
+msgstr "シーズン進捗 (%%)"
+
+msgid "Save Product"
+msgstr "作物を保存"
+
+msgid "Add Equipment"
+msgstr "農機具を追加"
+
+msgid "Equipment Name"
+msgstr "農機具名"
+
+msgid "Save Equipment"
+msgstr "農機具を保存"
+
+#, python-format
+msgid "%(farm)s Climate"
+msgstr "%(farm)s 気象"
+
+msgid "Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and spraying wind advisories."
+msgstr "リアルタイム農業気象指標、有効積算温度 (GDD)、霜リスク状況、および農薬散布時の風速アドバイス。"
+
+msgid "Hyperlocal Agro-Meteorology"
+msgstr "局地農業気象"
+
+#, python-format
+msgid "Climate Observatory — %(farm)s"
+msgstr "気象観測所 — %(farm)s"
+
+msgid "Atmospheric conditions, wind speed, thermal growth units (GDD), and safe spraying & irrigation windows."
+msgstr "大気状況、風速、有効積算温度 (GDD)、および安全な農薬散布・灌漑の適期を確認できます。"
+
+msgid "Baseline climate data (OpenWeather API key not set)"
+msgstr "標準気象データ（OpenWeather APIキー未設定）"
+
+msgid "Live spatially cached feed"
+msgstr "リアルタイム位置キャッシュ配信"
+
+msgid "Edit Coordinates"
+msgstr "座標を編集"
+
+msgid "Current Weather"
+msgstr "現在の気象"
+
+msgid "Ancient Persian stone Qanat and reflecting water basin at sunrise"
+msgstr "朝日に照らされた古代ペルシャの石造カナートと水鏡の水盤"
+
+msgid "Smart Field Operations Advisory"
+msgstr "スマート圃場作業アドバイス"
+
+msgid "Climate Parameters"
+msgstr "気象パラメータ"
+
+msgid "Feels Like & Daily Range"
+msgstr "体感温度・日較差"
+
+msgid "Min"
+msgstr "最低"
+
+msgid "Max"
+msgstr "最高"
+
+msgid "Relative Humidity"
+msgstr "相対湿度"
+
+msgid "Key indicator for fungal disease pressure"
+msgstr "糸状菌病害の発生リスクを示す重要指標"
+
+msgid "Wind Speed"
+msgstr "風速"
+
+msgid "km/h"
+msgstr "km/h"
+
+msgid "Safe spraying limit: under 15 km/h"
+msgstr "安全な農薬散布の目安: 風速 15 km/h 未満"
+
+msgid "Daily Growing Degree Days (GDD)"
+msgstr "日別有効積算温度 (GDD)"
+
+msgid "thermal units (base 10°C)"
+msgstr "積算温度単位（基準温度 10°C）"
+
+msgid "Phenology model for pome & vineyard crops"
+msgstr "仁果類・ブドウ園向け生育予測モデル"
+
+msgid "Orchard Coordinates"
+msgstr "果樹園の座標"
+
+msgid "Frost Risk Status"
+msgstr "霜リスク状況"
+
+msgid "Atmospheric pressure"
+msgstr "気圧"
+
+msgid "No active user found with that username or email."
+msgstr "そのユーザー名またはメールアドレスに一致する有効なユーザーが見つかりませんでした。"
+
+msgid "Whole Orchard (No Specific Parcel)"
+msgstr "果樹園全体（特定区画なし）"
+
+msgid "e.g. 6104337845947852 (only last 4 digits stored)"
+msgstr "例: 6104337845947852（末尾4桁のみ保存）"
+
+msgid "Cash / No Card"
+msgstr "現金・カードなし"
+
+msgid "Unlinked Operation"
+msgstr "関連作業なし"
+
+msgid "Unlinked Product"
+msgstr "関連作物なし"
+
+msgid "API Key Title"
+msgstr "APIキー名称"
+
+msgid "e.g. Orchard Mobile App"
+msgstr "例: 果樹園モバイルアプリ"
+
+msgid "Toman"
+msgstr "トマン"
+
+msgid "Rial"
+msgstr "リアル"
+
+msgid "USD"
+msgstr "米ドル"
+
+msgid "EUR"
+msgstr "ユーロ"
+
+msgid "Free"
+msgstr "フリー"
+
+msgid "Pro"
+msgstr "プロ"
+
+msgid "Enterprise"
+msgstr "エンタープライズ"
+
+msgid "Subscription Plan"
+msgstr "契約プラン"
+
+msgid "Farm / Orchard"
+msgstr "農園・果樹園"
+
+msgid "Farms & Orchards"
+msgstr "農園・果樹園一覧"
+
+msgid "Owner"
+msgstr "オーナー"
+
+msgid "Operations Manager"
+msgstr "作業マネージャー"
+
+msgid "Agronomist"
+msgstr "農学専門家"
+
+msgid "Accountant"
+msgstr "会計担当"
+
+msgid "Field Worker"
+msgstr "現場作業員"
+
+msgid "Farm Membership"
+msgstr "農園メンバーシップ"
+
+msgid "Farm Memberships"
+msgstr "農園メンバーシップ一覧"
+
+msgid "Drip Irrigation"
+msgstr "点滴灌漑"
+
+msgid "Surface / Furrow"
+msgstr "地表・畝間灌漑"
+
+msgid "Sprinkler"
+msgstr "スプリンクラー"
+
+msgid "Rainfed"
+msgstr "天水栽培"
+
+msgid "Parcel / Block Name"
+msgstr "区画・ブロック名"
+
+msgid "Land Parcels"
+msgstr "区画管理"
+
+msgid "Worker Name"
+msgstr "作業員名"
+
+msgid "Spraying"
+msgstr "農薬散布"
+
+msgid "Pruning"
+msgstr "剪定"
+
+msgid "Harvest"
+msgstr "収穫"
+
+msgid "Fertilizing"
+msgstr "施肥"
+
+msgid "Maintenance"
+msgstr "保守・点検"
+
+msgid "Other Operations"
+msgstr "その他の作業"
+
+msgid "Operation / Project Title"
+msgstr "作業・プロジェクト名"
+
+msgid "Allocated Budget"
+msgstr "配分予算"
+
+msgid "Completion (%)"
+msgstr "進捗率 (%)"
+
+msgid "Project"
+msgstr "プロジェクト"
+
+msgid "Projects"
+msgstr "プロジェクト一覧"
+
+msgid "Product Status"
+msgstr "作物の状態"
+
+msgid "Product Statuses"
+msgstr "作物の状態一覧"
+
+msgid "Season Progress (%)"
+msgstr "シーズン進捗 (%)"
+
+msgid "Equipment Status"
+msgstr "農機具の状態"
+
+msgid "Equipment Statuses"
+msgstr "農機具の状態一覧"
+
+msgid "Tool / Equipment Name"
+msgstr "農機具・機材名"
+
+msgid "Equipment & Tools"
+msgstr "農機具・機材"
+
+msgid "Masked Card Number"
+msgstr "マスク済みカード番号"
+
+msgid "Account Balance"
+msgstr "口座残高"
+
+msgid "Primary Account"
+msgstr "メイン口座"
+
+msgid "Bank Card"
+msgstr "銀行カード"
+
+msgid "Bank Cards"
+msgstr "銀行カード一覧"
+
+msgid "Income / Deposit"
+msgstr "収入・入金"
+
+msgid "Expense / Withdrawal"
+msgstr "支出・出金"
+
+msgid "Harvest Sale"
+msgstr "収穫売上"
+
+msgid "Labor Wages"
+msgstr "人件費・賃金"
+
+msgid "Pesticides & Crop Protection"
+msgstr "農薬・病害虫防除"
+
+msgid "Fertilizer & Nutrition"
+msgstr "肥料・土壌栄養"
+
+msgid "Water & Irrigation"
+msgstr "水利・灌漑"
+
+msgid "Equipment & Repairs"
+msgstr "農機具・修繕"
+
+msgid "Insurance & Admin"
+msgstr "保険・管理費"
+
+msgid "Other"
+msgstr "その他"
+
+msgid "Date & Time"
+msgstr "日時"
+
+msgid "Financial Transaction"
+msgstr "財務取引"
+
+msgid "Financial Transactions"
+msgstr "財務取引一覧"
+
+msgid "Info"
+msgstr "情報"
+
+msgid "Success"
+msgstr "完了"
+
+msgid "Warning"
+msgstr "警告"
+
+msgid "High Priority"
+msgstr "高優先度"
+
+msgid "Orchard Alert"
+msgstr "果樹園アラート"
+
+msgid "Orchard Alerts"
+msgstr "果樹園アラート一覧"
+
+msgid "Orchard Event"
+msgstr "果樹園イベント"
+
+msgid "Activity Chronicle"
+msgstr "活動履歴"
+
+msgid "Jan"
+msgstr "1月"
+
+msgid "Feb"
+msgstr "2月"
+
+msgid "Mar"
+msgstr "3月"
+
+msgid "Apr"
+msgstr "4月"
+
+msgid "May"
+msgstr "5月"
+
+msgid "Jun"
+msgstr "6月"
+
+msgid "Jul"
+msgstr "7月"
+
+msgid "Aug"
+msgstr "8月"
+
+msgid "Sep"
+msgstr "9月"
+
+msgid "Oct"
+msgstr "10月"
+
+msgid "Nov"
+msgstr "11月"
+
+msgid "Dec"
+msgstr "12月"
+
+msgid "Mon"
+msgstr "月"
+
+msgid "Tue"
+msgstr "火"
+
+msgid "Wed"
+msgstr "水"
+
+msgid "Thu"
+msgstr "木"
+
+msgid "Fri"
+msgstr "金"
+
+msgid "Sat"
+msgstr "土"
+
+msgid "Sun"
+msgstr "日"
+
+#, python-format
+msgid "%(name)s Orchard"
+msgstr "%(name)s果樹園"
+
+msgid "Welcome to Classic Orchard"
+msgstr "クラシック果樹園へようこそ"
+
+msgid "Register your land parcels, team, crops, and financial ledger so analytics and climate advisories stay live."
+msgstr "区画、チーム、作物、および財務元帳を登録すると、分析データと気象アドバイスがリアルタイムで稼働します。"
+
+msgid "Onboarding"
+msgstr "初期設定"
+
+#, python-format
+msgid "Workspace '%(farm)s' was created."
+msgstr "ワークスペース「%(farm)s」が作成されました。"
+
+msgid "Income"
+msgstr "収入"
+
+msgid "Expense"
+msgstr "支出"
+
+#, python-format
+msgid "Recorded %(kind)s '%(title)s' (%(amount)s %(currency)s)"
+msgstr "%(kind)s「%(title)s」（%(amount)s %(currency)s）を記録しました"
+
+#, python-format
+msgid "Million %(currency)s"
+msgstr "100万%(currency)s"
+
+msgid "Operations Count"
+msgstr "作業件数"
+
+msgid "Clear to partly cloudy"
+msgstr "晴れ時々曇り"
+
+msgid "Frost Warning"
+msgstr "霜警報"
+
+msgid "Overnight Watch"
+msgstr "夜間警戒"
+
+msgid "Safe"
+msgstr "安全"
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone spraying to calm early morning hours."
+msgstr "現在の風速（%(wind)s km/h）は安全な農薬散布の基準を超えています。風の穏やかな早朝へ延期してください。"
+
+msgid "Overnight temperatures may dip near freezing; protect young saplings and check irrigation lines."
+msgstr "夜間の気温が氷点下付近まで下がる恐れがあります。幼木を保護し、灌漑ラインを確認してください。"
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable for spraying, pruning, and irrigation."
+msgstr "風速（%(wind)s km/h）および現在の大気状況は、農薬散布、剪定、灌漑の作業に適しています。"
+
+msgid "You do not have permission to manage land parcels."
+msgstr "区画を管理する権限がありません。"
+
+#, python-format
+msgid "Parcel '%(name)s' was registered."
+msgstr "区画「%(name)s」が登録されました。"
+
+#, python-format
+msgid "Parcel '%(name)s' saved successfully."
+msgstr "区画「%(name)s」を正常に保存しました。"
+
+msgid "Please check the land parcel details and try again."
+msgstr "区画の入力内容を確認し、もう一度お試しください。"
+
+msgid "You do not have permission to edit land parcels."
+msgstr "区画を編集する権限がありません。"
+
+#, python-format
+msgid "Parcel '%(name)s' was updated."
+msgstr "区画「%(name)s」が更新されました。"
+
+msgid "Parcel updated successfully."
+msgstr "区画を正常に更新しました。"
+
+#, python-format
+msgid "Edit Parcel: %(name)s"
+msgstr "区画を編集: %(name)s"
+
+msgid "You do not have permission to delete land parcels."
+msgstr "区画を削除する権限がありません。"
+
+#, python-format
+msgid "Parcel '%(name)s' was deleted."
+msgstr "区画「%(name)s」が削除されました。"
+
+#, python-format
+msgid "Parcel '%(name)s' deleted."
+msgstr "区画「%(name)s」を削除しました。"
+
+msgid "You do not have permission to manage workers."
+msgstr "作業員を管理する権限がありません。"
+
+#, python-format
+msgid "Worker '%(name)s' was added."
+msgstr "作業員「%(name)s」が追加されました。"
+
+#, python-format
+msgid "Worker '%(name)s' saved successfully."
+msgstr "作業員「%(name)s」を正常に保存しました。"
+
+msgid "Please check the worker details and try again."
+msgstr "作業員の入力内容を確認し、もう一度お試しください。"
+
+msgid "You do not have permission to edit workers."
+msgstr "作業員を編集する権限がありません。"
+
+#, python-format
+msgid "Worker '%(name)s' was updated."
+msgstr "作業員「%(name)s」が更新されました。"
+
+msgid "Worker updated successfully."
+msgstr "作業員を正常に更新しました。"
+
+#, python-format
+msgid "Edit Worker: %(name)s"
+msgstr "作業員を編集: %(name)s"
+
+msgid "You do not have permission to delete workers."
+msgstr "作業員を削除する権限がありません。"
+
+#, python-format
+msgid "Worker '%(name)s' was removed."
+msgstr "作業員「%(name)s」が削除されました。"
+
+#, python-format
+msgid "Worker '%(name)s' deleted."
+msgstr "作業員「%(name)s」を削除しました。"
+
+msgid "You do not have permission to create operations."
+msgstr "作業を作成する権限がありません。"
+
+#, python-format
+msgid "Operation '%(name)s' created (%(pct)s%%)."
+msgstr "作業「%(name)s」を作成しました（進捗率 %(pct)s%%）。"
+
+#, python-format
+msgid "Operation '%(name)s' created successfully."
+msgstr "作業「%(name)s」を正常に作成しました。"
+
+msgid "Please review the operation details and try again."
+msgstr "作業の入力内容を確認し、もう一度お試しください。"
+
+msgid "You do not have permission to edit operations."
+msgstr "作業を編集する権限がありません。"
+
+#, python-format
+msgid "Operation '%(name)s' updated."
+msgstr "作業「%(name)s」が更新されました。"
+
+msgid "Operation updated successfully."
+msgstr "作業を正常に更新しました。"
+
+#, python-format
+msgid "Edit Operation: %(name)s"
+msgstr "作業を編集: %(name)s"
+
+msgid "You do not have permission to delete operations."
+msgstr "作業を削除する権限がありません。"
+
+#, python-format
+msgid "Operation '%(name)s' deleted."
+msgstr "作業「%(name)s」を削除しました。"
+
+msgid "You do not have permission to manage products."
+msgstr "作物を管理する権限がありません。"
+
+#, python-format
+msgid "Product '%(name)s' registered."
+msgstr "作物「%(name)s」を登録しました。"
+
+#, python-format
+msgid "Product '%(name)s' saved successfully."
+msgstr "作物「%(name)s」を正常に保存しました。"
+
+msgid "Please check the product details and try again."
+msgstr "作物の入力内容を確認し、もう一度お試しください。"
+
+msgid "You do not have permission to edit products."
+msgstr "作物を編集する権限がありません。"
+
+#, python-format
+msgid "Product '%(name)s' updated."
+msgstr "作物「%(name)s」が更新されました。"
+
+msgid "Product updated successfully."
+msgstr "作物を正常に更新しました。"
+
+#, python-format
+msgid "Edit Product: %(name)s"
+msgstr "作物を編集: %(name)s"
+
+msgid "You do not have permission to delete products."
+msgstr "作物を削除する権限がありません。"
+
+#, python-format
+msgid "Product '%(name)s' deleted."
+msgstr "作物「%(name)s」を削除しました。"
+
+msgid "You do not have permission to manage equipment."
+msgstr "農機具を管理する権限がありません。"
+
+#, python-format
+msgid "Equipment '%(name)s' added."
+msgstr "農機具「%(name)s」を追加しました。"
+
+#, python-format
+msgid "Equipment '%(name)s' saved successfully."
+msgstr "農機具「%(name)s」を正常に保存しました。"
+
+msgid "Please check the equipment details and try again."
+msgstr "農機具の入力内容を確認し、もう一度お試しください。"
+
+msgid "You do not have permission to edit equipment."
+msgstr "農機具を編集する権限がありません。"
+
+#, python-format
+msgid "Equipment '%(name)s' updated."
+msgstr "農機具「%(name)s」が更新されました。"
+
+msgid "Equipment updated successfully."
+msgstr "農機具を正常に更新しました。"
+
+#, python-format
+msgid "Edit Equipment: %(name)s"
+msgstr "農機具を編集: %(name)s"
+
+msgid "You do not have permission to delete equipment."
+msgstr "農機具を削除する権限がありません。"
+
+#, python-format
+msgid "Equipment '%(name)s' removed."
+msgstr "農機具「%(name)s」が削除されました。"
+
+#, python-format
+msgid "Equipment '%(name)s' deleted."
+msgstr "農機具「%(name)s」を削除しました。"
+
+msgid "You do not have permission to manage bank cards."
+msgstr "銀行カードを管理する権限がありません。"
+
+#, python-format
+msgid "Bank account '%(name)s' registered."
+msgstr "銀行口座「%(name)s」を登録しました。"
+
+#, python-format
+msgid "Bank card '%(name)s' saved securely (masked)."
+msgstr "銀行カード「%(name)s」を安全に（マスク処理して）保存しました。"
+
+msgid "Please check the bank card details and try again."
+msgstr "銀行カードの入力内容を確認し、もう一度お試しください。"
+
+msgid "You do not have permission to edit bank cards."
+msgstr "銀行カードを編集する権限がありません。"
+
+#, python-format
+msgid "Bank account '%(name)s' updated."
+msgstr "銀行口座「%(name)s」が更新されました。"
+
+msgid "Bank card updated successfully."
+msgstr "銀行カードを正常に更新しました。"
+
+#, python-format
+msgid "Edit Card: %(name)s"
+msgstr "カードを編集: %(name)s"
+
+msgid "You do not have permission to delete bank cards."
+msgstr "銀行カードを削除する権限がありません。"
+
+#, python-format
+msgid "Bank account '%(name)s' deleted."
+msgstr "銀行口座「%(name)s」が削除されました。"
+
+#, python-format
+msgid "Bank card '%(name)s' deleted."
+msgstr "銀行カード「%(name)s」を削除しました。"
+
+msgid "You do not have permission to record financial transactions."
+msgstr "財務取引を記録する権限がありません。"
+
+#, python-format
+msgid "Transaction '%(title)s' recorded in ledger."
+msgstr "取引「%(title)s」を財務元帳に記録しました。"
+
+msgid "Please check the transaction details and try again."
+msgstr "取引の入力内容を確認し、もう一度お試しください。"
+
+#, python-format
+msgid "Reminder '%(title)s' added."
+msgstr "リマインダー「%(title)s」を追加しました。"
+
+msgid "New reminder saved successfully."
+msgstr "新しいリマインダーを正常に保存しました。"
+
+msgid "Please fill in the reminder title and message."
+msgstr "リマインダーの件名と詳細を入力してください。"
+
+msgid "All alerts marked as read."
+msgstr "すべてのアラートを既読にしました。"
+
+msgid "You do not have access to that orchard workspace."
+msgstr "その果樹園ワークスペースへのアクセス権限がありません。"
+
+#, python-format
+msgid "Switched active workspace to '%(farm)s'."
+msgstr "アクティブなワークスペースを「%(farm)s」に切り替えました。"
+
+#, python-format
+msgid "New orchard workspace '%(farm)s' created and activated."
+msgstr "新しい果樹園ワークスペース「%(farm)s」を作成し、アクティブにしました。"
+
+msgid "Please verify the new orchard workspace details."
+msgstr "新しい果樹園ワークスペースの入力内容を確認してください。"
+
+msgid "Only owners or managers can update farm settings."
+msgstr "農園設定を更新できるのは、オーナーまたはマネージャーのみです。"
+
+#, python-format
+msgid "Farm settings for '%(farm)s' were updated."
+msgstr "「%(farm)s」の農園設定が更新されました。"
+
+msgid "Farm settings saved successfully."
+msgstr "農園設定を正常に保存しました。"
+
+msgid "Only owners or managers can manage team members."
+msgstr "チームメンバーを管理できるのは、オーナーまたはマネージャーのみです。"
+
+#, python-format
+msgid "Member '%(user)s' assigned role %(role)s."
+msgstr "メンバー「%(user)s」に役割「%(role)s」を割り当てました。"
+
+#, python-format
+msgid "Team membership for '%(user)s' saved."
+msgstr "「%(user)s」のチームメンバーシップを保存しました。"
+
+msgid "New API key generated. Copy it now as it will not be shown again."
+msgstr "新しいAPIキーが生成されました。再表示されないため、今すぐコピーして保管してください。"
+
+msgid "API key revoked."
+msgstr "APIキーを無効化しました。"
+
+msgid "Date"
+msgstr "日付"
+
+msgid "Type"
+msgstr "種別"
+
+#, python-format
+msgid "Amount (%(currency)s)"
+msgstr "金額 (%(currency)s)"
+
+msgid "Card"
+msgstr "カード"
+
+msgid "Cash"
+msgstr "現金"
+
+msgid "Section"
+msgstr "区分"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Amount / Budget"
+msgstr "金額・予算"

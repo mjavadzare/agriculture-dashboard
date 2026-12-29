@@ -1,0 +1,1839 @@
+# Classic Orchard Management Platform — Simplified Chinese translation.
+# Copyright (C) 2026 Classic Orchard
+msgid ""
+msgstr ""
+"Project-Id-Version: Classic Orchard 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 18:26+0330\n"
+"PO-Revision-Date: 2026-12-29 18:30+0000\n"
+"Last-Translator: Classic Orchard i18n Team\n"
+"Language-Team: Simplified Chinese\n"
+"Language: zh-Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "First Name"
+msgstr "名"
+
+msgid "Last Name"
+msgstr "姓"
+
+msgid "Email Address"
+msgstr "电子邮箱"
+
+msgid "Username"
+msgstr "用户名"
+
+msgid "Orchard / Farm Name"
+msgstr "果园 / 农场名称"
+
+msgid "This email address is already registered."
+msgstr "该电子邮箱已被注册。"
+
+msgid "This username is already taken."
+msgstr "该用户名已被占用。"
+
+msgid "Username or Email Address"
+msgstr "用户名或电子邮箱"
+
+msgid "New Password"
+msgstr "新密码"
+
+msgid "Confirm New Password"
+msgstr "确认新密码"
+
+msgid "The two password fields did not match."
+msgstr "两次输入的密码不一致。"
+
+msgid "Password Reset — Classic Orchard Management"
+msgstr "密码重置 — 典雅果园管理"
+
+#, python-format
+msgid ""
+"Hello,\n"
+"\n"
+"A password reset was requested for your Classic Orchard account.\n"
+"Click the secure single-use link below to choose a new password:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"If you did not request this, you can safely ignore this email.\n"
+msgstr ""
+"您好：\n"
+"\n"
+"您的典雅果园账户发起了密码重置请求。\n"
+"请点击下方安全的一次性链接设置新密码：\n"
+"\n"
+"%(url)s\n"
+"\n"
+"如非本人操作，请放心忽略此邮件。\n"
+
+msgid "Invalid username or password. Please try again."
+msgstr "用户名或密码无效，请重试。"
+
+msgid "You have been signed out successfully."
+msgstr "您已成功退出登录。"
+
+msgid "That username or email address is already registered."
+msgstr "该用户名或电子邮箱已被注册。"
+
+msgid "Your account and orchard workspace have been created. Please sign in."
+msgstr "您的账户及果园工作区已创建成功，请登录。"
+
+msgid "Please review and fix the errors in the registration form."
+msgstr "请检查并修正注册表单中的错误。"
+
+msgid "If an active account matches that identifier, a password reset link has been emailed."
+msgstr "若存在匹配的活跃账户，密码重置链接已发送至对应邮箱。"
+
+msgid "The password reset link is invalid or has expired."
+msgstr "该密码重置链接无效或已过期。"
+
+msgid "Your password has been updated. Please sign in with your new password."
+msgstr "您的密码已更新，请使用新密码登录。"
+
+msgid "Classic Orchard Administration"
+msgstr "典雅果园管理后台"
+
+msgid "Orchard Platform Admin Panel"
+msgstr "果园平台管理面板"
+
+msgid "Reset your Classic Orchard account password"
+msgstr "重置您的典雅果园账户密码"
+
+msgid "Password Recovery"
+msgstr "找回密码"
+
+msgid "Orchard Management"
+msgstr "果园管理"
+
+msgid "Back to Sign In"
+msgstr "返回登录"
+
+msgid "Toggle light and dark theme"
+msgstr "切换浅色与深色主题"
+
+msgid "Enter your username or email to receive a secure single-use reset link."
+msgstr "输入您的用户名或电子邮箱，以获取安全的一次性密码重置链接。"
+
+msgid "Send Reset Link"
+msgstr "发送重置链接"
+
+msgid "Remembered your password?"
+msgstr "想起密码了？"
+
+msgid "Sign In"
+msgstr "登录"
+
+msgid "Classic Orchard Commercial Platform"
+msgstr "典雅果园商业管理平台"
+
+msgid "Ancient Persian Chaharbagh"
+msgstr "古波斯四分园"
+
+msgid "Ancient Persian Chaharbagh garden and limestone water channels"
+msgstr "古波斯四分园与石灰岩水渠"
+
+msgid "Orchard Crest"
+msgstr "果园徽章"
+
+msgid "Secure Account Recovery"
+msgstr "安全账户找回"
+
+msgid "Protecting your estate data is our foremost priority."
+msgstr "保护您的庄园数据安全是我们的首要准则。"
+
+msgid "Reset tokens are cryptographically hashed, time-limited, and invalidated immediately after use."
+msgstr "重置令牌均经加密哈希处理并设有时效，使用后即刻失效。"
+
+msgid "Sign in to Classic Orchard Management"
+msgstr "登录典雅果园管理平台"
+
+msgid "Back to Dashboard"
+msgstr "返回仪表盘"
+
+msgid "Sign In to Estate Ledger"
+msgstr "登录庄园总账"
+
+msgid "Access your orchard operations, workforce, finances, and climate observatory."
+msgstr "一站式管理您的果园作业、农工团队、财务账目与气候观测站。"
+
+msgid "Enter your username or email"
+msgstr "请输入用户名或电子邮箱"
+
+msgid "Password"
+msgstr "密码"
+
+msgid "Forgot password?"
+msgstr "忘记密码？"
+
+msgid "Show password"
+msgstr "显示密码"
+
+msgid "New to Classic Orchard?"
+msgstr "初次使用典雅果园？"
+
+msgid "Create an account"
+msgstr "创建账户"
+
+#, python-format
+msgid "Crafted with love by %(author)s for his dear father."
+msgstr "由 %(author)s 倾心打造，谨献给敬爱的父亲。"
+
+msgid "Orchard Landscape"
+msgstr "果园风光"
+
+msgid "Golden hour terraced orchard in the mountains"
+msgstr "金色余晖下的山间梯田果园"
+
+msgid "Classic Estate Ledger"
+msgstr "典雅庄园总账"
+
+msgid "The timeless harmony of a Persian garden, captured in a precise modern ledger."
+msgstr "将波斯园林的永恒和谐，凝练于精准现代的财务总账之中。"
+
+msgid "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace."
+msgstr "于一方宁静有序的工作空间，统筹管理地块、农工、应季采收、财务账户与精细化局地气候。"
+
+msgid "Choose a new password for your Classic Orchard account"
+msgstr "为您的典雅果园账户设置新密码"
+
+msgid "Set New Password"
+msgstr "设置新密码"
+
+msgid "Choose a strong password (at least 8 characters) for your account."
+msgstr "请为您的账户设置高强度密码（至少 8 位字符）。"
+
+msgid "Min 8 characters"
+msgstr "至少 8 位字符"
+
+msgid "Repeat password"
+msgstr "再次输入密码"
+
+msgid "Save New Password"
+msgstr "保存新密码"
+
+msgid "Account Protection"
+msgstr "账户安全保护"
+
+msgid "Secure access to your orchard ledger anytime, anywhere."
+msgstr "随时随地，安全访问您的果园财务总账。"
+
+msgid "Once your new password is saved, this reset link expires automatically."
+msgstr "新密码保存后，此重置链接将自动失效。"
+
+msgid "Create a Classic Orchard workspace account"
+msgstr "创建典雅果园工作区账户"
+
+msgid "Sign Up"
+msgstr "注册"
+
+msgid "Create Account"
+msgstr "创建账户"
+
+msgid "Enter your details to automatically provision your private orchard workspace."
+msgstr "填写您的信息，系统将自动为您开通专属果园工作区。"
+
+msgid "Orchard / Farm Name (optional)"
+msgstr "果园 / 农场名称（选填）"
+
+msgid "Confirm Password"
+msgstr "确认密码"
+
+msgid "Create Workspace Account"
+msgstr "创建工作区账户"
+
+msgid "Already have an account?"
+msgstr "已有账户？"
+
+msgid "Ancient Persian Garden Pavilion"
+msgstr "古波斯园林凉亭"
+
+msgid "Ancient Persian stone pavilion and reflecting pool"
+msgstr "古波斯石砌凉亭与镜面水池"
+
+msgid "Every abundant harvest begins with disciplined stewardship and clarity."
+msgstr "每一次丰硕采收，皆始于严谨管护与清晰洞察。"
+
+msgid "A calm, timeless commercial platform built for orchard owners and modern agricultural teams worldwide."
+msgstr "专为全球果园主与现代农业团队打造的沉稳典雅商业管理平台。"
+
+msgid "Classic multi-tenant orchard management platform for operations, workforce, finances, and climate."
+msgstr "典雅多租户果园管理平台，涵盖田间作业、农工团队、财务总账与气候监测。"
+
+msgid "Classic Orchard"
+msgstr "典雅果园"
+
+msgid "Main Navigation"
+msgstr "主导航"
+
+msgid "Close menu"
+msgstr "关闭菜单"
+
+msgid "Active Orchard"
+msgstr "当前果园"
+
+msgid "Switch active orchard"
+msgstr "切换当前果园"
+
+msgid "Main"
+msgstr "主要功能"
+
+msgid "Dashboard"
+msgstr "仪表盘"
+
+msgid "Registers & Tables"
+msgstr "台账与数据表"
+
+msgid "Billing & Ledger"
+msgstr "账单与财务总账"
+
+msgid "Climate Observatory"
+msgstr "气候观测站"
+
+msgid "Alerts & Reminders"
+msgstr "预警与提醒"
+
+msgid "Management & API"
+msgstr "管理与 API"
+
+msgid "Farm, Team & API"
+msgstr "果园、团队与 API"
+
+msgid "OpenAPI Docs"
+msgstr "OpenAPI 文档"
+
+msgid "System Admin"
+msgstr "系统管理"
+
+msgid "Sign Out"
+msgstr "退出登录"
+
+msgid "Open menu"
+msgstr "打开菜单"
+
+msgid "Breadcrumb"
+msgstr "面包屑导航"
+
+msgid "Estate"
+msgstr "庄园"
+
+msgid "Today"
+msgstr "今日"
+
+msgid "Switch to light parchment theme"
+msgstr "切换至浅色羊皮纸主题"
+
+msgid "Switch to orchard night theme"
+msgstr "切换至果园夜色主题"
+
+#, python-format
+msgid "%(farm)s Finances"
+msgstr "%(farm)s 财务总账"
+
+msgid "Manage masked bank accounts, budgets, and live orchard income and expense ledger."
+msgstr "管理脱敏银行账户、预算及果园实时收支财务总账。"
+
+msgid "Treasury & Accounting"
+msgstr "资金与账务"
+
+msgid "Billing, Accounts & Financial Ledger"
+msgstr "账单、账户与财务总账"
+
+msgid "Log harvest revenue and orchard expenses with atomic account balance updates."
+msgstr "记录采收收入与果园支出，账户余额自动同步精准更新。"
+
+msgid "Export CSV"
+msgstr "导出 CSV"
+
+msgid "Add Bank Card"
+msgstr "添加银行卡"
+
+msgid "Record Transaction"
+msgstr "记录收支"
+
+msgid "Primary Orchard Account"
+msgstr "果园主账户"
+
+msgid "Account Title"
+msgstr "账户名称"
+
+msgid "No card added"
+msgstr "暂未绑定银行卡"
+
+msgid "Live Balance"
+msgstr "实时余额"
+
+msgid "Bank logo"
+msgstr "银行标识"
+
+msgid "Monthly Income"
+msgstr "本月收入"
+
+msgid "Total harvest sales & deposits"
+msgstr "采收销售与存入总额"
+
+msgid "Total Account Balance"
+msgstr "账户总余额"
+
+msgid "Monthly expenses"
+msgstr "本月支出"
+
+msgid "Registered Bank Accounts"
+msgstr "已登记银行账户"
+
+msgid "For security, only the final 4 digits are stored (PCI-safe)"
+msgstr "为保障安全，系统仅存储卡号后 4 位（符合 PCI 安全标准）"
+
+msgid "accounts"
+msgstr "个账户"
+
+msgid "Balance"
+msgstr "余额"
+
+msgid "Edit"
+msgstr "编辑"
+
+msgid "Delete this bank card?"
+msgstr "确定删除此银行卡吗？"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "No bank cards added yet"
+msgstr "尚未添加银行卡"
+
+msgid "Add your orchard accounts so every transaction automatically balances."
+msgstr "添加您的果园账户，让每笔收支自动对账平衡。"
+
+msgid "General Transaction Ledger"
+msgstr "收支明细总账"
+
+msgid "Verified income and expense entries"
+msgstr "已核验的收入与支出记录"
+
+msgid "Entry"
+msgstr "记账"
+
+msgid "No transactions recorded yet"
+msgstr "暂无收支记录"
+
+msgid "Record your first sale or expense to populate live analytics."
+msgstr "记录第一笔销售或支出，即可生成实时财务分析。"
+
+msgid "Add Bank Account / Card"
+msgstr "添加银行账户 / 银行卡"
+
+msgid "Account / Holder Title"
+msgstr "账户 / 持卡人名称"
+
+msgid "Bank Name"
+msgstr "银行名称"
+
+msgid "Card Number (only last 4 digits stored)"
+msgstr "卡号（仅存储后 4 位）"
+
+msgid "Opening Balance"
+msgstr "期初余额"
+
+msgid "Set as primary account"
+msgstr "设为默认主账户"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Save Account"
+msgstr "保存账户"
+
+msgid "Record Ledger Transaction"
+msgstr "登记总账交易"
+
+msgid "Transaction Type"
+msgstr "交易类型"
+
+msgid "Category"
+msgstr "分类"
+
+msgid "Description"
+msgstr "摘要说明"
+
+msgid "Amount"
+msgstr "金额"
+
+msgid "Linked Account / Card"
+msgstr "关联账户 / 银行卡"
+
+msgid "Linked Product"
+msgstr "关联农产品"
+
+msgid "Linked Operation"
+msgstr "关联作业"
+
+msgid "Notes"
+msgstr "备注"
+
+msgid "Record Entry"
+msgstr "保存入账"
+
+#, python-format
+msgid "%(farm)s Overview"
+msgstr "%(farm)s 总览"
+
+msgid "Live commercial overview of orchard finances, workforce, operations, and activity chronicle."
+msgstr "实时掌握果园财务、农工团队、田间作业与活动纪事的商业总览。"
+
+msgid "ha"
+msgstr "公顷"
+
+#, python-format
+msgid "Welcome, %(user)s"
+msgstr "欢迎，%(user)s"
+
+#, python-format
+msgid "Live summary of financial balance, workforce readiness, operations, and recent chronicle for %(farm)s."
+msgstr "%(farm)s 财务结余、农工就绪状态、田间作业与近期纪事的实时汇总。"
+
+msgid "New Operation"
+msgstr "新建作业"
+
+msgid "Financial Ledger"
+msgstr "财务总账"
+
+msgid "Key Orchard Indicators"
+msgstr "果园核心指标"
+
+msgid "Monthly Expenses"
+msgstr "本月支出"
+
+msgid "vs. last month"
+msgstr "较上月"
+
+msgid "Live"
+msgstr "实时"
+
+msgid "Available Workers"
+msgstr "可用农工"
+
+msgid "ready for field"
+msgstr "待命上岗"
+
+#, python-format
+msgid "Total registered: %(count)s"
+msgstr "已登记总数：%(count)s"
+
+msgid "Active"
+msgstr "活跃"
+
+msgid "Completed Operations"
+msgstr "已完成作业"
+
+#, python-format
+msgid "of %(total)s operations"
+msgstr "共 %(total)s 项作业"
+
+msgid "parcels"
+msgstr "个地块"
+
+msgid "products"
+msgstr "项农产品"
+
+msgid "Annual Revenue"
+msgstr "年度营收"
+
+msgid "Net balance"
+msgstr "净结余"
+
+msgid "Balanced"
+msgstr "账目平衡"
+
+msgid "Live Orchard Analytics"
+msgstr "果园实时数据分析"
+
+msgid "7-Day Work Hours"
+msgstr "近 7 日工时"
+
+msgid "Logged field operation hours"
+msgstr "已记录的田间作业工时"
+
+msgid "This Week"
+msgstr "本周"
+
+msgid "Weekly work hours chart"
+msgstr "周工时统计图"
+
+msgid "6-Month Revenue & Cost"
+msgstr "近 6 个月营收与成本"
+
+#, python-format
+msgid "Measured in %(unit)s"
+msgstr "计量单位：%(unit)s"
+
+msgid "Ledger"
+msgstr "总账"
+
+msgid "Monthly revenue and expense chart"
+msgstr "月度收支趋势图"
+
+msgid "Monthly Operations"
+msgstr "月度作业量"
+
+msgid "Logged orchard activities (6 mo)"
+msgstr "已记录果园作业活动（近 6 个月）"
+
+msgid "Seasonal"
+msgstr "季候"
+
+msgid "Monthly operations chart"
+msgstr "月度作业统计图"
+
+msgid "Operations & Projects Ledger"
+msgstr "作业与项目台账"
+
+#, python-format
+msgid "%(done)s of %(total)s operations completed"
+msgstr "已完成 %(done)s / %(total)s 项作业"
+
+msgid "Operation"
+msgstr "作业"
+
+msgid "Team"
+msgstr "团队"
+
+msgid "Budget"
+msgstr "预算"
+
+msgid "Progress"
+msgstr "进度"
+
+msgid "Actions"
+msgstr "操作"
+
+msgid "hrs"
+msgstr "小时"
+
+msgid "Unassigned"
+msgstr "未分配"
+
+msgid "Completed"
+msgstr "已完成"
+
+msgid "In Progress"
+msgstr "进行中"
+
+msgid "Delete this operation?"
+msgstr "确定删除此作业吗？"
+
+msgid "No operations logged yet"
+msgstr "尚未记录任何作业"
+
+msgid "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest."
+msgstr "点击“新建作业”，即可安排修剪、喷药防治、灌溉或采收等应季农事。"
+
+msgid "Live Orchard Chronicle"
+msgstr "果园实时纪事"
+
+msgid "Audit trail of recent orchard activity"
+msgstr "近期果园动态审计记录"
+
+#, python-format
+msgid "%(ago)s ago"
+msgstr "%(ago)s前"
+
+msgid "No activity recorded yet"
+msgstr "暂无活动记录"
+
+msgid "Every operation or financial transaction will automatically appear in this live chronicle."
+msgstr "每一项作业或财务收支都将自动收录于此实时纪事中。"
+
+msgid "Create New Operation"
+msgstr "新建作业"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Operation Title"
+msgstr "作业名称"
+
+msgid "Land Parcel"
+msgstr "地块"
+
+msgid "Work Hours"
+msgstr "工时"
+
+#, python-format
+msgid "Completion (0–100%%)"
+msgstr "完成度 (0–100%%)"
+
+msgid "Target Date"
+msgstr "目标日期"
+
+msgid "Assigned Team (Workers)"
+msgstr "指派团队（农工）"
+
+msgid "Add workers in the Registers section first."
+msgstr "请先在台账板块添加农工。"
+
+msgid "Save Operation"
+msgstr "保存作业"
+
+msgid "Edit Record"
+msgstr "编辑记录"
+
+#, python-format
+msgid "Editing record in %(farm)s"
+msgstr "正在编辑 %(farm)s 的记录"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Update Details"
+msgstr "更新详情"
+
+msgid "Changes immediately update your dashboard analytics and ledger."
+msgstr "修改保存后将即时同步至仪表盘分析与财务总账。"
+
+msgid "Save Changes"
+msgstr "保存更改"
+
+msgid "Farm Settings"
+msgstr "果园设置"
+
+#, python-format
+msgid "%(farm)s Workspace"
+msgstr "%(farm)s 工作区"
+
+msgid "Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer tokens."
+msgstr "管理多租户果园配置、基于角色的访问控制 (RBAC) 团队权限与 OpenAPI 令牌。"
+
+msgid "Multi-Tenant Organization Settings"
+msgstr "多租户组织设置"
+
+msgid "Orchard Profile, Team & API Keys"
+msgstr "果园档案、团队与 API 密钥"
+
+msgid "Configure coordinates and currency, create new orchard workspaces, assign team roles (RBAC), and connect mobile apps via OpenAPI."
+msgstr "配置地理坐标与结算货币、创建新果园工作区、分配团队角色 (RBAC)，并通过 OpenAPI 对接移动应用。"
+
+msgid "Interactive API Docs"
+msgstr "交互式 API 文档"
+
+msgid "Create New Orchard"
+msgstr "新建果园"
+
+msgid "Your new API token has been issued (shown only once):"
+msgstr "您的新 API 令牌已签发（仅展示一次，请妥善保存）："
+
+msgid "Send header"
+msgstr "请发送请求头"
+
+msgid "and optional"
+msgstr "以及可选的"
+
+msgid "Active Orchard Profile & Coordinates"
+msgstr "当前果园档案与地理坐标"
+
+msgid "Plan"
+msgstr "方案"
+
+msgid "ID"
+msgstr "编号"
+
+msgid "Region"
+msgstr "所在区域"
+
+msgid "Total Area (ha)"
+msgstr "总面积 (公顷)"
+
+msgid "Latitude"
+msgstr "纬度"
+
+msgid "Longitude"
+msgstr "经度"
+
+msgid "Currency"
+msgstr "币种"
+
+msgid "Monthly Budget Cap"
+msgstr "月度预算上限"
+
+msgid "Save Orchard Settings"
+msgstr "保存果园设置"
+
+msgid "Only owners or operations managers can edit orchard settings."
+msgstr "仅所有者或运营经理可修改果园设置。"
+
+msgid "Orchard Team & Access Control (RBAC)"
+msgstr "果园团队与访问控制 (RBAC)"
+
+#, python-format
+msgid "Authorized members for %(farm)s"
+msgstr "%(farm)s 的已授权成员"
+
+msgid "members"
+msgstr "名成员"
+
+msgid "Member Username or Email"
+msgstr "成员用户名或电子邮箱"
+
+msgid "Role & Access Level"
+msgstr "角色与权限级别"
+
+msgid "Add / Update Member"
+msgstr "添加 / 更新成员"
+
+msgid "API Access Keys (Mobile & Integrations)"
+msgstr "API 访问密钥（移动应用与系统集成）"
+
+msgid "Keys are stored hashed and authenticate via Bearer Auth"
+msgstr "密钥采用哈希加密存储，并通过 Bearer Auth 进行身份认证"
+
+msgid "Revoke"
+msgstr "吊销"
+
+msgid "New Key Title"
+msgstr "新密钥名称"
+
+msgid "Issue API Key"
+msgstr "签发 API 密钥"
+
+msgid "Create New Orchard Workspace"
+msgstr "创建新果园工作区"
+
+msgid "Create Workspace"
+msgstr "创建工作区"
+
+msgid "Please review and fix the following errors:"
+msgstr "请检查并修正以下错误："
+
+#, python-format
+msgid "%(farm)s Alerts"
+msgstr "%(farm)s 预警提醒"
+
+msgid "Manage climate, irrigation, spraying, and equipment reminders for your orchard."
+msgstr "管理果园的气候、灌溉、喷药防治与农机设备维护提醒。"
+
+msgid "Proactive Monitoring"
+msgstr "主动监测"
+
+msgid "Operational Alerts & Reminders"
+msgstr "作业预警与事项提醒"
+
+#, python-format
+msgid "Track seasonal irrigation, spraying, maintenance, and financial reminders for %(farm)s."
+msgstr "追踪 %(farm)s 的应季灌溉、喷药防治、设备维护及财务提醒。"
+
+msgid "Mark all as read"
+msgstr "全部标为已读"
+
+msgid "New Reminder"
+msgstr "新建提醒"
+
+msgid "Alerts & Reminders Feed"
+msgstr "预警与提醒动态"
+
+#, python-format
+msgid "%(unread)s unread of %(total)s alerts"
+msgstr "共 %(total)s 条预警，%(unread)s 条未读"
+
+msgid "unread"
+msgstr "条未读"
+
+msgid "All caught up"
+msgstr "已全部查阅"
+
+msgid "Mark Read"
+msgstr "标为已读"
+
+msgid "No alerts or reminders yet"
+msgstr "暂无预警或提醒"
+
+msgid "Create reminders for spraying windows, equipment maintenance, or seasonal deadlines."
+msgstr "为喷药防治窗口期、设备保养或农事节点创建提醒。"
+
+msgid "Create New Reminder"
+msgstr "新建提醒"
+
+msgid "Alert Title"
+msgstr "提醒标题"
+
+msgid "Severity"
+msgstr "严重级别"
+
+msgid "Details"
+msgstr "详细内容"
+
+msgid "Save Reminder"
+msgstr "保存提醒"
+
+msgid "Select language"
+msgstr "选择语言"
+
+#, python-format
+msgid "%(farm)s Registers"
+msgstr "%(farm)s 资产台账"
+
+msgid "Manage land parcels, orchard workforce, crops, and agricultural equipment registers."
+msgstr "统一管理地块、果园农工、作物与农机设备台账。"
+
+msgid "Unified Resource Archive"
+msgstr "统一资源档案库"
+
+msgid "Parcels, Workforce, Crops & Equipment"
+msgstr "地块、农工、作物与设备"
+
+#, python-format
+msgid "Add, edit, search, and export CSV records for all assets of %(farm)s."
+msgstr "新增、编辑、检索并导出 %(farm)s 全部资产的 CSV 台账记录。"
+
+msgid "Worker"
+msgstr "农工"
+
+msgid "Product"
+msgstr "农产品"
+
+msgid "Equipment"
+msgstr "设备"
+
+msgid "Search parcels, workers, skills, products, or tools..."
+msgstr "搜索地块、农工、技能、农产品或设备工具..."
+
+msgid "Search registers"
+msgstr "搜索台账"
+
+msgid "Filter registers"
+msgstr "筛选台账"
+
+msgid "All Registers"
+msgstr "全部台账"
+
+msgid "Parcels"
+msgstr "地块"
+
+msgid "Workers"
+msgstr "农工"
+
+msgid "Products"
+msgstr "农产品"
+
+msgid "Land Parcels & Blocks"
+msgstr "地块管理与分区"
+
+msgid "Area, primary crop, tree count, and irrigation method per block"
+msgstr "各分区面积、主栽作物、果树株数及灌溉方式"
+
+msgid "Parcel Name"
+msgstr "地块名称"
+
+msgid "Primary Crop"
+msgstr "主栽作物"
+
+msgid "Area (ha)"
+msgstr "面积 (公顷)"
+
+msgid "Trees"
+msgstr "果树株数"
+
+msgid "Irrigation"
+msgstr "灌溉"
+
+msgid "Soil"
+msgstr "土壤"
+
+msgid "Delete this parcel?"
+msgstr "确定删除此地块吗？"
+
+msgid "No land parcels registered"
+msgstr "暂未登记地块"
+
+msgid "Add orchard blocks to link crops and operations accurately."
+msgstr "添加果园分区地块，以便精准关联作物与田间作业。"
+
+msgid "Workforce & Specialists"
+msgstr "农工与专家"
+
+msgid "Contact info, skills, daily wages, and availability"
+msgstr "联系方式、专业技能、日薪标准与在岗状态"
+
+msgid "registered"
+msgstr "名已登记"
+
+msgid "Name & Phone"
+msgstr "姓名与电话"
+
+msgid "Skill / Role"
+msgstr "技能 / 岗位"
+
+msgid "Daily Wage"
+msgstr "日薪"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Last Collaboration"
+msgstr "最近合作日期"
+
+msgid "Available"
+msgstr "可用"
+
+msgid "Unavailable"
+msgstr "暂不可用"
+
+msgid "Delete this worker?"
+msgstr "确定删除此农工吗？"
+
+msgid "No workers registered"
+msgstr "暂未登记农工"
+
+msgid "Add your orchard team to assign them to seasonal operations."
+msgstr "添加果园团队成员，以便指派应季田间作业。"
+
+msgid "Products & Crops"
+msgstr "农产品与作物"
+
+msgid "Allocated budget, yield forecast, and seasonal growth progress"
+msgstr "分配预算、产量预测与当季生长进度"
+
+msgid "Est. Yield"
+msgstr "预计产量"
+
+msgid "Season Progress"
+msgstr "当季进度"
+
+msgid "Whole Orchard"
+msgstr "全园"
+
+msgid "kg"
+msgstr "千克"
+
+msgid "Growth"
+msgstr "生长进度"
+
+msgid "Delete this product?"
+msgstr "确定删除此农产品吗？"
+
+msgid "No products registered"
+msgstr "暂未登记农产品"
+
+msgid "Register orchard crops to track yield estimates and budgets."
+msgstr "登记果园作物，以追踪预计产量与预算投入。"
+
+msgid "Equipment & Machinery Inventory"
+msgstr "设备与农机库存"
+
+msgid "Stock quantities and maintenance condition"
+msgstr "库存数量与维护状况"
+
+msgid "items"
+msgstr "件设备"
+
+msgid "Quantity"
+msgstr "数量"
+
+msgid "Condition"
+msgstr "状况"
+
+msgid "Central Barn"
+msgstr "中心农仓"
+
+msgid "Delete this equipment?"
+msgstr "确定删除此设备吗？"
+
+msgid "No equipment registered"
+msgstr "暂未登记农机设备"
+
+msgid "Record sprayers, pumps, and orchard machinery here."
+msgstr "在此登记喷雾机、水泵及各类果园农机具。"
+
+msgid "Add Land Parcel"
+msgstr "添加地块"
+
+msgid "Tree Count"
+msgstr "果树株数"
+
+msgid "Irrigation Method"
+msgstr "灌溉方式"
+
+msgid "Soil Texture"
+msgstr "土壤质地"
+
+msgid "Save Parcel"
+msgstr "保存地块"
+
+msgid "Add Worker"
+msgstr "添加农工"
+
+msgid "Full Name"
+msgstr "姓名"
+
+msgid "Phone Number"
+msgstr "联系电话"
+
+msgid "Available for work"
+msgstr "可随时上岗"
+
+msgid "Save Worker"
+msgstr "保存农工"
+
+msgid "Add Product"
+msgstr "添加农产品"
+
+msgid "Product Name"
+msgstr "农产品名称"
+
+msgid "Estimated Yield (kg)"
+msgstr "预计产量 (千克)"
+
+#, python-format
+msgid "Season Progress (%%)"
+msgstr "当季进度 (%%)"
+
+msgid "Save Product"
+msgstr "保存农产品"
+
+msgid "Add Equipment"
+msgstr "添加设备"
+
+msgid "Equipment Name"
+msgstr "设备名称"
+
+msgid "Save Equipment"
+msgstr "保存设备"
+
+#, python-format
+msgid "%(farm)s Climate"
+msgstr "%(farm)s 气候监测"
+
+msgid "Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and spraying wind advisories."
+msgstr "实时农业气象指标、生长度日 (GDD)、霜冻状态及喷药风速建议。"
+
+msgid "Hyperlocal Agro-Meteorology"
+msgstr "精细化局地农业气象"
+
+#, python-format
+msgid "Climate Observatory — %(farm)s"
+msgstr "气候观测站 — %(farm)s"
+
+msgid "Atmospheric conditions, wind speed, thermal growth units (GDD), and safe spraying & irrigation windows."
+msgstr "监测大气实况、风速、热量生长单位 (GDD) 及安全喷药与灌溉作业窗口。"
+
+msgid "Baseline climate data (OpenWeather API key not set)"
+msgstr "基准气候数据（未设置 OpenWeather API 密钥）"
+
+msgid "Live spatially cached feed"
+msgstr "实时空间缓存气象源"
+
+msgid "Edit Coordinates"
+msgstr "编辑坐标"
+
+msgid "Current Weather"
+msgstr "当前天气"
+
+msgid "Ancient Persian stone Qanat and reflecting water basin at sunrise"
+msgstr "晨曦中的古波斯石砌坎儿井与镜面水池"
+
+msgid "Smart Field Operations Advisory"
+msgstr "智能田间作业建议"
+
+msgid "Climate Parameters"
+msgstr "气象参数"
+
+msgid "Feels Like & Daily Range"
+msgstr "体感温度与日间温差"
+
+msgid "Min"
+msgstr "最低"
+
+msgid "Max"
+msgstr "最高"
+
+msgid "Relative Humidity"
+msgstr "相对湿度"
+
+msgid "Key indicator for fungal disease pressure"
+msgstr "真菌病害风险的关键监测指标"
+
+msgid "Wind Speed"
+msgstr "风速"
+
+msgid "km/h"
+msgstr "公里/小时"
+
+msgid "Safe spraying limit: under 15 km/h"
+msgstr "安全喷药上限：低于 15 公里/小时"
+
+msgid "Daily Growing Degree Days (GDD)"
+msgstr "日生长度日 (GDD)"
+
+msgid "thermal units (base 10°C)"
+msgstr "热量单位（基准温度 10°C）"
+
+msgid "Phenology model for pome & vineyard crops"
+msgstr "仁果类与葡萄作物物候模型"
+
+msgid "Orchard Coordinates"
+msgstr "果园坐标"
+
+msgid "Frost Risk Status"
+msgstr "霜冻风险状态"
+
+msgid "Atmospheric pressure"
+msgstr "大气压强"
+
+msgid "No active user found with that username or email."
+msgstr "未找到匹配该用户名或电子邮箱的活跃用户。"
+
+msgid "Whole Orchard (No Specific Parcel)"
+msgstr "全园（不指定具体地块）"
+
+msgid "e.g. 6104337845947852 (only last 4 digits stored)"
+msgstr "例如：6104337845947852（仅存储后 4 位）"
+
+msgid "Cash / No Card"
+msgstr "现金 / 无银行卡"
+
+msgid "Unlinked Operation"
+msgstr "未关联作业"
+
+msgid "Unlinked Product"
+msgstr "未关联农产品"
+
+msgid "API Key Title"
+msgstr "API 密钥名称"
+
+msgid "e.g. Orchard Mobile App"
+msgstr "例如：果园移动端应用"
+
+msgid "Toman"
+msgstr "托曼"
+
+msgid "Rial"
+msgstr "里亚尔"
+
+msgid "USD"
+msgstr "美元"
+
+msgid "EUR"
+msgstr "欧元"
+
+msgid "Free"
+msgstr "免费版"
+
+msgid "Pro"
+msgstr "专业版"
+
+msgid "Enterprise"
+msgstr "企业版"
+
+msgid "Subscription Plan"
+msgstr "订阅方案"
+
+msgid "Farm / Orchard"
+msgstr "农场 / 果园"
+
+msgid "Farms & Orchards"
+msgstr "农场与果园"
+
+msgid "Owner"
+msgstr "所有者"
+
+msgid "Operations Manager"
+msgstr "运营经理"
+
+msgid "Agronomist"
+msgstr "农艺师"
+
+msgid "Accountant"
+msgstr "财务会计"
+
+msgid "Field Worker"
+msgstr "田间农工"
+
+msgid "Farm Membership"
+msgstr "果园成员身份"
+
+msgid "Farm Memberships"
+msgstr "果园成员列表"
+
+msgid "Drip Irrigation"
+msgstr "滴灌"
+
+msgid "Surface / Furrow"
+msgstr "地面/沟灌"
+
+msgid "Sprinkler"
+msgstr "喷灌"
+
+msgid "Rainfed"
+msgstr "雨养/旱作"
+
+msgid "Parcel / Block Name"
+msgstr "地块 / 分区名称"
+
+msgid "Land Parcels"
+msgstr "地块管理"
+
+msgid "Worker Name"
+msgstr "农工姓名"
+
+msgid "Spraying"
+msgstr "喷药防治"
+
+msgid "Pruning"
+msgstr "修剪"
+
+msgid "Harvest"
+msgstr "采收"
+
+msgid "Fertilizing"
+msgstr "施肥"
+
+msgid "Maintenance"
+msgstr "维护保养"
+
+msgid "Other Operations"
+msgstr "其他作业"
+
+msgid "Operation / Project Title"
+msgstr "作业 / 项目名称"
+
+msgid "Allocated Budget"
+msgstr "分配预算"
+
+msgid "Completion (%)"
+msgstr "完成度 (%)"
+
+msgid "Project"
+msgstr "项目"
+
+msgid "Projects"
+msgstr "项目列表"
+
+msgid "Product Status"
+msgstr "农产品状态"
+
+msgid "Product Statuses"
+msgstr "农产品状态列表"
+
+msgid "Season Progress (%)"
+msgstr "当季进度 (%)"
+
+msgid "Equipment Status"
+msgstr "设备状态"
+
+msgid "Equipment Statuses"
+msgstr "设备状态列表"
+
+msgid "Tool / Equipment Name"
+msgstr "工具 / 设备名称"
+
+msgid "Equipment & Tools"
+msgstr "设备与工具"
+
+msgid "Masked Card Number"
+msgstr "脱敏卡号"
+
+msgid "Account Balance"
+msgstr "账户余额"
+
+msgid "Primary Account"
+msgstr "默认主账户"
+
+msgid "Bank Card"
+msgstr "银行卡"
+
+msgid "Bank Cards"
+msgstr "银行卡列表"
+
+msgid "Income / Deposit"
+msgstr "收入 / 存入"
+
+msgid "Expense / Withdrawal"
+msgstr "支出 / 支取"
+
+msgid "Harvest Sale"
+msgstr "采收销售"
+
+msgid "Labor Wages"
+msgstr "人工薪资"
+
+msgid "Pesticides & Crop Protection"
+msgstr "农药与植保"
+
+msgid "Fertilizer & Nutrition"
+msgstr "肥料与营养"
+
+msgid "Water & Irrigation"
+msgstr "水费与灌溉"
+
+msgid "Equipment & Repairs"
+msgstr "设备与维修"
+
+msgid "Insurance & Admin"
+msgstr "保险与行政"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "Date & Time"
+msgstr "日期与时间"
+
+msgid "Financial Transaction"
+msgstr "财务交易"
+
+msgid "Financial Transactions"
+msgstr "财务交易列表"
+
+msgid "Info"
+msgstr "信息"
+
+msgid "Success"
+msgstr "成功"
+
+msgid "Warning"
+msgstr "警告"
+
+msgid "High Priority"
+msgstr "高优先级"
+
+msgid "Orchard Alert"
+msgstr "果园预警"
+
+msgid "Orchard Alerts"
+msgstr "果园预警列表"
+
+msgid "Orchard Event"
+msgstr "果园事件"
+
+msgid "Activity Chronicle"
+msgstr "活动纪事"
+
+msgid "Jan"
+msgstr "1月"
+
+msgid "Feb"
+msgstr "2月"
+
+msgid "Mar"
+msgstr "3月"
+
+msgid "Apr"
+msgstr "4月"
+
+msgid "May"
+msgstr "5月"
+
+msgid "Jun"
+msgstr "6月"
+
+msgid "Jul"
+msgstr "7月"
+
+msgid "Aug"
+msgstr "8月"
+
+msgid "Sep"
+msgstr "9月"
+
+msgid "Oct"
+msgstr "10月"
+
+msgid "Nov"
+msgstr "11月"
+
+msgid "Dec"
+msgstr "12月"
+
+msgid "Mon"
+msgstr "周一"
+
+msgid "Tue"
+msgstr "周二"
+
+msgid "Wed"
+msgstr "周三"
+
+msgid "Thu"
+msgstr "周四"
+
+msgid "Fri"
+msgstr "周五"
+
+msgid "Sat"
+msgstr "周六"
+
+msgid "Sun"
+msgstr "周日"
+
+#, python-format
+msgid "%(name)s Orchard"
+msgstr "%(name)s果园"
+
+msgid "Welcome to Classic Orchard"
+msgstr "欢迎来到典雅果园"
+
+msgid "Register your land parcels, team, crops, and financial ledger so analytics and climate advisories stay live."
+msgstr "登记您的地块、团队、作物与财务总账，让数据分析与气候建议持续保持实时更新。"
+
+msgid "Onboarding"
+msgstr "入门引导"
+
+#, python-format
+msgid "Workspace '%(farm)s' was created."
+msgstr "工作区“%(farm)s”已创建。"
+
+msgid "Income"
+msgstr "收入"
+
+msgid "Expense"
+msgstr "支出"
+
+#, python-format
+msgid "Recorded %(kind)s '%(title)s' (%(amount)s %(currency)s)"
+msgstr "已记录%(kind)s“%(title)s”（%(amount)s %(currency)s）"
+
+#, python-format
+msgid "Million %(currency)s"
+msgstr "百万%(currency)s"
+
+msgid "Operations Count"
+msgstr "作业次数"
+
+msgid "Clear to partly cloudy"
+msgstr "晴间多云"
+
+msgid "Frost Warning"
+msgstr "霜冻预警"
+
+msgid "Overnight Watch"
+msgstr "夜间低温关注"
+
+msgid "Safe"
+msgstr "安全"
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone spraying to calm early morning hours."
+msgstr "当前风速（%(wind)s 公里/小时）超过安全喷药上限，建议推迟至清晨微风时段再行喷药防治。"
+
+msgid "Overnight temperatures may dip near freezing; protect young saplings and check irrigation lines."
+msgstr "夜间气温可能逼近冰点，请做好幼树防冻保护并检查灌溉管网。"
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable for spraying, pruning, and irrigation."
+msgstr "当前风速（%(wind)s 公里/小时）与气象条件适宜开展喷药防治、修剪及灌溉作业。"
+
+msgid "You do not have permission to manage land parcels."
+msgstr "您没有管理地块的权限。"
+
+#, python-format
+msgid "Parcel '%(name)s' was registered."
+msgstr "地块“%(name)s”已登记。"
+
+#, python-format
+msgid "Parcel '%(name)s' saved successfully."
+msgstr "地块“%(name)s”保存成功。"
+
+msgid "Please check the land parcel details and try again."
+msgstr "请检查地块信息后重试。"
+
+msgid "You do not have permission to edit land parcels."
+msgstr "您没有编辑地块的权限。"
+
+#, python-format
+msgid "Parcel '%(name)s' was updated."
+msgstr "地块“%(name)s”已更新。"
+
+msgid "Parcel updated successfully."
+msgstr "地块更新成功。"
+
+#, python-format
+msgid "Edit Parcel: %(name)s"
+msgstr "编辑地块：%(name)s"
+
+msgid "You do not have permission to delete land parcels."
+msgstr "您没有删除地块的权限。"
+
+#, python-format
+msgid "Parcel '%(name)s' was deleted."
+msgstr "地块“%(name)s”已删除。"
+
+#, python-format
+msgid "Parcel '%(name)s' deleted."
+msgstr "已删除地块“%(name)s”。"
+
+msgid "You do not have permission to manage workers."
+msgstr "您没有管理农工的权限。"
+
+#, python-format
+msgid "Worker '%(name)s' was added."
+msgstr "农工“%(name)s”已添加。"
+
+#, python-format
+msgid "Worker '%(name)s' saved successfully."
+msgstr "农工“%(name)s”保存成功。"
+
+msgid "Please check the worker details and try again."
+msgstr "请检查农工信息后重试。"
+
+msgid "You do not have permission to edit workers."
+msgstr "您没有编辑农工的权限。"
+
+#, python-format
+msgid "Worker '%(name)s' was updated."
+msgstr "农工“%(name)s”已更新。"
+
+msgid "Worker updated successfully."
+msgstr "农工更新成功。"
+
+#, python-format
+msgid "Edit Worker: %(name)s"
+msgstr "编辑农工：%(name)s"
+
+msgid "You do not have permission to delete workers."
+msgstr "您没有删除农工的权限。"
+
+#, python-format
+msgid "Worker '%(name)s' was removed."
+msgstr "农工“%(name)s”已移除。"
+
+#, python-format
+msgid "Worker '%(name)s' deleted."
+msgstr "已删除农工“%(name)s”。"
+
+msgid "You do not have permission to create operations."
+msgstr "您没有创建作业的权限。"
+
+#, python-format
+msgid "Operation '%(name)s' created (%(pct)s%%)."
+msgstr "已创建作业“%(name)s”（完成度 %(pct)s%%）。"
+
+#, python-format
+msgid "Operation '%(name)s' created successfully."
+msgstr "作业“%(name)s”创建成功。"
+
+msgid "Please review the operation details and try again."
+msgstr "请检查作业信息后重试。"
+
+msgid "You do not have permission to edit operations."
+msgstr "您没有编辑作业的权限。"
+
+#, python-format
+msgid "Operation '%(name)s' updated."
+msgstr "作业“%(name)s”已更新。"
+
+msgid "Operation updated successfully."
+msgstr "作业更新成功。"
+
+#, python-format
+msgid "Edit Operation: %(name)s"
+msgstr "编辑作业：%(name)s"
+
+msgid "You do not have permission to delete operations."
+msgstr "您没有删除作业的权限。"
+
+#, python-format
+msgid "Operation '%(name)s' deleted."
+msgstr "已删除作业“%(name)s”。"
+
+msgid "You do not have permission to manage products."
+msgstr "您没有管理农产品的权限。"
+
+#, python-format
+msgid "Product '%(name)s' registered."
+msgstr "农产品“%(name)s”已登记。"
+
+#, python-format
+msgid "Product '%(name)s' saved successfully."
+msgstr "农产品“%(name)s”保存成功。"
+
+msgid "Please check the product details and try again."
+msgstr "请检查农产品信息后重试。"
+
+msgid "You do not have permission to edit products."
+msgstr "您没有编辑农产品的权限。"
+
+#, python-format
+msgid "Product '%(name)s' updated."
+msgstr "农产品“%(name)s”已更新。"
+
+msgid "Product updated successfully."
+msgstr "农产品更新成功。"
+
+#, python-format
+msgid "Edit Product: %(name)s"
+msgstr "编辑农产品：%(name)s"
+
+msgid "You do not have permission to delete products."
+msgstr "您没有删除农产品的权限。"
+
+#, python-format
+msgid "Product '%(name)s' deleted."
+msgstr "已删除农产品“%(name)s”。"
+
+msgid "You do not have permission to manage equipment."
+msgstr "您没有管理设备的权限。"
+
+#, python-format
+msgid "Equipment '%(name)s' added."
+msgstr "设备“%(name)s”已添加。"
+
+#, python-format
+msgid "Equipment '%(name)s' saved successfully."
+msgstr "设备“%(name)s”保存成功。"
+
+msgid "Please check the equipment details and try again."
+msgstr "请检查设备信息后重试。"
+
+msgid "You do not have permission to edit equipment."
+msgstr "您没有编辑设备的权限。"
+
+#, python-format
+msgid "Equipment '%(name)s' updated."
+msgstr "设备“%(name)s”已更新。"
+
+msgid "Equipment updated successfully."
+msgstr "设备更新成功。"
+
+#, python-format
+msgid "Edit Equipment: %(name)s"
+msgstr "编辑设备：%(name)s"
+
+msgid "You do not have permission to delete equipment."
+msgstr "您没有删除设备的权限。"
+
+#, python-format
+msgid "Equipment '%(name)s' removed."
+msgstr "设备“%(name)s”已移除。"
+
+#, python-format
+msgid "Equipment '%(name)s' deleted."
+msgstr "已删除设备“%(name)s”。"
+
+msgid "You do not have permission to manage bank cards."
+msgstr "您没有管理银行卡的权限。"
+
+#, python-format
+msgid "Bank account '%(name)s' registered."
+msgstr "银行账户“%(name)s”已登记。"
+
+#, python-format
+msgid "Bank card '%(name)s' saved securely (masked)."
+msgstr "银行卡“%(name)s”已安全保存（卡号已脱敏）。"
+
+msgid "Please check the bank card details and try again."
+msgstr "请检查银行卡信息后重试。"
+
+msgid "You do not have permission to edit bank cards."
+msgstr "您没有编辑银行卡的权限。"
+
+#, python-format
+msgid "Bank account '%(name)s' updated."
+msgstr "银行账户“%(name)s”已更新。"
+
+msgid "Bank card updated successfully."
+msgstr "银行卡更新成功。"
+
+#, python-format
+msgid "Edit Card: %(name)s"
+msgstr "编辑银行卡：%(name)s"
+
+msgid "You do not have permission to delete bank cards."
+msgstr "您没有删除银行卡的权限。"
+
+#, python-format
+msgid "Bank account '%(name)s' deleted."
+msgstr "银行账户“%(name)s”已删除。"
+
+#, python-format
+msgid "Bank card '%(name)s' deleted."
+msgstr "已删除银行卡“%(name)s”。"
+
+msgid "You do not have permission to record financial transactions."
+msgstr "您没有记录财务交易的权限。"
+
+#, python-format
+msgid "Transaction '%(title)s' recorded in ledger."
+msgstr "交易“%(title)s”已记入财务总账。"
+
+msgid "Please check the transaction details and try again."
+msgstr "请检查交易详情后重试。"
+
+#, python-format
+msgid "Reminder '%(title)s' added."
+msgstr "提醒“%(title)s”已添加。"
+
+msgid "New reminder saved successfully."
+msgstr "新提醒保存成功。"
+
+msgid "Please fill in the reminder title and message."
+msgstr "请填写提醒标题与详细内容。"
+
+msgid "All alerts marked as read."
+msgstr "所有预警均已标为已读。"
+
+msgid "You do not have access to that orchard workspace."
+msgstr "您无权访问该果园工作区。"
+
+#, python-format
+msgid "Switched active workspace to '%(farm)s'."
+msgstr "当前工作区已切换至“%(farm)s”。"
+
+#, python-format
+msgid "New orchard workspace '%(farm)s' created and activated."
+msgstr "新果园工作区“%(farm)s”已创建并启用。"
+
+msgid "Please verify the new orchard workspace details."
+msgstr "请核实新果园工作区的详细信息。"
+
+msgid "Only owners or managers can update farm settings."
+msgstr "仅所有者或经理可更新果园设置。"
+
+#, python-format
+msgid "Farm settings for '%(farm)s' were updated."
+msgstr "“%(farm)s”的果园设置已更新。"
+
+msgid "Farm settings saved successfully."
+msgstr "果园设置保存成功。"
+
+msgid "Only owners or managers can manage team members."
+msgstr "仅所有者或经理可管理团队成员。"
+
+#, python-format
+msgid "Member '%(user)s' assigned role %(role)s."
+msgstr "成员“%(user)s”已分配角色：%(role)s。"
+
+#, python-format
+msgid "Team membership for '%(user)s' saved."
+msgstr "成员“%(user)s”的团队权限已保存。"
+
+msgid "New API key generated. Copy it now as it will not be shown again."
+msgstr "新 API 密钥已生成，请立即复制保存，此后将不再显示。"
+
+msgid "API key revoked."
+msgstr "API 密钥已吊销。"
+
+msgid "Date"
+msgstr "日期"
+
+msgid "Type"
+msgstr "类型"
+
+#, python-format
+msgid "Amount (%(currency)s)"
+msgstr "金额 (%(currency)s)"
+
+msgid "Card"
+msgstr "银行卡"
+
+msgid "Cash"
+msgstr "现金"
+
+msgid "Section"
+msgstr "类别"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Amount / Budget"
+msgstr "金额 / 预算"

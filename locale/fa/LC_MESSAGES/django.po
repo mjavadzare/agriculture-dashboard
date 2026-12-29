@@ -1,0 +1,1839 @@
+# Classic Orchard Management Platform — Persian translation.
+# Copyright (C) 2026 Classic Orchard
+msgid ""
+msgstr ""
+"Project-Id-Version: Classic Orchard 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 18:26+0330\n"
+"PO-Revision-Date: 2026-12-29 18:30+0000\n"
+"Last-Translator: Classic Orchard i18n Team\n"
+"Language-Team: Persian\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "First Name"
+msgstr "نام"
+
+msgid "Last Name"
+msgstr "نام خانوادگی"
+
+msgid "Email Address"
+msgstr "نشانی ایمیل"
+
+msgid "Username"
+msgstr "نام کاربری"
+
+msgid "Orchard / Farm Name"
+msgstr "نام باغ / مزرعه"
+
+msgid "This email address is already registered."
+msgstr "این نشانی ایمیل پیش‌تر ثبت شده است."
+
+msgid "This username is already taken."
+msgstr "این نام کاربری پیش‌تر انتخاب شده است."
+
+msgid "Username or Email Address"
+msgstr "نام کاربری یا نشانی ایمیل"
+
+msgid "New Password"
+msgstr "گذرواژه جدید"
+
+msgid "Confirm New Password"
+msgstr "تکرار گذرواژه جدید"
+
+msgid "The two password fields did not match."
+msgstr "دو فیلد گذرواژه با یکدیگر مطابقت ندارند."
+
+msgid "Password Reset — Classic Orchard Management"
+msgstr "بازیابی گذرواژه — مدیریت باغستان کلاسیک"
+
+#, python-format
+msgid ""
+"Hello,\n"
+"\n"
+"A password reset was requested for your Classic Orchard account.\n"
+"Click the secure single-use link below to choose a new password:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"If you did not request this, you can safely ignore this email.\n"
+msgstr ""
+"سلام،\n"
+"\n"
+"درخواستی برای بازیابی گذرواژه حساب کاربری شما در باغستان کلاسیک ثبت شده است.\n"
+"برای انتخاب گذرواژه جدید، روی پیوند امن و تک‌مصرف زیر کلیک کنید:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"اگر شما این درخواست را ثبت نکرده‌اید، می‌توانید با خیال آسوده این ایمیل را نادیده بگیرید.\n"
+
+msgid "Invalid username or password. Please try again."
+msgstr "نام کاربری یا گذرواژه نادرست است. لطفاً دوباره تلاش کنید."
+
+msgid "You have been signed out successfully."
+msgstr "با موفقیت از حساب کاربری خود خارج شدید."
+
+msgid "That username or email address is already registered."
+msgstr "این نام کاربری یا نشانی ایمیل پیش‌تر ثبت شده است."
+
+msgid "Your account and orchard workspace have been created. Please sign in."
+msgstr "حساب کاربری و فضای کاری باغستان شما ایجاد شد. لطفاً وارد شوید."
+
+msgid "Please review and fix the errors in the registration form."
+msgstr "لطفاً خطاهای موجود در فرم ثبت‌نام را بررسی و برطرف کنید."
+
+msgid "If an active account matches that identifier, a password reset link has been emailed."
+msgstr "اگر حساب کاربری فعالی با این مشخصه وجود داشته باشد، پیوند بازیابی گذرواژه به ایمیل ارسال شده است."
+
+msgid "The password reset link is invalid or has expired."
+msgstr "پیوند بازیابی گذرواژه نامعتبر است یا منقضی شده است."
+
+msgid "Your password has been updated. Please sign in with your new password."
+msgstr "گذرواژه شما به‌روزرسانی شد. لطفاً با گذرواژه جدید وارد شوید."
+
+msgid "Classic Orchard Administration"
+msgstr "مدیریت سامانه باغستان کلاسیک"
+
+msgid "Orchard Platform Admin Panel"
+msgstr "پنل مدیریت پلتفرم باغستان"
+
+msgid "Reset your Classic Orchard account password"
+msgstr "بازیابی گذرواژه حساب کاربری باغستان کلاسیک"
+
+msgid "Password Recovery"
+msgstr "بازیابی گذرواژه"
+
+msgid "Orchard Management"
+msgstr "مدیریت باغستان"
+
+msgid "Back to Sign In"
+msgstr "بازگشت به صفحه ورود"
+
+msgid "Toggle light and dark theme"
+msgstr "تغییر پوسته روشن و تاریک"
+
+msgid "Enter your username or email to receive a secure single-use reset link."
+msgstr "نام کاربری یا نشانی ایمیل خود را وارد کنید تا پیوند امن و تک‌مصرف بازیابی برایتان ارسال شود."
+
+msgid "Send Reset Link"
+msgstr "ارسال پیوند بازیابی"
+
+msgid "Remembered your password?"
+msgstr "گذرواژه خود را به خاطر آوردید؟"
+
+msgid "Sign In"
+msgstr "ورود"
+
+msgid "Classic Orchard Commercial Platform"
+msgstr "پلتفرم حرفه‌ای مدیریت باغستان کلاسیک"
+
+msgid "Ancient Persian Chaharbagh"
+msgstr "چهارباغ اصیل ایرانی"
+
+msgid "Ancient Persian Chaharbagh garden and limestone water channels"
+msgstr "چهارباغ اصیل ایرانی و جوی‌های آب سنگ‌آهکی"
+
+msgid "Orchard Crest"
+msgstr "نشان باغستان"
+
+msgid "Secure Account Recovery"
+msgstr "بازیابی امن حساب کاربری"
+
+msgid "Protecting your estate data is our foremost priority."
+msgstr "حفاظت از داده‌های باغستان شما نخستین اولویت ماست."
+
+msgid "Reset tokens are cryptographically hashed, time-limited, and invalidated immediately after use."
+msgstr "توکن‌های بازیابی به‌صورت رمزنگاری‌شده ذخیره می‌شوند، محدودیت زمانی دارند و بلافاصله پس از استفاده باطل می‌گردند."
+
+msgid "Sign in to Classic Orchard Management"
+msgstr "ورود به مدیریت باغستان کلاسیک"
+
+msgid "Back to Dashboard"
+msgstr "بازگشت به پیشخوان"
+
+msgid "Sign In to Estate Ledger"
+msgstr "ورود به دفتر کل باغستان"
+
+msgid "Access your orchard operations, workforce, finances, and climate observatory."
+msgstr "به عملیات باغ، نیروی کار، امور مالی و رصدخانه اقلیمی خود دسترسی داشته باشید."
+
+msgid "Enter your username or email"
+msgstr "نام کاربری یا ایمیل خود را وارد کنید"
+
+msgid "Password"
+msgstr "گذرواژه"
+
+msgid "Forgot password?"
+msgstr "گذرواژه را فراموش کرده‌اید؟"
+
+msgid "Show password"
+msgstr "نمایش گذرواژه"
+
+msgid "New to Classic Orchard?"
+msgstr "تازه با باغستان کلاسیک آشنا شده‌اید؟"
+
+msgid "Create an account"
+msgstr "ایجاد حساب کاربری"
+
+#, python-format
+msgid "Crafted with love by %(author)s for his dear father."
+msgstr "ساخته‌شده با عشق توسط %(author)s برای پدر عزیزش."
+
+msgid "Orchard Landscape"
+msgstr "چشم‌انداز باغستان"
+
+msgid "Golden hour terraced orchard in the mountains"
+msgstr "باغستان پلکانی کوهستانی در روشنای طلایی غروب"
+
+msgid "Classic Estate Ledger"
+msgstr "دفتر کل اصیل باغستان"
+
+msgid "The timeless harmony of a Persian garden, captured in a precise modern ledger."
+msgstr "توازن ماندگار باغ ایرانی، ثبت‌شده در دفتر کلی دقیق و امروزی."
+
+msgid "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace."
+msgstr "قطعات باغ، نیروی کار، برداشت‌های فصلی، حساب‌های مالی و اقلیم محلی را در یک فضای کاری آرام و یکپارچه مدیریت کنید."
+
+msgid "Choose a new password for your Classic Orchard account"
+msgstr "انتخاب گذرواژه جدید برای حساب کاربری باغستان کلاسیک"
+
+msgid "Set New Password"
+msgstr "تعیین گذرواژه جدید"
+
+msgid "Choose a strong password (at least 8 characters) for your account."
+msgstr "یک گذرواژه قوی (دست‌کم ۸ نویسه) برای حساب کاربری خود انتخاب کنید."
+
+msgid "Min 8 characters"
+msgstr "دست‌کم ۸ نویسه"
+
+msgid "Repeat password"
+msgstr "تکرار گذرواژه"
+
+msgid "Save New Password"
+msgstr "ذخیره گذرواژه جدید"
+
+msgid "Account Protection"
+msgstr "حفاظت از حساب کاربری"
+
+msgid "Secure access to your orchard ledger anytime, anywhere."
+msgstr "دسترسی امن به دفتر کل باغستان خود در هر زمان و هر مکان."
+
+msgid "Once your new password is saved, this reset link expires automatically."
+msgstr "به‌محض ذخیره گذرواژه جدید، این پیوند بازیابی به‌طور خودکار منقضی می‌شود."
+
+msgid "Create a Classic Orchard workspace account"
+msgstr "ایجاد حساب فضای کاری باغستان کلاسیک"
+
+msgid "Sign Up"
+msgstr "ثبت‌نام"
+
+msgid "Create Account"
+msgstr "ایجاد حساب کاربری"
+
+msgid "Enter your details to automatically provision your private orchard workspace."
+msgstr "مشخصات خود را وارد کنید تا فضای کاری اختصاصی باغستان شما به‌طور خودکار آماده شود."
+
+msgid "Orchard / Farm Name (optional)"
+msgstr "نام باغ / مزرعه (اختیاری)"
+
+msgid "Confirm Password"
+msgstr "تکرار گذرواژه"
+
+msgid "Create Workspace Account"
+msgstr "ایجاد حساب فضای کاری"
+
+msgid "Already have an account?"
+msgstr "پیش‌تر حساب کاربری ساخته‌اید؟"
+
+msgid "Ancient Persian Garden Pavilion"
+msgstr "کوشک باغ اصیل ایرانی"
+
+msgid "Ancient Persian stone pavilion and reflecting pool"
+msgstr "کوشک سنگی و حوض آینه‌ای باغ اصیل ایرانی"
+
+msgid "Every abundant harvest begins with disciplined stewardship and clarity."
+msgstr "هر برداشت پربرکت، از تدبیر منظم و شفافیت آغاز می‌شود."
+
+msgid "A calm, timeless commercial platform built for orchard owners and modern agricultural teams worldwide."
+msgstr "پلتفرمی آرام و ماندگار، ساخته‌شده برای باغداران و تیم‌های نوین کشاورزی در سراسر جهان."
+
+msgid "Classic multi-tenant orchard management platform for operations, workforce, finances, and climate."
+msgstr "پلتفرم کلاسیک و چندباغی مدیریت باغستان برای عملیات، نیروی کار، امور مالی و اقلیم."
+
+msgid "Classic Orchard"
+msgstr "باغستان کلاسیک"
+
+msgid "Main Navigation"
+msgstr "ناوبری اصلی"
+
+msgid "Close menu"
+msgstr "بستن منو"
+
+msgid "Active Orchard"
+msgstr "باغستان فعال"
+
+msgid "Switch active orchard"
+msgstr "تغییر باغستان فعال"
+
+msgid "Main"
+msgstr "اصلی"
+
+msgid "Dashboard"
+msgstr "پیشخوان"
+
+msgid "Registers & Tables"
+msgstr "دفاتر و جداول"
+
+msgid "Billing & Ledger"
+msgstr "امور مالی و دفتر کل"
+
+msgid "Climate Observatory"
+msgstr "رصدخانه اقلیمی"
+
+msgid "Alerts & Reminders"
+msgstr "هشدارها و یادآورها"
+
+msgid "Management & API"
+msgstr "مدیریت و API"
+
+msgid "Farm, Team & API"
+msgstr "باغ، تیم و API"
+
+msgid "OpenAPI Docs"
+msgstr "مستندات OpenAPI"
+
+msgid "System Admin"
+msgstr "مدیریت سامانه"
+
+msgid "Sign Out"
+msgstr "خروج"
+
+msgid "Open menu"
+msgstr "گشودن منو"
+
+msgid "Breadcrumb"
+msgstr "مسیر صفحه"
+
+msgid "Estate"
+msgstr "باغستان"
+
+msgid "Today"
+msgstr "امروز"
+
+msgid "Switch to light parchment theme"
+msgstr "تغییر به پوسته روشن (کاغذی)"
+
+msgid "Switch to orchard night theme"
+msgstr "تغییر به پوسته شب باغستان"
+
+#, python-format
+msgid "%(farm)s Finances"
+msgstr "امور مالی %(farm)s"
+
+msgid "Manage masked bank accounts, budgets, and live orchard income and expense ledger."
+msgstr "مدیریت حساب‌های بانکی پوشش‌داده‌شده، بودجه‌ها و دفتر کل زنده درآمد و هزینه‌های باغ."
+
+msgid "Treasury & Accounting"
+msgstr "خزانه‌داری و حسابداری"
+
+msgid "Billing, Accounts & Financial Ledger"
+msgstr "امور مالی، حساب‌ها و دفتر کل مالی"
+
+msgid "Log harvest revenue and orchard expenses with atomic account balance updates."
+msgstr "درآمد فروش محصول و هزینه‌های باغ را با به‌روزرسانی آنی و دقیق مانده حساب‌ها ثبت کنید."
+
+msgid "Export CSV"
+msgstr "خروجی CSV"
+
+msgid "Add Bank Card"
+msgstr "افزودن کارت بانکی"
+
+msgid "Record Transaction"
+msgstr "ثبت تراکنش"
+
+msgid "Primary Orchard Account"
+msgstr "حساب اصلی باغستان"
+
+msgid "Account Title"
+msgstr "عنوان حساب"
+
+msgid "No card added"
+msgstr "کارتی ثبت نشده است"
+
+msgid "Live Balance"
+msgstr "موجودی زنده"
+
+msgid "Bank logo"
+msgstr "نشان بانک"
+
+msgid "Monthly Income"
+msgstr "درآمد ماهانه"
+
+msgid "Total harvest sales & deposits"
+msgstr "مجموع فروش محصول و واریزی‌ها"
+
+msgid "Total Account Balance"
+msgstr "مجموع موجودی حساب‌ها"
+
+msgid "Monthly expenses"
+msgstr "هزینه‌های ماهانه"
+
+msgid "Registered Bank Accounts"
+msgstr "حساب‌های بانکی ثبت‌شده"
+
+msgid "For security, only the final 4 digits are stored (PCI-safe)"
+msgstr "برای امنیت بیشتر، تنها ۴ رقم پایانی ذخیره می‌شود (مطابق استاندارد PCI)"
+
+msgid "accounts"
+msgstr "حساب"
+
+msgid "Balance"
+msgstr "موجودی"
+
+msgid "Edit"
+msgstr "ویرایش"
+
+msgid "Delete this bank card?"
+msgstr "آیا این کارت بانکی حذف شود؟"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "No bank cards added yet"
+msgstr "هنوز کارت بانکی ثبت نشده است"
+
+msgid "Add your orchard accounts so every transaction automatically balances."
+msgstr "حساب‌های بانکی باغ خود را بیفزایید تا هر تراکنش به‌طور خودکار در تراز حساب اعمال شود."
+
+msgid "General Transaction Ledger"
+msgstr "دفتر کل تراکنش‌ها"
+
+msgid "Verified income and expense entries"
+msgstr "اسناد تأییدشده درآمد و هزینه"
+
+msgid "Entry"
+msgstr "سند"
+
+msgid "No transactions recorded yet"
+msgstr "هنوز تراکنشی ثبت نشده است"
+
+msgid "Record your first sale or expense to populate live analytics."
+msgstr "نخستین فروش یا هزینه خود را ثبت کنید تا تحلیل‌های زنده نمایش داده شوند."
+
+msgid "Add Bank Account / Card"
+msgstr "افزودن حساب / کارت بانکی"
+
+msgid "Account / Holder Title"
+msgstr "عنوان حساب / نام دارنده"
+
+msgid "Bank Name"
+msgstr "نام بانک"
+
+msgid "Card Number (only last 4 digits stored)"
+msgstr "شماره کارت (تنها ۴ رقم پایانی ذخیره می‌شود)"
+
+msgid "Opening Balance"
+msgstr "موجودی اولیه"
+
+msgid "Set as primary account"
+msgstr "تنظیم به‌عنوان حساب اصلی"
+
+msgid "Cancel"
+msgstr "انصراف"
+
+msgid "Save Account"
+msgstr "ذخیره حساب"
+
+msgid "Record Ledger Transaction"
+msgstr "ثبت تراکنش در دفتر کل"
+
+msgid "Transaction Type"
+msgstr "نوع تراکنش"
+
+msgid "Category"
+msgstr "دسته‌بندی"
+
+msgid "Description"
+msgstr "شرح"
+
+msgid "Amount"
+msgstr "مبلغ"
+
+msgid "Linked Account / Card"
+msgstr "حساب / کارت مرتبط"
+
+msgid "Linked Product"
+msgstr "محصول مرتبط"
+
+msgid "Linked Operation"
+msgstr "عملیات مرتبط"
+
+msgid "Notes"
+msgstr "یادداشت‌ها"
+
+msgid "Record Entry"
+msgstr "ثبت سند"
+
+#, python-format
+msgid "%(farm)s Overview"
+msgstr "نمای کلی %(farm)s"
+
+msgid "Live commercial overview of orchard finances, workforce, operations, and activity chronicle."
+msgstr "نمای کلی زنده از امور مالی، نیروی کار، عملیات و رویدادنامه فعالیت‌های باغستان."
+
+msgid "ha"
+msgstr "هکتار"
+
+#, python-format
+msgid "Welcome, %(user)s"
+msgstr "خوش آمدید، %(user)s"
+
+#, python-format
+msgid "Live summary of financial balance, workforce readiness, operations, and recent chronicle for %(farm)s."
+msgstr "خلاصه زنده تراز مالی، آمادگی نیروی کار، عملیات جاری و رویدادنامه اخیر %(farm)s."
+
+msgid "New Operation"
+msgstr "عملیات جدید"
+
+msgid "Financial Ledger"
+msgstr "دفتر کل مالی"
+
+msgid "Key Orchard Indicators"
+msgstr "شاخص‌های کلیدی باغستان"
+
+msgid "Monthly Expenses"
+msgstr "هزینه‌های ماهانه"
+
+msgid "vs. last month"
+msgstr "نسبت به ماه گذشته"
+
+msgid "Live"
+msgstr "زنده"
+
+msgid "Available Workers"
+msgstr "نیروهای آماده به کار"
+
+msgid "ready for field"
+msgstr "آماده اعزام به باغ"
+
+#, python-format
+msgid "Total registered: %(count)s"
+msgstr "کل ثبت‌شده: %(count)s"
+
+msgid "Active"
+msgstr "فعال"
+
+msgid "Completed Operations"
+msgstr "عملیات تکمیل‌شده"
+
+#, python-format
+msgid "of %(total)s operations"
+msgstr "از %(total)s عملیات"
+
+msgid "parcels"
+msgstr "قطعه"
+
+msgid "products"
+msgstr "محصول"
+
+msgid "Annual Revenue"
+msgstr "درآمد سالانه"
+
+msgid "Net balance"
+msgstr "تراز خالص"
+
+msgid "Balanced"
+msgstr "تراز"
+
+msgid "Live Orchard Analytics"
+msgstr "تحلیل‌های زنده باغستان"
+
+msgid "7-Day Work Hours"
+msgstr "ساعات کار ۷ روز اخیر"
+
+msgid "Logged field operation hours"
+msgstr "ساعات ثبت‌شده عملیات میدانی"
+
+msgid "This Week"
+msgstr "این هفته"
+
+msgid "Weekly work hours chart"
+msgstr "نمودار ساعات کار هفتگی"
+
+msgid "6-Month Revenue & Cost"
+msgstr "درآمد و هزینه ۶ ماهه"
+
+#, python-format
+msgid "Measured in %(unit)s"
+msgstr "بر حسب %(unit)s"
+
+msgid "Ledger"
+msgstr "دفتر کل"
+
+msgid "Monthly revenue and expense chart"
+msgstr "نمودار ماهانه درآمد و هزینه"
+
+msgid "Monthly Operations"
+msgstr "عملیات ماهانه"
+
+msgid "Logged orchard activities (6 mo)"
+msgstr "فعالیت‌های ثبت‌شده باغ (۶ ماهه)"
+
+msgid "Seasonal"
+msgstr "فصلی"
+
+msgid "Monthly operations chart"
+msgstr "نمودار عملیات ماهانه"
+
+msgid "Operations & Projects Ledger"
+msgstr "دفتر عملیات و پروژه‌ها"
+
+#, python-format
+msgid "%(done)s of %(total)s operations completed"
+msgstr "%(done)s از %(total)s عملیات تکمیل شده است"
+
+msgid "Operation"
+msgstr "عملیات"
+
+msgid "Team"
+msgstr "تیم"
+
+msgid "Budget"
+msgstr "بودجه"
+
+msgid "Progress"
+msgstr "پیشرفت"
+
+msgid "Actions"
+msgstr "اقدامات"
+
+msgid "hrs"
+msgstr "ساعت"
+
+msgid "Unassigned"
+msgstr "تعیین‌نشده"
+
+msgid "Completed"
+msgstr "تکمیل‌شده"
+
+msgid "In Progress"
+msgstr "در حال اجرا"
+
+msgid "Delete this operation?"
+msgstr "آیا این عملیات حذف شود؟"
+
+msgid "No operations logged yet"
+msgstr "هنوز عملیاتی ثبت نشده است"
+
+msgid "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest."
+msgstr "برای برنامه‌ریزی کارهای فصلی باغ مانند هرس، سم‌پاشی، آبیاری یا برداشت محصول، روی «عملیات جدید» کلیک کنید."
+
+msgid "Live Orchard Chronicle"
+msgstr "رویدادنامه زنده باغستان"
+
+msgid "Audit trail of recent orchard activity"
+msgstr "سابقه مستند فعالیت‌های اخیر باغستان"
+
+#, python-format
+msgid "%(ago)s ago"
+msgstr "%(ago)s پیش"
+
+msgid "No activity recorded yet"
+msgstr "هنوز فعالیتی ثبت نشده است"
+
+msgid "Every operation or financial transaction will automatically appear in this live chronicle."
+msgstr "هر عملیات یا تراکنش مالی به‌طور خودکار در این رویدادنامه زنده ثبت می‌شود."
+
+msgid "Create New Operation"
+msgstr "ایجاد عملیات جدید"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Operation Title"
+msgstr "عنوان عملیات"
+
+msgid "Land Parcel"
+msgstr "قطعه باغ"
+
+msgid "Work Hours"
+msgstr "ساعات کار"
+
+#, python-format
+msgid "Completion (0–100%%)"
+msgstr "درصد تکمیل (۰ تا ۱۰۰%%)"
+
+msgid "Target Date"
+msgstr "تاریخ هدف"
+
+msgid "Assigned Team (Workers)"
+msgstr "تیم اجرایی (نیروی کار)"
+
+msgid "Add workers in the Registers section first."
+msgstr "ابتدا در بخش دفاتر و جداول، نیروی کار ثبت کنید."
+
+msgid "Save Operation"
+msgstr "ذخیره عملیات"
+
+msgid "Edit Record"
+msgstr "ویرایش رکورد"
+
+#, python-format
+msgid "Editing record in %(farm)s"
+msgstr "ویرایش رکورد در %(farm)s"
+
+msgid "Back"
+msgstr "بازگشت"
+
+msgid "Update Details"
+msgstr "به‌روزرسانی مشخصات"
+
+msgid "Changes immediately update your dashboard analytics and ledger."
+msgstr "تغییرات بلافاصله در تحلیل‌های پیشخوان و دفتر کل اعمال می‌شوند."
+
+msgid "Save Changes"
+msgstr "ذخیره تغییرات"
+
+msgid "Farm Settings"
+msgstr "تنظیمات باغ"
+
+#, python-format
+msgid "%(farm)s Workspace"
+msgstr "فضای کاری %(farm)s"
+
+msgid "Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer tokens."
+msgstr "مدیریت تنظیمات چندباغی، نقش‌های دسترسی تیم (RBAC) و کلیدهای Bearer در OpenAPI."
+
+msgid "Multi-Tenant Organization Settings"
+msgstr "تنظیمات سازمانی چندباغی"
+
+msgid "Orchard Profile, Team & API Keys"
+msgstr "مشخصات باغستان، تیم و کلیدهای API"
+
+msgid "Configure coordinates and currency, create new orchard workspaces, assign team roles (RBAC), and connect mobile apps via OpenAPI."
+msgstr "مختصات جغرافیایی و واحد پول را تنظیم کنید، فضای کاری باغستان جدید بسازید، نقش‌های تیم (RBAC) را تعیین نمایید و اپلیکیشن‌های موبایل را از طریق OpenAPI متصل کنید."
+
+msgid "Interactive API Docs"
+msgstr "مستندات تعاملی API"
+
+msgid "Create New Orchard"
+msgstr "ایجاد باغستان جدید"
+
+msgid "Your new API token has been issued (shown only once):"
+msgstr "کلید API جدید شما صادر شد (تنها همین یک‌بار نمایش داده می‌شود):"
+
+msgid "Send header"
+msgstr "ارسال سربرگ"
+
+msgid "and optional"
+msgstr "و به‌صورت اختیاری"
+
+msgid "Active Orchard Profile & Coordinates"
+msgstr "مشخصات و مختصات باغستان فعال"
+
+msgid "Plan"
+msgstr "طرح اشتراک"
+
+msgid "ID"
+msgstr "شناسه"
+
+msgid "Region"
+msgstr "منطقه"
+
+msgid "Total Area (ha)"
+msgstr "مساحت کل (هکتار)"
+
+msgid "Latitude"
+msgstr "عرض جغرافیایی"
+
+msgid "Longitude"
+msgstr "طول جغرافیایی"
+
+msgid "Currency"
+msgstr "واحد پول"
+
+msgid "Monthly Budget Cap"
+msgstr "سقف بودجه ماهانه"
+
+msgid "Save Orchard Settings"
+msgstr "ذخیره تنظیمات باغستان"
+
+msgid "Only owners or operations managers can edit orchard settings."
+msgstr "تنها مالکان یا مدیران عملیات می‌توانند تنظیمات باغستان را ویرایش کنند."
+
+msgid "Orchard Team & Access Control (RBAC)"
+msgstr "تیم باغستان و کنترل دسترسی (RBAC)"
+
+#, python-format
+msgid "Authorized members for %(farm)s"
+msgstr "اعضای مجاز برای %(farm)s"
+
+msgid "members"
+msgstr "عضو"
+
+msgid "Member Username or Email"
+msgstr "نام کاربری یا ایمیل عضو"
+
+msgid "Role & Access Level"
+msgstr "نقش و سطح دسترسی"
+
+msgid "Add / Update Member"
+msgstr "افزودن / به‌روزرسانی عضو"
+
+msgid "API Access Keys (Mobile & Integrations)"
+msgstr "کلیدهای دسترسی API (موبایل و یکپارچه‌سازی)"
+
+msgid "Keys are stored hashed and authenticate via Bearer Auth"
+msgstr "کلیدها به‌صورت رمزنگاری‌شده (هش) ذخیره می‌شوند و از طریق Bearer Auth احراز هویت می‌گردند"
+
+msgid "Revoke"
+msgstr "لغو دسترسی"
+
+msgid "New Key Title"
+msgstr "عنوان کلید جدید"
+
+msgid "Issue API Key"
+msgstr "صدور کلید API"
+
+msgid "Create New Orchard Workspace"
+msgstr "ایجاد فضای کاری باغستان جدید"
+
+msgid "Create Workspace"
+msgstr "ایجاد فضای کاری"
+
+msgid "Please review and fix the following errors:"
+msgstr "لطفاً خطاهای زیر را بررسی و برطرف کنید:"
+
+#, python-format
+msgid "%(farm)s Alerts"
+msgstr "هشدارهای %(farm)s"
+
+msgid "Manage climate, irrigation, spraying, and equipment reminders for your orchard."
+msgstr "مدیریت یادآورهای اقلیمی، آبیاری، سم‌پاشی و تجهیزات برای باغستان شما."
+
+msgid "Proactive Monitoring"
+msgstr "پایش پیشگیرانه"
+
+msgid "Operational Alerts & Reminders"
+msgstr "هشدارها و یادآورهای عملیاتی"
+
+#, python-format
+msgid "Track seasonal irrigation, spraying, maintenance, and financial reminders for %(farm)s."
+msgstr "یادآورهای فصلی آبیاری، سم‌پاشی، نگهداری و امور مالی %(farm)s را پیگیری کنید."
+
+msgid "Mark all as read"
+msgstr "علامت‌گذاری همه به‌عنوان خوانده‌شده"
+
+msgid "New Reminder"
+msgstr "یادآور جدید"
+
+msgid "Alerts & Reminders Feed"
+msgstr "فهرست هشدارها و یادآورها"
+
+#, python-format
+msgid "%(unread)s unread of %(total)s alerts"
+msgstr "%(unread)s خوانده‌نشده از %(total)s هشدار"
+
+msgid "unread"
+msgstr "خوانده‌نشده"
+
+msgid "All caught up"
+msgstr "همه خوانده شده‌اند"
+
+msgid "Mark Read"
+msgstr "خوانده شد"
+
+msgid "No alerts or reminders yet"
+msgstr "هنوز هشدار یا یادآوری ثبت نشده است"
+
+msgid "Create reminders for spraying windows, equipment maintenance, or seasonal deadlines."
+msgstr "برای زمان‌بندی سم‌پاشی، سرویس تجهیزات یا سررسیدهای فصلی یادآور بسازید."
+
+msgid "Create New Reminder"
+msgstr "ایجاد یادآور جدید"
+
+msgid "Alert Title"
+msgstr "عنوان هشدار"
+
+msgid "Severity"
+msgstr "سطح اهمیت"
+
+msgid "Details"
+msgstr "جزئیات"
+
+msgid "Save Reminder"
+msgstr "ذخیره یادآور"
+
+msgid "Select language"
+msgstr "انتخاب زبان"
+
+#, python-format
+msgid "%(farm)s Registers"
+msgstr "دفاتر %(farm)s"
+
+msgid "Manage land parcels, orchard workforce, crops, and agricultural equipment registers."
+msgstr "مدیریت دفاتر قطعات باغ، نیروی کار، محصولات و تجهیزات کشاورزی."
+
+msgid "Unified Resource Archive"
+msgstr "بایگانی یکپارچه منابع"
+
+msgid "Parcels, Workforce, Crops & Equipment"
+msgstr "قطعات باغ، نیروی کار، محصولات و تجهیزات"
+
+#, python-format
+msgid "Add, edit, search, and export CSV records for all assets of %(farm)s."
+msgstr "افزودن، ویرایش، جست‌وجو و دریافت خروجی CSV از تمام دارایی‌های %(farm)s."
+
+msgid "Worker"
+msgstr "نیروی کار"
+
+msgid "Product"
+msgstr "محصول"
+
+msgid "Equipment"
+msgstr "تجهیزات"
+
+msgid "Search parcels, workers, skills, products, or tools..."
+msgstr "جست‌وجو در قطعات باغ، نیروی کار، مهارت‌ها، محصولات یا ابزارآلات..."
+
+msgid "Search registers"
+msgstr "جست‌وجو در دفاتر"
+
+msgid "Filter registers"
+msgstr "فیلتر دفاتر"
+
+msgid "All Registers"
+msgstr "همه دفاتر"
+
+msgid "Parcels"
+msgstr "قطعات باغ"
+
+msgid "Workers"
+msgstr "نیروهای کار"
+
+msgid "Products"
+msgstr "محصولات"
+
+msgid "Land Parcels & Blocks"
+msgstr "قطعات و بلوک‌های باغ"
+
+msgid "Area, primary crop, tree count, and irrigation method per block"
+msgstr "مساحت، محصول اصلی، تعداد درختان و روش آبیاری هر قطعه"
+
+msgid "Parcel Name"
+msgstr "نام قطعه"
+
+msgid "Primary Crop"
+msgstr "محصول اصلی"
+
+msgid "Area (ha)"
+msgstr "مساحت (هکتار)"
+
+msgid "Trees"
+msgstr "درختان"
+
+msgid "Irrigation"
+msgstr "آبیاری"
+
+msgid "Soil"
+msgstr "خاک"
+
+msgid "Delete this parcel?"
+msgstr "آیا این قطعه باغ حذف شود؟"
+
+msgid "No land parcels registered"
+msgstr "هیچ قطعه باغی ثبت نشده است"
+
+msgid "Add orchard blocks to link crops and operations accurately."
+msgstr "قطعات باغ را ثبت کنید تا محصولات و عملیات به‌دقت به آن‌ها پیوند داده شوند."
+
+msgid "Workforce & Specialists"
+msgstr "نیروی کار و متخصصان"
+
+msgid "Contact info, skills, daily wages, and availability"
+msgstr "اطلاعات تماس، مهارت‌ها، دستمزد روزانه و وضعیت آمادگی"
+
+msgid "registered"
+msgstr "ثبت‌شده"
+
+msgid "Name & Phone"
+msgstr "نام و شماره تماس"
+
+msgid "Skill / Role"
+msgstr "مهارت / نقش"
+
+msgid "Daily Wage"
+msgstr "دستمزد روزانه"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Last Collaboration"
+msgstr "آخرین همکاری"
+
+msgid "Available"
+msgstr "در دسترس"
+
+msgid "Unavailable"
+msgstr "خارج از دسترس"
+
+msgid "Delete this worker?"
+msgstr "آیا این نیروی کار حذف شود؟"
+
+msgid "No workers registered"
+msgstr "هیچ نیروی کاری ثبت نشده است"
+
+msgid "Add your orchard team to assign them to seasonal operations."
+msgstr "اعضای تیم باغ خود را ثبت کنید تا بتوانید آن‌ها را به عملیات فصلی اختصاص دهید."
+
+msgid "Products & Crops"
+msgstr "محصولات و برداشت‌ها"
+
+msgid "Allocated budget, yield forecast, and seasonal growth progress"
+msgstr "بودجه تخصیص‌یافته، پیش‌بینی برداشت و روند رشد فصلی"
+
+msgid "Est. Yield"
+msgstr "برآورد برداشت"
+
+msgid "Season Progress"
+msgstr "پیشرفت فصل"
+
+msgid "Whole Orchard"
+msgstr "کل باغستان"
+
+msgid "kg"
+msgstr "کیلوگرم"
+
+msgid "Growth"
+msgstr "رشد"
+
+msgid "Delete this product?"
+msgstr "آیا این محصول حذف شود؟"
+
+msgid "No products registered"
+msgstr "هیچ محصولی ثبت نشده است"
+
+msgid "Register orchard crops to track yield estimates and budgets."
+msgstr "محصولات باغ را ثبت کنید تا برآورد برداشت و بودجه آن‌ها را پیگیری نمایید."
+
+msgid "Equipment & Machinery Inventory"
+msgstr "فهرست تجهیزات و ماشین‌آلات"
+
+msgid "Stock quantities and maintenance condition"
+msgstr "تعداد موجودی و وضعیت نگهداری و فنی"
+
+msgid "items"
+msgstr "قلم"
+
+msgid "Quantity"
+msgstr "تعداد"
+
+msgid "Condition"
+msgstr "وضعیت فنی"
+
+msgid "Central Barn"
+msgstr "انبار مرکزی"
+
+msgid "Delete this equipment?"
+msgstr "آیا این تجهیز حذف شود؟"
+
+msgid "No equipment registered"
+msgstr "هیچ تجهیزی ثبت نشده است"
+
+msgid "Record sprayers, pumps, and orchard machinery here."
+msgstr "سم‌پاش‌ها، پمپ‌ها و ماشین‌آلات باغ را در اینجا ثبت کنید."
+
+msgid "Add Land Parcel"
+msgstr "افزودن قطعه باغ"
+
+msgid "Tree Count"
+msgstr "تعداد درختان"
+
+msgid "Irrigation Method"
+msgstr "روش آبیاری"
+
+msgid "Soil Texture"
+msgstr "بافت خاک"
+
+msgid "Save Parcel"
+msgstr "ذخیره قطعه"
+
+msgid "Add Worker"
+msgstr "افزودن نیروی کار"
+
+msgid "Full Name"
+msgstr "نام و نام خانوادگی"
+
+msgid "Phone Number"
+msgstr "شماره تماس"
+
+msgid "Available for work"
+msgstr "آماده به کار"
+
+msgid "Save Worker"
+msgstr "ذخیره نیروی کار"
+
+msgid "Add Product"
+msgstr "افزودن محصول"
+
+msgid "Product Name"
+msgstr "نام محصول"
+
+msgid "Estimated Yield (kg)"
+msgstr "برآورد برداشت (کیلوگرم)"
+
+#, python-format
+msgid "Season Progress (%%)"
+msgstr "پیشرفت فصل (%%)"
+
+msgid "Save Product"
+msgstr "ذخیره محصول"
+
+msgid "Add Equipment"
+msgstr "افزودن تجهیزات"
+
+msgid "Equipment Name"
+msgstr "نام تجهیز"
+
+msgid "Save Equipment"
+msgstr "ذخیره تجهیز"
+
+#, python-format
+msgid "%(farm)s Climate"
+msgstr "اقلیم %(farm)s"
+
+msgid "Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and spraying wind advisories."
+msgstr "شاخص‌های زنده اقلیم کشاورزی، درجه-روز رشد (GDD)، وضعیت سرمازدگی و توصیه‌های باد برای سم‌پاشی."
+
+msgid "Hyperlocal Agro-Meteorology"
+msgstr "هواشناسی کشاورزی محلی"
+
+#, python-format
+msgid "Climate Observatory — %(farm)s"
+msgstr "رصدخانه اقلیمی — %(farm)s"
+
+msgid "Atmospheric conditions, wind speed, thermal growth units (GDD), and safe spraying & irrigation windows."
+msgstr "وضعیت جوی، سرعت باد، درجه-روز رشد (GDD) و بازه‌های ایمن برای سم‌پاشی و آبیاری."
+
+msgid "Baseline climate data (OpenWeather API key not set)"
+msgstr "داده‌های اقلیمی پایه (کلید API سرویس OpenWeather تنظیم نشده است)"
+
+msgid "Live spatially cached feed"
+msgstr "داده زنده با کش مکانی"
+
+msgid "Edit Coordinates"
+msgstr "ویرایش مختصات"
+
+msgid "Current Weather"
+msgstr "وضعیت کنونی هوا"
+
+msgid "Ancient Persian stone Qanat and reflecting water basin at sunrise"
+msgstr "قنات سنگی اصیل ایرانی و حوض آب در سپیده‌دم"
+
+msgid "Smart Field Operations Advisory"
+msgstr "توصیه هوشمند عملیات میدانی"
+
+msgid "Climate Parameters"
+msgstr "شاخص‌های اقلیمی"
+
+msgid "Feels Like & Daily Range"
+msgstr "دمای محسوس و دامنه روزانه"
+
+msgid "Min"
+msgstr "کمینه"
+
+msgid "Max"
+msgstr "بیشینه"
+
+msgid "Relative Humidity"
+msgstr "رطوبت نسبی"
+
+msgid "Key indicator for fungal disease pressure"
+msgstr "شاخص کلیدی برای خطر بیماری‌های قارچی"
+
+msgid "Wind Speed"
+msgstr "سرعت باد"
+
+msgid "km/h"
+msgstr "کیلومتر بر ساعت"
+
+msgid "Safe spraying limit: under 15 km/h"
+msgstr "حد ایمن سم‌پاشی: کمتر از ۱۵ کیلومتر بر ساعت"
+
+msgid "Daily Growing Degree Days (GDD)"
+msgstr "درجه-روز رشد روزانه (GDD)"
+
+msgid "thermal units (base 10°C)"
+msgstr "واحد حرارتی (مبنای ۱۰ درجه سانتی‌گراد)"
+
+msgid "Phenology model for pome & vineyard crops"
+msgstr "مدل فنولوژی برای درختان دانه‌دار و تاکستان‌ها"
+
+msgid "Orchard Coordinates"
+msgstr "مختصات باغستان"
+
+msgid "Frost Risk Status"
+msgstr "وضعیت خطر سرمازدگی"
+
+msgid "Atmospheric pressure"
+msgstr "فشار هوا"
+
+msgid "No active user found with that username or email."
+msgstr "هیچ کاربر فعالی با این نام کاربری یا نشانی ایمیل یافت نشد."
+
+msgid "Whole Orchard (No Specific Parcel)"
+msgstr "کل باغستان (بدون قطعه مشخص)"
+
+msgid "e.g. 6104337845947852 (only last 4 digits stored)"
+msgstr "مثلاً 6104337845947852 (تنها ۴ رقم پایانی ذخیره می‌شود)"
+
+msgid "Cash / No Card"
+msgstr "نقدی / بدون کارت"
+
+msgid "Unlinked Operation"
+msgstr "بدون پیوند به عملیات"
+
+msgid "Unlinked Product"
+msgstr "بدون پیوند به محصول"
+
+msgid "API Key Title"
+msgstr "عنوان کلید API"
+
+msgid "e.g. Orchard Mobile App"
+msgstr "مثلاً اپلیکیشن موبایل باغستان"
+
+msgid "Toman"
+msgstr "تومان"
+
+msgid "Rial"
+msgstr "ریال"
+
+msgid "USD"
+msgstr "دلار"
+
+msgid "EUR"
+msgstr "یورو"
+
+msgid "Free"
+msgstr "رایگان"
+
+msgid "Pro"
+msgstr "حرفه‌ای"
+
+msgid "Enterprise"
+msgstr "سازمانی"
+
+msgid "Subscription Plan"
+msgstr "طرح اشتراک"
+
+msgid "Farm / Orchard"
+msgstr "باغ / مزرعه"
+
+msgid "Farms & Orchards"
+msgstr "باغ‌ها و مزارع"
+
+msgid "Owner"
+msgstr "مالک"
+
+msgid "Operations Manager"
+msgstr "مدیر عملیات"
+
+msgid "Agronomist"
+msgstr "کارشناس کشاورزی"
+
+msgid "Accountant"
+msgstr "حسابدار"
+
+msgid "Field Worker"
+msgstr "نیروی میدانی"
+
+msgid "Farm Membership"
+msgstr "عضویت در باغ"
+
+msgid "Farm Memberships"
+msgstr "عضویت‌های باغ"
+
+msgid "Drip Irrigation"
+msgstr "آبیاری قطره‌ای"
+
+msgid "Surface / Furrow"
+msgstr "آبیاری غرقابی / جویچه‌ای"
+
+msgid "Sprinkler"
+msgstr "آبیاری بارانی"
+
+msgid "Rainfed"
+msgstr "دیم"
+
+msgid "Parcel / Block Name"
+msgstr "نام قطعه / بلوک"
+
+msgid "Land Parcels"
+msgstr "قطعات باغ"
+
+msgid "Worker Name"
+msgstr "نام نیروی کار"
+
+msgid "Spraying"
+msgstr "سم‌پاشی"
+
+msgid "Pruning"
+msgstr "هرس"
+
+msgid "Harvest"
+msgstr "برداشت محصول"
+
+msgid "Fertilizing"
+msgstr "کوددهی"
+
+msgid "Maintenance"
+msgstr "نگهداری و تعمیرات"
+
+msgid "Other Operations"
+msgstr "سایر عملیات"
+
+msgid "Operation / Project Title"
+msgstr "عنوان عملیات / پروژه"
+
+msgid "Allocated Budget"
+msgstr "بودجه تخصیص‌یافته"
+
+msgid "Completion (%)"
+msgstr "درصد تکمیل (%)"
+
+msgid "Project"
+msgstr "پروژه"
+
+msgid "Projects"
+msgstr "پروژه‌ها"
+
+msgid "Product Status"
+msgstr "وضعیت محصول"
+
+msgid "Product Statuses"
+msgstr "وضعیت‌های محصول"
+
+msgid "Season Progress (%)"
+msgstr "پیشرفت فصل (%)"
+
+msgid "Equipment Status"
+msgstr "وضعیت تجهیز"
+
+msgid "Equipment Statuses"
+msgstr "وضعیت‌های تجهیزات"
+
+msgid "Tool / Equipment Name"
+msgstr "نام ابزار / تجهیز"
+
+msgid "Equipment & Tools"
+msgstr "تجهیزات و ابزارآلات"
+
+msgid "Masked Card Number"
+msgstr "شماره کارت پوشش‌داده‌شده"
+
+msgid "Account Balance"
+msgstr "مانده حساب"
+
+msgid "Primary Account"
+msgstr "حساب اصلی"
+
+msgid "Bank Card"
+msgstr "کارت بانکی"
+
+msgid "Bank Cards"
+msgstr "کارت‌های بانکی"
+
+msgid "Income / Deposit"
+msgstr "درآمد / واریز"
+
+msgid "Expense / Withdrawal"
+msgstr "هزینه / برداشت"
+
+msgid "Harvest Sale"
+msgstr "فروش محصول"
+
+msgid "Labor Wages"
+msgstr "دستمزد نیروی کار"
+
+msgid "Pesticides & Crop Protection"
+msgstr "سموم و حفظ نباتات"
+
+msgid "Fertilizer & Nutrition"
+msgstr "کود و تغذیه گیاهی"
+
+msgid "Water & Irrigation"
+msgstr "آب و آبیاری"
+
+msgid "Equipment & Repairs"
+msgstr "تجهیزات و تعمیرات"
+
+msgid "Insurance & Admin"
+msgstr "بیمه و امور اداری"
+
+msgid "Other"
+msgstr "سایر"
+
+msgid "Date & Time"
+msgstr "تاریخ و زمان"
+
+msgid "Financial Transaction"
+msgstr "تراکنش مالی"
+
+msgid "Financial Transactions"
+msgstr "تراکنش‌های مالی"
+
+msgid "Info"
+msgstr "اطلاع‌رسانی"
+
+msgid "Success"
+msgstr "موفق"
+
+msgid "Warning"
+msgstr "هشدار"
+
+msgid "High Priority"
+msgstr "اولویت بالا"
+
+msgid "Orchard Alert"
+msgstr "هشدار باغستان"
+
+msgid "Orchard Alerts"
+msgstr "هشدارهای باغستان"
+
+msgid "Orchard Event"
+msgstr "رویداد باغستان"
+
+msgid "Activity Chronicle"
+msgstr "رویدادنامه فعالیت‌ها"
+
+msgid "Jan"
+msgstr "ژانویه"
+
+msgid "Feb"
+msgstr "فوریه"
+
+msgid "Mar"
+msgstr "مارس"
+
+msgid "Apr"
+msgstr "آوریل"
+
+msgid "May"
+msgstr "مه"
+
+msgid "Jun"
+msgstr "ژوئن"
+
+msgid "Jul"
+msgstr "ژوئیه"
+
+msgid "Aug"
+msgstr "اوت"
+
+msgid "Sep"
+msgstr "سپتامبر"
+
+msgid "Oct"
+msgstr "اکتبر"
+
+msgid "Nov"
+msgstr "نوامبر"
+
+msgid "Dec"
+msgstr "دسامبر"
+
+msgid "Mon"
+msgstr "دوشنبه"
+
+msgid "Tue"
+msgstr "سه‌شنبه"
+
+msgid "Wed"
+msgstr "چهارشنبه"
+
+msgid "Thu"
+msgstr "پنجشنبه"
+
+msgid "Fri"
+msgstr "جمعه"
+
+msgid "Sat"
+msgstr "شنبه"
+
+msgid "Sun"
+msgstr "یکشنبه"
+
+#, python-format
+msgid "%(name)s Orchard"
+msgstr "باغستان %(name)s"
+
+msgid "Welcome to Classic Orchard"
+msgstr "به باغستان کلاسیک خوش آمدید"
+
+msgid "Register your land parcels, team, crops, and financial ledger so analytics and climate advisories stay live."
+msgstr "قطعات باغ، تیم، محصولات و دفتر کل مالی خود را ثبت کنید تا تحلیل‌ها و توصیه‌های اقلیمی همیشه زنده بمانند."
+
+msgid "Onboarding"
+msgstr "راه‌اندازی اولیه"
+
+#, python-format
+msgid "Workspace '%(farm)s' was created."
+msgstr "فضای کاری «%(farm)s» ایجاد شد."
+
+msgid "Income"
+msgstr "درآمد"
+
+msgid "Expense"
+msgstr "هزینه"
+
+#, python-format
+msgid "Recorded %(kind)s '%(title)s' (%(amount)s %(currency)s)"
+msgstr "ثبت %(kind)s «%(title)s» (%(amount)s %(currency)s)"
+
+#, python-format
+msgid "Million %(currency)s"
+msgstr "میلیون %(currency)s"
+
+msgid "Operations Count"
+msgstr "تعداد عملیات"
+
+msgid "Clear to partly cloudy"
+msgstr "صاف تا نیمه‌ابری"
+
+msgid "Frost Warning"
+msgstr "هشدار سرمازدگی"
+
+msgid "Overnight Watch"
+msgstr "پایش شبانه"
+
+msgid "Safe"
+msgstr "ایمن"
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone spraying to calm early morning hours."
+msgstr "سرعت باد (%(wind)s کیلومتر بر ساعت) از حد ایمن سم‌پاشی بیشتر است؛ سم‌پاشی را به ساعات آرام بامداد موکول کنید."
+
+msgid "Overnight temperatures may dip near freezing; protect young saplings and check irrigation lines."
+msgstr "دمای شبانه ممکن است به نزدیکی نقطه انجماد برسد؛ از نهال‌های جوان محافظت کنید و خطوط آبیاری را بررسی نمایید."
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable for spraying, pruning, and irrigation."
+msgstr "سرعت باد (%(wind)s کیلومتر بر ساعت) و شرایط کنونی جوی برای سم‌پاشی، هرس و آبیاری مساعد است."
+
+msgid "You do not have permission to manage land parcels."
+msgstr "شما دسترسی مدیریت قطعات باغ را ندارید."
+
+#, python-format
+msgid "Parcel '%(name)s' was registered."
+msgstr "قطعه «%(name)s» ثبت شد."
+
+#, python-format
+msgid "Parcel '%(name)s' saved successfully."
+msgstr "قطعه «%(name)s» با موفقیت ذخیره شد."
+
+msgid "Please check the land parcel details and try again."
+msgstr "لطفاً مشخصات قطعه باغ را بررسی کرده و دوباره تلاش کنید."
+
+msgid "You do not have permission to edit land parcels."
+msgstr "شما دسترسی ویرایش قطعات باغ را ندارید."
+
+#, python-format
+msgid "Parcel '%(name)s' was updated."
+msgstr "قطعه «%(name)s» به‌روزرسانی شد."
+
+msgid "Parcel updated successfully."
+msgstr "قطعه باغ با موفقیت به‌روزرسانی شد."
+
+#, python-format
+msgid "Edit Parcel: %(name)s"
+msgstr "ویرایش قطعه: %(name)s"
+
+msgid "You do not have permission to delete land parcels."
+msgstr "شما دسترسی حذف قطعات باغ را ندارید."
+
+#, python-format
+msgid "Parcel '%(name)s' was deleted."
+msgstr "قطعه «%(name)s» حذف شد."
+
+#, python-format
+msgid "Parcel '%(name)s' deleted."
+msgstr "قطعه «%(name)s» حذف شد."
+
+msgid "You do not have permission to manage workers."
+msgstr "شما دسترسی مدیریت نیروی کار را ندارید."
+
+#, python-format
+msgid "Worker '%(name)s' was added."
+msgstr "نیروی کار «%(name)s» افزوده شد."
+
+#, python-format
+msgid "Worker '%(name)s' saved successfully."
+msgstr "نیروی کار «%(name)s» با موفقیت ذخیره شد."
+
+msgid "Please check the worker details and try again."
+msgstr "لطفاً مشخصات نیروی کار را بررسی کرده و دوباره تلاش کنید."
+
+msgid "You do not have permission to edit workers."
+msgstr "شما دسترسی ویرایش نیروی کار را ندارید."
+
+#, python-format
+msgid "Worker '%(name)s' was updated."
+msgstr "نیروی کار «%(name)s» به‌روزرسانی شد."
+
+msgid "Worker updated successfully."
+msgstr "نیروی کار با موفقیت به‌روزرسانی شد."
+
+#, python-format
+msgid "Edit Worker: %(name)s"
+msgstr "ویرایش نیروی کار: %(name)s"
+
+msgid "You do not have permission to delete workers."
+msgstr "شما دسترسی حذف نیروی کار را ندارید."
+
+#, python-format
+msgid "Worker '%(name)s' was removed."
+msgstr "نیروی کار «%(name)s» حذف شد."
+
+#, python-format
+msgid "Worker '%(name)s' deleted."
+msgstr "نیروی کار «%(name)s» حذف شد."
+
+msgid "You do not have permission to create operations."
+msgstr "شما دسترسی ایجاد عملیات را ندارید."
+
+#, python-format
+msgid "Operation '%(name)s' created (%(pct)s%%)."
+msgstr "عملیات «%(name)s» ایجاد شد (%(pct)s%%)."
+
+#, python-format
+msgid "Operation '%(name)s' created successfully."
+msgstr "عملیات «%(name)s» با موفقیت ایجاد شد."
+
+msgid "Please review the operation details and try again."
+msgstr "لطفاً مشخصات عملیات را بررسی کرده و دوباره تلاش کنید."
+
+msgid "You do not have permission to edit operations."
+msgstr "شما دسترسی ویرایش عملیات را ندارید."
+
+#, python-format
+msgid "Operation '%(name)s' updated."
+msgstr "عملیات «%(name)s» به‌روزرسانی شد."
+
+msgid "Operation updated successfully."
+msgstr "عملیات با موفقیت به‌روزرسانی شد."
+
+#, python-format
+msgid "Edit Operation: %(name)s"
+msgstr "ویرایش عملیات: %(name)s"
+
+msgid "You do not have permission to delete operations."
+msgstr "شما دسترسی حذف عملیات را ندارید."
+
+#, python-format
+msgid "Operation '%(name)s' deleted."
+msgstr "عملیات «%(name)s» حذف شد."
+
+msgid "You do not have permission to manage products."
+msgstr "شما دسترسی مدیریت محصولات را ندارید."
+
+#, python-format
+msgid "Product '%(name)s' registered."
+msgstr "محصول «%(name)s» ثبت شد."
+
+#, python-format
+msgid "Product '%(name)s' saved successfully."
+msgstr "محصول «%(name)s» با موفقیت ذخیره شد."
+
+msgid "Please check the product details and try again."
+msgstr "لطفاً مشخصات محصول را بررسی کرده و دوباره تلاش کنید."
+
+msgid "You do not have permission to edit products."
+msgstr "شما دسترسی ویرایش محصولات را ندارید."
+
+#, python-format
+msgid "Product '%(name)s' updated."
+msgstr "محصول «%(name)s» به‌روزرسانی شد."
+
+msgid "Product updated successfully."
+msgstr "محصول با موفقیت به‌روزرسانی شد."
+
+#, python-format
+msgid "Edit Product: %(name)s"
+msgstr "ویرایش محصول: %(name)s"
+
+msgid "You do not have permission to delete products."
+msgstr "شما دسترسی حذف محصولات را ندارید."
+
+#, python-format
+msgid "Product '%(name)s' deleted."
+msgstr "محصول «%(name)s» حذف شد."
+
+msgid "You do not have permission to manage equipment."
+msgstr "شما دسترسی مدیریت تجهیزات را ندارید."
+
+#, python-format
+msgid "Equipment '%(name)s' added."
+msgstr "تجهیز «%(name)s» افزوده شد."
+
+#, python-format
+msgid "Equipment '%(name)s' saved successfully."
+msgstr "تجهیز «%(name)s» با موفقیت ذخیره شد."
+
+msgid "Please check the equipment details and try again."
+msgstr "لطفاً مشخصات تجهیز را بررسی کرده و دوباره تلاش کنید."
+
+msgid "You do not have permission to edit equipment."
+msgstr "شما دسترسی ویرایش تجهیزات را ندارید."
+
+#, python-format
+msgid "Equipment '%(name)s' updated."
+msgstr "تجهیز «%(name)s» به‌روزرسانی شد."
+
+msgid "Equipment updated successfully."
+msgstr "تجهیز با موفقیت به‌روزرسانی شد."
+
+#, python-format
+msgid "Edit Equipment: %(name)s"
+msgstr "ویرایش تجهیز: %(name)s"
+
+msgid "You do not have permission to delete equipment."
+msgstr "شما دسترسی حذف تجهیزات را ندارید."
+
+#, python-format
+msgid "Equipment '%(name)s' removed."
+msgstr "تجهیز «%(name)s» حذف شد."
+
+#, python-format
+msgid "Equipment '%(name)s' deleted."
+msgstr "تجهیز «%(name)s» حذف شد."
+
+msgid "You do not have permission to manage bank cards."
+msgstr "شما دسترسی مدیریت کارت‌های بانکی را ندارید."
+
+#, python-format
+msgid "Bank account '%(name)s' registered."
+msgstr "حساب بانکی «%(name)s» ثبت شد."
+
+#, python-format
+msgid "Bank card '%(name)s' saved securely (masked)."
+msgstr "کارت بانکی «%(name)s» به‌صورت امن (پوشش‌داده‌شده) ذخیره شد."
+
+msgid "Please check the bank card details and try again."
+msgstr "لطفاً مشخصات کارت بانکی را بررسی کرده و دوباره تلاش کنید."
+
+msgid "You do not have permission to edit bank cards."
+msgstr "شما دسترسی ویرایش کارت‌های بانکی را ندارید."
+
+#, python-format
+msgid "Bank account '%(name)s' updated."
+msgstr "حساب بانکی «%(name)s» به‌روزرسانی شد."
+
+msgid "Bank card updated successfully."
+msgstr "کارت بانکی با موفقیت به‌روزرسانی شد."
+
+#, python-format
+msgid "Edit Card: %(name)s"
+msgstr "ویرایش کارت: %(name)s"
+
+msgid "You do not have permission to delete bank cards."
+msgstr "شما دسترسی حذف کارت‌های بانکی را ندارید."
+
+#, python-format
+msgid "Bank account '%(name)s' deleted."
+msgstr "حساب بانکی «%(name)s» حذف شد."
+
+#, python-format
+msgid "Bank card '%(name)s' deleted."
+msgstr "کارت بانکی «%(name)s» حذف شد."
+
+msgid "You do not have permission to record financial transactions."
+msgstr "شما دسترسی ثبت تراکنش‌های مالی را ندارید."
+
+#, python-format
+msgid "Transaction '%(title)s' recorded in ledger."
+msgstr "تراکنش «%(title)s» در دفتر کل ثبت شد."
+
+msgid "Please check the transaction details and try again."
+msgstr "لطفاً مشخصات تراکنش را بررسی کرده و دوباره تلاش کنید."
+
+#, python-format
+msgid "Reminder '%(title)s' added."
+msgstr "یادآور «%(title)s» افزوده شد."
+
+msgid "New reminder saved successfully."
+msgstr "یادآور جدید با موفقیت ذخیره شد."
+
+msgid "Please fill in the reminder title and message."
+msgstr "لطفاً عنوان و متن یادآور را وارد کنید."
+
+msgid "All alerts marked as read."
+msgstr "همه هشدارها به‌عنوان خوانده‌شده علامت‌گذاری شدند."
+
+msgid "You do not have access to that orchard workspace."
+msgstr "شما به این فضای کاری باغستان دسترسی ندارید."
+
+#, python-format
+msgid "Switched active workspace to '%(farm)s'."
+msgstr "فضای کاری فعال به «%(farm)s» تغییر یافت."
+
+#, python-format
+msgid "New orchard workspace '%(farm)s' created and activated."
+msgstr "فضای کاری جدید باغستان «%(farm)s» ایجاد و فعال شد."
+
+msgid "Please verify the new orchard workspace details."
+msgstr "لطفاً مشخصات فضای کاری جدید باغستان را بررسی کنید."
+
+msgid "Only owners or managers can update farm settings."
+msgstr "تنها مالکان یا مدیران می‌توانند تنظیمات باغ را به‌روزرسانی کنند."
+
+#, python-format
+msgid "Farm settings for '%(farm)s' were updated."
+msgstr "تنظیمات باغستان «%(farm)s» به‌روزرسانی شد."
+
+msgid "Farm settings saved successfully."
+msgstr "تنظیمات باغ با موفقیت ذخیره شد."
+
+msgid "Only owners or managers can manage team members."
+msgstr "تنها مالکان یا مدیران می‌توانند اعضای تیم را مدیریت کنند."
+
+#, python-format
+msgid "Member '%(user)s' assigned role %(role)s."
+msgstr "نقش %(role)s به عضو «%(user)s» اختصاص داده شد."
+
+#, python-format
+msgid "Team membership for '%(user)s' saved."
+msgstr "عضویت تیمی برای «%(user)s» ذخیره شد."
+
+msgid "New API key generated. Copy it now as it will not be shown again."
+msgstr "کلید API جدید ساخته شد. همین اکنون آن را کپی کنید، زیرا دوباره نمایش داده نخواهد شد."
+
+msgid "API key revoked."
+msgstr "کلید API لغو شد."
+
+msgid "Date"
+msgstr "تاریخ"
+
+msgid "Type"
+msgstr "نوع"
+
+#, python-format
+msgid "Amount (%(currency)s)"
+msgstr "مبلغ (%(currency)s)"
+
+msgid "Card"
+msgstr "کارت"
+
+msgid "Cash"
+msgstr "نقدی"
+
+msgid "Section"
+msgstr "بخش"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Amount / Budget"
+msgstr "مبلغ / بودجه"

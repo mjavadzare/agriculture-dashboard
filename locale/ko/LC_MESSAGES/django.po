@@ -1,0 +1,1839 @@
+# Classic Orchard Management Platform — Korean translation.
+# Copyright (C) 2026 Classic Orchard
+msgid ""
+msgstr ""
+"Project-Id-Version: Classic Orchard 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 18:26+0330\n"
+"PO-Revision-Date: 2026-12-29 18:30+0000\n"
+"Last-Translator: Classic Orchard i18n Team\n"
+"Language-Team: Korean\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "First Name"
+msgstr "이름"
+
+msgid "Last Name"
+msgstr "성"
+
+msgid "Email Address"
+msgstr "이메일 주소"
+
+msgid "Username"
+msgstr "사용자명"
+
+msgid "Orchard / Farm Name"
+msgstr "과수원 / 농장 이름"
+
+msgid "This email address is already registered."
+msgstr "이 이메일 주소는 이미 등록되어 있습니다."
+
+msgid "This username is already taken."
+msgstr "이 사용자명은 이미 사용 중입니다."
+
+msgid "Username or Email Address"
+msgstr "사용자명 또는 이메일 주소"
+
+msgid "New Password"
+msgstr "새 비밀번호"
+
+msgid "Confirm New Password"
+msgstr "새 비밀번호 확인"
+
+msgid "The two password fields did not match."
+msgstr "두 비밀번호 입력란이 일치하지 않습니다."
+
+msgid "Password Reset — Classic Orchard Management"
+msgstr "비밀번호 재설정 — 클래식 과수원 관리"
+
+#, python-format
+msgid ""
+"Hello,\n"
+"\n"
+"A password reset was requested for your Classic Orchard account.\n"
+"Click the secure single-use link below to choose a new password:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"If you did not request this, you can safely ignore this email.\n"
+msgstr ""
+"안녕하세요,\n"
+"\n"
+"클래식 과수원 계정의 비밀번호 재설정이 요청되었습니다.\n"
+"아래의 안전한 일회용 링크를 클릭하여 새 비밀번호를 설정해 주세요:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"본인이 요청하지 않은 경우 이 이메일을 무시하셔도 안전합니다.\n"
+
+msgid "Invalid username or password. Please try again."
+msgstr "사용자명 또는 비밀번호가 올바르지 않습니다. 다시 시도해 주세요."
+
+msgid "You have been signed out successfully."
+msgstr "성공적으로 로그아웃되었습니다."
+
+msgid "That username or email address is already registered."
+msgstr "해당 사용자명 또는 이메일 주소는 이미 등록되어 있습니다."
+
+msgid "Your account and orchard workspace have been created. Please sign in."
+msgstr "계정과 과수원 워크스페이스가 생성되었습니다. 로그인해 주세요."
+
+msgid "Please review and fix the errors in the registration form."
+msgstr "가입 양식의 오류를 확인하고 수정해 주세요."
+
+msgid "If an active account matches that identifier, a password reset link has been emailed."
+msgstr "해당 정보와 일치하는 활성 계정이 있는 경우 비밀번호 재설정 링크가 이메일로 발송되었습니다."
+
+msgid "The password reset link is invalid or has expired."
+msgstr "비밀번호 재설정 링크가 유효하지 않거나 만료되었습니다."
+
+msgid "Your password has been updated. Please sign in with your new password."
+msgstr "비밀번호가 변경되었습니다. 새 비밀번호로 로그인해 주세요."
+
+msgid "Classic Orchard Administration"
+msgstr "클래식 과수원 관리 시스템"
+
+msgid "Orchard Platform Admin Panel"
+msgstr "과수원 플랫폼 관리자 패널"
+
+msgid "Reset your Classic Orchard account password"
+msgstr "클래식 과수원 계정 비밀번호 재설정"
+
+msgid "Password Recovery"
+msgstr "비밀번호 복구"
+
+msgid "Orchard Management"
+msgstr "과수원 관리"
+
+msgid "Back to Sign In"
+msgstr "로그인으로 돌아가기"
+
+msgid "Toggle light and dark theme"
+msgstr "라이트 및 다크 테마 전환"
+
+msgid "Enter your username or email to receive a secure single-use reset link."
+msgstr "안전한 일회용 재설정 링크를 받으려면 사용자명 또는 이메일을 입력하세요."
+
+msgid "Send Reset Link"
+msgstr "재설정 링크 보내기"
+
+msgid "Remembered your password?"
+msgstr "비밀번호가 기억나셨나요?"
+
+msgid "Sign In"
+msgstr "로그인"
+
+msgid "Classic Orchard Commercial Platform"
+msgstr "클래식 과수원 상업용 플랫폼"
+
+msgid "Ancient Persian Chaharbagh"
+msgstr "고대 페르시아 차하르바그 정원"
+
+msgid "Ancient Persian Chaharbagh garden and limestone water channels"
+msgstr "고대 페르시아 차하르바그 정원과 석회암 수로"
+
+msgid "Orchard Crest"
+msgstr "과수원 문장"
+
+msgid "Secure Account Recovery"
+msgstr "안전한 계정 복구"
+
+msgid "Protecting your estate data is our foremost priority."
+msgstr "농원 데이터 보호는 저희의 최우선 과제입니다."
+
+msgid "Reset tokens are cryptographically hashed, time-limited, and invalidated immediately after use."
+msgstr "재설정 토큰은 암호화 해시 처리되며 유효 시간이 제한되어 있고 사용 즉시 무효화됩니다."
+
+msgid "Sign in to Classic Orchard Management"
+msgstr "클래식 과수원 관리 로그인"
+
+msgid "Back to Dashboard"
+msgstr "대시보드로 돌아가기"
+
+msgid "Sign In to Estate Ledger"
+msgstr "농원 원장 로그인"
+
+msgid "Access your orchard operations, workforce, finances, and climate observatory."
+msgstr "과수원 작업, 인력, 재무 및 기후 관측소에 접속하세요."
+
+msgid "Enter your username or email"
+msgstr "사용자명 또는 이메일 입력"
+
+msgid "Password"
+msgstr "비밀번호"
+
+msgid "Forgot password?"
+msgstr "비밀번호를 잊으셨나요?"
+
+msgid "Show password"
+msgstr "비밀번호 표시"
+
+msgid "New to Classic Orchard?"
+msgstr "클래식 과수원이 처음이신가요?"
+
+msgid "Create an account"
+msgstr "계정 만들기"
+
+#, python-format
+msgid "Crafted with love by %(author)s for his dear father."
+msgstr "사랑하는 아버지를 위해 %(author)s 님이 정성을 담아 만들었습니다."
+
+msgid "Orchard Landscape"
+msgstr "과수원 풍경"
+
+msgid "Golden hour terraced orchard in the mountains"
+msgstr "노을빛이 비치는 산악 계단식 과수원"
+
+msgid "Classic Estate Ledger"
+msgstr "클래식 농원 원장"
+
+msgid "The timeless harmony of a Persian garden, captured in a precise modern ledger."
+msgstr "페르시아 정원의 변치 않는 조화를 정밀한 현대적 원장에 담아냈습니다."
+
+msgid "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace."
+msgstr "구획, 작업 인력, 계절 수확, 재무 계좌, 초지역 기후를 하나의 차분한 워크스페이스에서 통합 관리하세요."
+
+msgid "Choose a new password for your Classic Orchard account"
+msgstr "클래식 과수원 계정의 새 비밀번호 설정"
+
+msgid "Set New Password"
+msgstr "새 비밀번호 설정"
+
+msgid "Choose a strong password (at least 8 characters) for your account."
+msgstr "계정을 보호할 안전한 비밀번호(최소 8자 이상)를 설정하세요."
+
+msgid "Min 8 characters"
+msgstr "최소 8자 이상"
+
+msgid "Repeat password"
+msgstr "비밀번호 재입력"
+
+msgid "Save New Password"
+msgstr "새 비밀번호 저장"
+
+msgid "Account Protection"
+msgstr "계정 보호"
+
+msgid "Secure access to your orchard ledger anytime, anywhere."
+msgstr "언제 어디서나 과수원 원장에 안전하게 접속하세요."
+
+msgid "Once your new password is saved, this reset link expires automatically."
+msgstr "새 비밀번호가 저장되면 이 재설정 링크는 자동으로 만료됩니다."
+
+msgid "Create a Classic Orchard workspace account"
+msgstr "클래식 과수원 워크스페이스 계정 생성"
+
+msgid "Sign Up"
+msgstr "회원가입"
+
+msgid "Create Account"
+msgstr "계정 만들기"
+
+msgid "Enter your details to automatically provision your private orchard workspace."
+msgstr "정보를 입력하시면 전용 과수원 워크스페이스가 자동으로 구성됩니다."
+
+msgid "Orchard / Farm Name (optional)"
+msgstr "과수원 / 농장 이름 (선택 사항)"
+
+msgid "Confirm Password"
+msgstr "비밀번호 확인"
+
+msgid "Create Workspace Account"
+msgstr "워크스페이스 계정 생성"
+
+msgid "Already have an account?"
+msgstr "이미 계정이 있으신가요?"
+
+msgid "Ancient Persian Garden Pavilion"
+msgstr "고대 페르시아 정원 파빌리온"
+
+msgid "Ancient Persian stone pavilion and reflecting pool"
+msgstr "고대 페르시아 석조 파빌리온과 수경지"
+
+msgid "Every abundant harvest begins with disciplined stewardship and clarity."
+msgstr "모든 풍요로운 수확은 체계적인 관리와 명료함에서 시작됩니다."
+
+msgid "A calm, timeless commercial platform built for orchard owners and modern agricultural teams worldwide."
+msgstr "전 세계 과수원 소유주와 현대 농업 팀을 위해 설계된 차분하고 품격 있는 상업용 플랫폼입니다."
+
+msgid "Classic multi-tenant orchard management platform for operations, workforce, finances, and climate."
+msgstr "작업, 인력, 재무, 기후를 통합 관리하는 클래식 멀티테넌트 과수원 관리 플랫폼입니다."
+
+msgid "Classic Orchard"
+msgstr "클래식 과수원"
+
+msgid "Main Navigation"
+msgstr "주 탐색 메뉴"
+
+msgid "Close menu"
+msgstr "메뉴 닫기"
+
+msgid "Active Orchard"
+msgstr "활성 과수원"
+
+msgid "Switch active orchard"
+msgstr "활성 과수원 전환"
+
+msgid "Main"
+msgstr "메인"
+
+msgid "Dashboard"
+msgstr "대시보드"
+
+msgid "Registers & Tables"
+msgstr "등록 대장 및 목록"
+
+msgid "Billing & Ledger"
+msgstr "정산 및 재무 원장"
+
+msgid "Climate Observatory"
+msgstr "기후 관측소"
+
+msgid "Alerts & Reminders"
+msgstr "알림 및 리마인더"
+
+msgid "Management & API"
+msgstr "관리 및 API"
+
+msgid "Farm, Team & API"
+msgstr "농장, 팀 및 API"
+
+msgid "OpenAPI Docs"
+msgstr "OpenAPI 문서"
+
+msgid "System Admin"
+msgstr "시스템 관리자"
+
+msgid "Sign Out"
+msgstr "로그아웃"
+
+msgid "Open menu"
+msgstr "메뉴 열기"
+
+msgid "Breadcrumb"
+msgstr "현재 경로"
+
+msgid "Estate"
+msgstr "농원"
+
+msgid "Today"
+msgstr "오늘"
+
+msgid "Switch to light parchment theme"
+msgstr "라이트 양피지 테마로 전환"
+
+msgid "Switch to orchard night theme"
+msgstr "과수원 나이트 테마로 전환"
+
+#, python-format
+msgid "%(farm)s Finances"
+msgstr "%(farm)s 재무"
+
+msgid "Manage masked bank accounts, budgets, and live orchard income and expense ledger."
+msgstr "마스킹 처리된 은행 계좌, 예산 및 실시간 과수원 수입·지출 원장을 관리하세요."
+
+msgid "Treasury & Accounting"
+msgstr "자금 및 회계"
+
+msgid "Billing, Accounts & Financial Ledger"
+msgstr "정산, 계좌 및 재무 원장"
+
+msgid "Log harvest revenue and orchard expenses with atomic account balance updates."
+msgstr "수확 수익과 과수원 지출을 기록하면 계좌 잔액이 즉시 정확하게 반영됩니다."
+
+msgid "Export CSV"
+msgstr "CSV 내보내기"
+
+msgid "Add Bank Card"
+msgstr "은행 카드 추가"
+
+msgid "Record Transaction"
+msgstr "거래 기록"
+
+msgid "Primary Orchard Account"
+msgstr "대표 과수원 계좌"
+
+msgid "Account Title"
+msgstr "계좌명"
+
+msgid "No card added"
+msgstr "등록된 카드 없음"
+
+msgid "Live Balance"
+msgstr "실시간 잔액"
+
+msgid "Bank logo"
+msgstr "은행 로고"
+
+msgid "Monthly Income"
+msgstr "월간 수입"
+
+msgid "Total harvest sales & deposits"
+msgstr "총 수확물 판매 및 입금액"
+
+msgid "Total Account Balance"
+msgstr "총 계좌 잔액"
+
+msgid "Monthly expenses"
+msgstr "월간 지출"
+
+msgid "Registered Bank Accounts"
+msgstr "등록된 은행 계좌"
+
+msgid "For security, only the final 4 digits are stored (PCI-safe)"
+msgstr "보안을 위해 마지막 4자리만 저장됩니다 (PCI 안전)"
+
+msgid "accounts"
+msgstr "개 계좌"
+
+msgid "Balance"
+msgstr "잔액"
+
+msgid "Edit"
+msgstr "수정"
+
+msgid "Delete this bank card?"
+msgstr "이 은행 카드를 삭제하시겠습니까?"
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "No bank cards added yet"
+msgstr "아직 등록된 은행 카드가 없습니다"
+
+msgid "Add your orchard accounts so every transaction automatically balances."
+msgstr "모든 거래의 잔액이 자동으로 정산되도록 과수원 계좌를 등록하세요."
+
+msgid "General Transaction Ledger"
+msgstr "일반 거래 원장"
+
+msgid "Verified income and expense entries"
+msgstr "확인된 수입 및 지출 내역"
+
+msgid "Entry"
+msgstr "항목"
+
+msgid "No transactions recorded yet"
+msgstr "아직 기록된 거래가 없습니다"
+
+msgid "Record your first sale or expense to populate live analytics."
+msgstr "첫 판매 또는 지출을 기록하여 실시간 분석을 시작하세요."
+
+msgid "Add Bank Account / Card"
+msgstr "은행 계좌 / 카드 추가"
+
+msgid "Account / Holder Title"
+msgstr "계좌 / 예금주명"
+
+msgid "Bank Name"
+msgstr "은행명"
+
+msgid "Card Number (only last 4 digits stored)"
+msgstr "카드 번호 (마지막 4자리만 저장)"
+
+msgid "Opening Balance"
+msgstr "초기 잔액"
+
+msgid "Set as primary account"
+msgstr "대표 계좌로 설정"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Save Account"
+msgstr "계좌 저장"
+
+msgid "Record Ledger Transaction"
+msgstr "원장 거래 기록"
+
+msgid "Transaction Type"
+msgstr "거래 유형"
+
+msgid "Category"
+msgstr "분류"
+
+msgid "Description"
+msgstr "설명"
+
+msgid "Amount"
+msgstr "금액"
+
+msgid "Linked Account / Card"
+msgstr "연결된 계좌 / 카드"
+
+msgid "Linked Product"
+msgstr "연결된 농산물"
+
+msgid "Linked Operation"
+msgstr "연결된 작업"
+
+msgid "Notes"
+msgstr "비고"
+
+msgid "Record Entry"
+msgstr "내역 기록"
+
+#, python-format
+msgid "%(farm)s Overview"
+msgstr "%(farm)s 개요"
+
+msgid "Live commercial overview of orchard finances, workforce, operations, and activity chronicle."
+msgstr "과수원 재무, 작업 인력, 현장 작업 및 활동 연대기의 실시간 운영 개요입니다."
+
+msgid "ha"
+msgstr "ha"
+
+#, python-format
+msgid "Welcome, %(user)s"
+msgstr "환영합니다, %(user)s 님"
+
+#, python-format
+msgid "Live summary of financial balance, workforce readiness, operations, and recent chronicle for %(farm)s."
+msgstr "%(farm)s의 재무 잔액, 작업 인력 현황, 현장 작업 및 최근 연대기 실시간 요약입니다."
+
+msgid "New Operation"
+msgstr "새 작업"
+
+msgid "Financial Ledger"
+msgstr "재무 원장"
+
+msgid "Key Orchard Indicators"
+msgstr "핵심 과수원 지표"
+
+msgid "Monthly Expenses"
+msgstr "월간 지출"
+
+msgid "vs. last month"
+msgstr "전월 대비"
+
+msgid "Live"
+msgstr "실시간"
+
+msgid "Available Workers"
+msgstr "투입 가능 작업자"
+
+msgid "ready for field"
+msgstr "명 현장 투입 가능"
+
+#, python-format
+msgid "Total registered: %(count)s"
+msgstr "총 등록 인원: %(count)s명"
+
+msgid "Active"
+msgstr "활성"
+
+msgid "Completed Operations"
+msgstr "완료된 작업"
+
+#, python-format
+msgid "of %(total)s operations"
+msgstr "건 (총 %(total)s건 중)"
+
+msgid "parcels"
+msgstr "개 구획"
+
+msgid "products"
+msgstr "개 품목"
+
+msgid "Annual Revenue"
+msgstr "연간 수익"
+
+msgid "Net balance"
+msgstr "순 잔액"
+
+msgid "Balanced"
+msgstr "수지 균형"
+
+msgid "Live Orchard Analytics"
+msgstr "실시간 과수원 분석"
+
+msgid "7-Day Work Hours"
+msgstr "최근 7일 작업 시간"
+
+msgid "Logged field operation hours"
+msgstr "기록된 현장 작업 시간"
+
+msgid "This Week"
+msgstr "이번 주"
+
+msgid "Weekly work hours chart"
+msgstr "주간 작업 시간 차트"
+
+msgid "6-Month Revenue & Cost"
+msgstr "6개월 수익 및 비용"
+
+#, python-format
+msgid "Measured in %(unit)s"
+msgstr "단위: %(unit)s"
+
+msgid "Ledger"
+msgstr "원장"
+
+msgid "Monthly revenue and expense chart"
+msgstr "월간 수익 및 지출 차트"
+
+msgid "Monthly Operations"
+msgstr "월간 작업 현황"
+
+msgid "Logged orchard activities (6 mo)"
+msgstr "기록된 과수원 활동 (6개월)"
+
+msgid "Seasonal"
+msgstr "계절별"
+
+msgid "Monthly operations chart"
+msgstr "월간 작업 차트"
+
+msgid "Operations & Projects Ledger"
+msgstr "작업 및 프로젝트 대장"
+
+#, python-format
+msgid "%(done)s of %(total)s operations completed"
+msgstr "총 %(total)s건 중 %(done)s건 완료"
+
+msgid "Operation"
+msgstr "작업"
+
+msgid "Team"
+msgstr "팀"
+
+msgid "Budget"
+msgstr "예산"
+
+msgid "Progress"
+msgstr "진행률"
+
+msgid "Actions"
+msgstr "관리"
+
+msgid "hrs"
+msgstr "시간"
+
+msgid "Unassigned"
+msgstr "미배정"
+
+msgid "Completed"
+msgstr "완료"
+
+msgid "In Progress"
+msgstr "진행 중"
+
+msgid "Delete this operation?"
+msgstr "이 작업을 삭제하시겠습니까?"
+
+msgid "No operations logged yet"
+msgstr "아직 기록된 작업이 없습니다"
+
+msgid "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest."
+msgstr "'새 작업'을 클릭하여 전정, 방제(약제 살포), 관수, 수확 등 계절별 과수원 작업을 예약하세요."
+
+msgid "Live Orchard Chronicle"
+msgstr "실시간 과수원 연대기"
+
+msgid "Audit trail of recent orchard activity"
+msgstr "최근 과수원 활동 감사 기록"
+
+#, python-format
+msgid "%(ago)s ago"
+msgstr "%(ago)s 전"
+
+msgid "No activity recorded yet"
+msgstr "아직 기록된 활동이 없습니다"
+
+msgid "Every operation or financial transaction will automatically appear in this live chronicle."
+msgstr "모든 작업 및 재무 거래가 이 실시간 연대기에 자동으로 기록됩니다."
+
+msgid "Create New Operation"
+msgstr "새 작업 생성"
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Operation Title"
+msgstr "작업명"
+
+msgid "Land Parcel"
+msgstr "토지 구획"
+
+msgid "Work Hours"
+msgstr "작업 시간"
+
+#, python-format
+msgid "Completion (0–100%%)"
+msgstr "완료율 (0–100%%)"
+
+msgid "Target Date"
+msgstr "목표일"
+
+msgid "Assigned Team (Workers)"
+msgstr "배정 팀 (작업자)"
+
+msgid "Add workers in the Registers section first."
+msgstr "먼저 등록 대장 메뉴에서 작업자를 추가해 주세요."
+
+msgid "Save Operation"
+msgstr "작업 저장"
+
+msgid "Edit Record"
+msgstr "기록 수정"
+
+#, python-format
+msgid "Editing record in %(farm)s"
+msgstr "%(farm)s의 기록 수정 중"
+
+msgid "Back"
+msgstr "뒤로"
+
+msgid "Update Details"
+msgstr "상세 정보 수정"
+
+msgid "Changes immediately update your dashboard analytics and ledger."
+msgstr "변경 사항은 대시보드 분석과 재무 원장에 즉시 반영됩니다."
+
+msgid "Save Changes"
+msgstr "변경 사항 저장"
+
+msgid "Farm Settings"
+msgstr "농장 설정"
+
+#, python-format
+msgid "%(farm)s Workspace"
+msgstr "%(farm)s 워크스페이스"
+
+msgid "Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer tokens."
+msgstr "멀티테넌트 과수원 설정, RBAC 팀 역할 및 OpenAPI Bearer 토큰을 관리하세요."
+
+msgid "Multi-Tenant Organization Settings"
+msgstr "멀티테넌트 조직 설정"
+
+msgid "Orchard Profile, Team & API Keys"
+msgstr "과수원 프로필, 팀 및 API 키"
+
+msgid "Configure coordinates and currency, create new orchard workspaces, assign team roles (RBAC), and connect mobile apps via OpenAPI."
+msgstr "좌표와 통화를 설정하고, 새 과수원 워크스페이스를 생성하며, 팀 역할(RBAC)을 부여하고 OpenAPI로 모바일 앱을 연동하세요."
+
+msgid "Interactive API Docs"
+msgstr "대화형 API 문서"
+
+msgid "Create New Orchard"
+msgstr "새 과수원 생성"
+
+msgid "Your new API token has been issued (shown only once):"
+msgstr "새 API 토큰이 발급되었습니다 (단 한 번만 표시됩니다):"
+
+msgid "Send header"
+msgstr "요청 헤더"
+
+msgid "and optional"
+msgstr "및 선택 헤더"
+
+msgid "Active Orchard Profile & Coordinates"
+msgstr "활성 과수원 프로필 및 좌표"
+
+msgid "Plan"
+msgstr "플랜"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Region"
+msgstr "지역"
+
+msgid "Total Area (ha)"
+msgstr "총 면적 (ha)"
+
+msgid "Latitude"
+msgstr "위도"
+
+msgid "Longitude"
+msgstr "경도"
+
+msgid "Currency"
+msgstr "통화"
+
+msgid "Monthly Budget Cap"
+msgstr "월간 예산 한도"
+
+msgid "Save Orchard Settings"
+msgstr "과수원 설정 저장"
+
+msgid "Only owners or operations managers can edit orchard settings."
+msgstr "소유주 또는 운영 관리자만 과수원 설정을 수정할 수 있습니다."
+
+msgid "Orchard Team & Access Control (RBAC)"
+msgstr "과수원 팀 및 접근 제어 (RBAC)"
+
+#, python-format
+msgid "Authorized members for %(farm)s"
+msgstr "%(farm)s 권한 보유 구성원"
+
+msgid "members"
+msgstr "명"
+
+msgid "Member Username or Email"
+msgstr "구성원 사용자명 또는 이메일"
+
+msgid "Role & Access Level"
+msgstr "역할 및 접근 권한"
+
+msgid "Add / Update Member"
+msgstr "구성원 추가 / 수정"
+
+msgid "API Access Keys (Mobile & Integrations)"
+msgstr "API 접근 키 (모바일 및 외부 연동)"
+
+msgid "Keys are stored hashed and authenticate via Bearer Auth"
+msgstr "키는 해시 처리되어 저장되며 Bearer 인증 방식으로 사용됩니다"
+
+msgid "Revoke"
+msgstr "폐기"
+
+msgid "New Key Title"
+msgstr "새 키 제목"
+
+msgid "Issue API Key"
+msgstr "API 키 발급"
+
+msgid "Create New Orchard Workspace"
+msgstr "새 과수원 워크스페이스 생성"
+
+msgid "Create Workspace"
+msgstr "워크스페이스 생성"
+
+msgid "Please review and fix the following errors:"
+msgstr "다음 오류를 확인하고 수정해 주세요:"
+
+#, python-format
+msgid "%(farm)s Alerts"
+msgstr "%(farm)s 알림"
+
+msgid "Manage climate, irrigation, spraying, and equipment reminders for your orchard."
+msgstr "과수원의 기후, 관수, 방제(약제 살포) 및 장비 리마인더를 관리하세요."
+
+msgid "Proactive Monitoring"
+msgstr "선제적 모니터링"
+
+msgid "Operational Alerts & Reminders"
+msgstr "운영 알림 및 리마인더"
+
+#, python-format
+msgid "Track seasonal irrigation, spraying, maintenance, and financial reminders for %(farm)s."
+msgstr "%(farm)s의 계절별 관수, 방제(약제 살포), 유지보수 및 재무 알림을 추적하세요."
+
+msgid "Mark all as read"
+msgstr "모두 읽음으로 표시"
+
+msgid "New Reminder"
+msgstr "새 리마인더"
+
+msgid "Alerts & Reminders Feed"
+msgstr "알림 및 리마인더 피드"
+
+#, python-format
+msgid "%(unread)s unread of %(total)s alerts"
+msgstr "총 %(total)s건 중 %(unread)s건 읽지 않음"
+
+msgid "unread"
+msgstr "건 미확인"
+
+msgid "All caught up"
+msgstr "모두 확인됨"
+
+msgid "Mark Read"
+msgstr "읽음 표시"
+
+msgid "No alerts or reminders yet"
+msgstr "아직 알림이나 리마인더가 없습니다"
+
+msgid "Create reminders for spraying windows, equipment maintenance, or seasonal deadlines."
+msgstr "방제 적기, 장비 정비 또는 계절 주요 일정에 대한 리마인더를 생성하세요."
+
+msgid "Create New Reminder"
+msgstr "새 리마인더 생성"
+
+msgid "Alert Title"
+msgstr "알림 제목"
+
+msgid "Severity"
+msgstr "중요도"
+
+msgid "Details"
+msgstr "상세 내용"
+
+msgid "Save Reminder"
+msgstr "리마인더 저장"
+
+msgid "Select language"
+msgstr "언어 선택"
+
+#, python-format
+msgid "%(farm)s Registers"
+msgstr "%(farm)s 등록 대장"
+
+msgid "Manage land parcels, orchard workforce, crops, and agricultural equipment registers."
+msgstr "토지 구획, 과수원 작업자, 작물 및 농기계·장비 등록 대장을 관리하세요."
+
+msgid "Unified Resource Archive"
+msgstr "통합 자원 보관소"
+
+msgid "Parcels, Workforce, Crops & Equipment"
+msgstr "구획, 작업자, 작물 및 장비"
+
+#, python-format
+msgid "Add, edit, search, and export CSV records for all assets of %(farm)s."
+msgstr "%(farm)s의 모든 자산 기록을 추가, 수정, 검색하고 CSV로 내보내세요."
+
+msgid "Worker"
+msgstr "작업자"
+
+msgid "Product"
+msgstr "농산물"
+
+msgid "Equipment"
+msgstr "장비"
+
+msgid "Search parcels, workers, skills, products, or tools..."
+msgstr "구획, 작업자, 기술, 농산물 또는 도구 검색..."
+
+msgid "Search registers"
+msgstr "등록 대장 검색"
+
+msgid "Filter registers"
+msgstr "등록 대장 필터"
+
+msgid "All Registers"
+msgstr "전체 대장"
+
+msgid "Parcels"
+msgstr "구획"
+
+msgid "Workers"
+msgstr "작업자"
+
+msgid "Products"
+msgstr "농산물"
+
+msgid "Land Parcels & Blocks"
+msgstr "토지 구획 및 블록"
+
+msgid "Area, primary crop, tree count, and irrigation method per block"
+msgstr "블록별 면적, 주 작물, 나무 수 및 관수 방식"
+
+msgid "Parcel Name"
+msgstr "구획명"
+
+msgid "Primary Crop"
+msgstr "주 작물"
+
+msgid "Area (ha)"
+msgstr "면적 (ha)"
+
+msgid "Trees"
+msgstr "나무 수"
+
+msgid "Irrigation"
+msgstr "관수"
+
+msgid "Soil"
+msgstr "토양"
+
+msgid "Delete this parcel?"
+msgstr "이 구획을 삭제하시겠습니까?"
+
+msgid "No land parcels registered"
+msgstr "등록된 토지 구획이 없습니다"
+
+msgid "Add orchard blocks to link crops and operations accurately."
+msgstr "작물과 작업을 정확하게 연결하려면 과수원 블록을 추가하세요."
+
+msgid "Workforce & Specialists"
+msgstr "작업자 및 전문가"
+
+msgid "Contact info, skills, daily wages, and availability"
+msgstr "연락처, 보유 기술, 일당 및 투입 가능 여부"
+
+msgid "registered"
+msgstr "명 등록됨"
+
+msgid "Name & Phone"
+msgstr "성명 및 연락처"
+
+msgid "Skill / Role"
+msgstr "기술 / 역할"
+
+msgid "Daily Wage"
+msgstr "일당"
+
+msgid "Status"
+msgstr "상태"
+
+msgid "Last Collaboration"
+msgstr "최근 협업일"
+
+msgid "Available"
+msgstr "투입 가능"
+
+msgid "Unavailable"
+msgstr "투입 불가"
+
+msgid "Delete this worker?"
+msgstr "이 작업자를 삭제하시겠습니까?"
+
+msgid "No workers registered"
+msgstr "등록된 작업자가 없습니다"
+
+msgid "Add your orchard team to assign them to seasonal operations."
+msgstr "계절별 작업에 배정할 과수원 팀원을 등록하세요."
+
+msgid "Products & Crops"
+msgstr "농산물 및 작물"
+
+msgid "Allocated budget, yield forecast, and seasonal growth progress"
+msgstr "배정 예산, 예상 수확량 및 계절 생육 진행률"
+
+msgid "Est. Yield"
+msgstr "예상 수확량"
+
+msgid "Season Progress"
+msgstr "계절 진행률"
+
+msgid "Whole Orchard"
+msgstr "과수원 전체"
+
+msgid "kg"
+msgstr "kg"
+
+msgid "Growth"
+msgstr "생육률"
+
+msgid "Delete this product?"
+msgstr "이 농산물을 삭제하시겠습니까?"
+
+msgid "No products registered"
+msgstr "등록된 농산물이 없습니다"
+
+msgid "Register orchard crops to track yield estimates and budgets."
+msgstr "예상 수확량과 예산을 추적하려면 과수원 작물을 등록하세요."
+
+msgid "Equipment & Machinery Inventory"
+msgstr "장비 및 농기계 재고"
+
+msgid "Stock quantities and maintenance condition"
+msgstr "보유 수량 및 정비 상태"
+
+msgid "items"
+msgstr "개 항목"
+
+msgid "Quantity"
+msgstr "수량"
+
+msgid "Condition"
+msgstr "상태"
+
+msgid "Central Barn"
+msgstr "중앙 창고"
+
+msgid "Delete this equipment?"
+msgstr "이 장비를 삭제하시겠습니까?"
+
+msgid "No equipment registered"
+msgstr "등록된 장비가 없습니다"
+
+msgid "Record sprayers, pumps, and orchard machinery here."
+msgstr "방제기, 양수기 및 과수원 농기계를 이곳에 등록하세요."
+
+msgid "Add Land Parcel"
+msgstr "토지 구획 추가"
+
+msgid "Tree Count"
+msgstr "나무 수"
+
+msgid "Irrigation Method"
+msgstr "관수 방식"
+
+msgid "Soil Texture"
+msgstr "토양 질감"
+
+msgid "Save Parcel"
+msgstr "구획 저장"
+
+msgid "Add Worker"
+msgstr "작업자 추가"
+
+msgid "Full Name"
+msgstr "성명"
+
+msgid "Phone Number"
+msgstr "전화번호"
+
+msgid "Available for work"
+msgstr "작업 투입 가능"
+
+msgid "Save Worker"
+msgstr "작업자 저장"
+
+msgid "Add Product"
+msgstr "농산물 추가"
+
+msgid "Product Name"
+msgstr "농산물명"
+
+msgid "Estimated Yield (kg)"
+msgstr "예상 수확량 (kg)"
+
+#, python-format
+msgid "Season Progress (%%)"
+msgstr "계절 진행률 (%%)"
+
+msgid "Save Product"
+msgstr "농산물 저장"
+
+msgid "Add Equipment"
+msgstr "장비 추가"
+
+msgid "Equipment Name"
+msgstr "장비명"
+
+msgid "Save Equipment"
+msgstr "장비 저장"
+
+#, python-format
+msgid "%(farm)s Climate"
+msgstr "%(farm)s 기후"
+
+msgid "Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and spraying wind advisories."
+msgstr "실시간 농업 기후 지표, 생육도일 (GDD), 서리 현황 및 방제 풍속 권고를 확인하세요."
+
+msgid "Hyperlocal Agro-Meteorology"
+msgstr "초지역 농업 기상"
+
+#, python-format
+msgid "Climate Observatory — %(farm)s"
+msgstr "기후 관측소 — %(farm)s"
+
+msgid "Atmospheric conditions, wind speed, thermal growth units (GDD), and safe spraying & irrigation windows."
+msgstr "대기 상태, 풍속, 생육도일 (GDD) 및 안전한 방제·관수 작업 적기를 제공합니다."
+
+msgid "Baseline climate data (OpenWeather API key not set)"
+msgstr "기준 기후 데이터 (OpenWeather API 키 미설정)"
+
+msgid "Live spatially cached feed"
+msgstr "실시간 공간 캐시 피드"
+
+msgid "Edit Coordinates"
+msgstr "좌표 수정"
+
+msgid "Current Weather"
+msgstr "현재 날씨"
+
+msgid "Ancient Persian stone Qanat and reflecting water basin at sunrise"
+msgstr "일출 무렵의 고대 페르시아 석조 카나트와 수반"
+
+msgid "Smart Field Operations Advisory"
+msgstr "스마트 현장 작업 권고"
+
+msgid "Climate Parameters"
+msgstr "기후 지표"
+
+msgid "Feels Like & Daily Range"
+msgstr "체감 온도 및 일교차"
+
+msgid "Min"
+msgstr "최저"
+
+msgid "Max"
+msgstr "최고"
+
+msgid "Relative Humidity"
+msgstr "상대 습도"
+
+msgid "Key indicator for fungal disease pressure"
+msgstr "곰팡이성 병해 발생 압력의 핵심 지표"
+
+msgid "Wind Speed"
+msgstr "풍속"
+
+msgid "km/h"
+msgstr "km/h"
+
+msgid "Safe spraying limit: under 15 km/h"
+msgstr "안전 살포 기준: 15 km/h 미만"
+
+msgid "Daily Growing Degree Days (GDD)"
+msgstr "일일 생육도일 (GDD)"
+
+msgid "thermal units (base 10°C)"
+msgstr "적산온도 단위 (기준 10°C)"
+
+msgid "Phenology model for pome & vineyard crops"
+msgstr "인과류 및 포도원 작물 생물계절 모델"
+
+msgid "Orchard Coordinates"
+msgstr "과수원 좌표"
+
+msgid "Frost Risk Status"
+msgstr "서리 위험 상태"
+
+msgid "Atmospheric pressure"
+msgstr "기압"
+
+msgid "No active user found with that username or email."
+msgstr "해당 사용자명 또는 이메일과 일치하는 활성 사용자를 찾을 수 없습니다."
+
+msgid "Whole Orchard (No Specific Parcel)"
+msgstr "과수원 전체 (특정 구획 없음)"
+
+msgid "e.g. 6104337845947852 (only last 4 digits stored)"
+msgstr "예: 6104337845947852 (마지막 4자리만 저장됨)"
+
+msgid "Cash / No Card"
+msgstr "현금 / 카드 없음"
+
+msgid "Unlinked Operation"
+msgstr "연결된 작업 없음"
+
+msgid "Unlinked Product"
+msgstr "연결된 농산물 없음"
+
+msgid "API Key Title"
+msgstr "API 키 제목"
+
+msgid "e.g. Orchard Mobile App"
+msgstr "예: 과수원 모바일 앱"
+
+msgid "Toman"
+msgstr "토만"
+
+msgid "Rial"
+msgstr "리알"
+
+msgid "USD"
+msgstr "USD"
+
+msgid "EUR"
+msgstr "EUR"
+
+msgid "Free"
+msgstr "무료"
+
+msgid "Pro"
+msgstr "프로"
+
+msgid "Enterprise"
+msgstr "엔터프라이즈"
+
+msgid "Subscription Plan"
+msgstr "구독 플랜"
+
+msgid "Farm / Orchard"
+msgstr "농장 / 과수원"
+
+msgid "Farms & Orchards"
+msgstr "농장 및 과수원"
+
+msgid "Owner"
+msgstr "소유주"
+
+msgid "Operations Manager"
+msgstr "운영 관리자"
+
+msgid "Agronomist"
+msgstr "농업 전문가"
+
+msgid "Accountant"
+msgstr "회계 담당자"
+
+msgid "Field Worker"
+msgstr "현장 작업자"
+
+msgid "Farm Membership"
+msgstr "농장 멤버십"
+
+msgid "Farm Memberships"
+msgstr "농장 멤버십 목록"
+
+msgid "Drip Irrigation"
+msgstr "점적 관수"
+
+msgid "Surface / Furrow"
+msgstr "지표/고랑 관수"
+
+msgid "Sprinkler"
+msgstr "스프링클러"
+
+msgid "Rainfed"
+msgstr "천수(강우 의존)"
+
+msgid "Parcel / Block Name"
+msgstr "구획 / 블록명"
+
+msgid "Land Parcels"
+msgstr "토지 구획"
+
+msgid "Worker Name"
+msgstr "작업자명"
+
+msgid "Spraying"
+msgstr "방제 / 약제 살포"
+
+msgid "Pruning"
+msgstr "전정"
+
+msgid "Harvest"
+msgstr "수확"
+
+msgid "Fertilizing"
+msgstr "시비"
+
+msgid "Maintenance"
+msgstr "유지보수"
+
+msgid "Other Operations"
+msgstr "기타 작업"
+
+msgid "Operation / Project Title"
+msgstr "작업 / 프로젝트명"
+
+msgid "Allocated Budget"
+msgstr "배정 예산"
+
+msgid "Completion (%)"
+msgstr "완료율 (%)"
+
+msgid "Project"
+msgstr "프로젝트"
+
+msgid "Projects"
+msgstr "프로젝트"
+
+msgid "Product Status"
+msgstr "농산물 상태"
+
+msgid "Product Statuses"
+msgstr "농산물 상태 목록"
+
+msgid "Season Progress (%)"
+msgstr "계절 진행률 (%)"
+
+msgid "Equipment Status"
+msgstr "장비 상태"
+
+msgid "Equipment Statuses"
+msgstr "장비 상태 목록"
+
+msgid "Tool / Equipment Name"
+msgstr "도구 / 장비명"
+
+msgid "Equipment & Tools"
+msgstr "장비 및 도구"
+
+msgid "Masked Card Number"
+msgstr "마스킹된 카드 번호"
+
+msgid "Account Balance"
+msgstr "계좌 잔액"
+
+msgid "Primary Account"
+msgstr "대표 계좌"
+
+msgid "Bank Card"
+msgstr "은행 카드"
+
+msgid "Bank Cards"
+msgstr "은행 카드"
+
+msgid "Income / Deposit"
+msgstr "수입 / 입금"
+
+msgid "Expense / Withdrawal"
+msgstr "지출 / 출금"
+
+msgid "Harvest Sale"
+msgstr "수확물 판매"
+
+msgid "Labor Wages"
+msgstr "인건비"
+
+msgid "Pesticides & Crop Protection"
+msgstr "농약 및 작물 보호"
+
+msgid "Fertilizer & Nutrition"
+msgstr "비료 및 영양제"
+
+msgid "Water & Irrigation"
+msgstr "용수 및 관수"
+
+msgid "Equipment & Repairs"
+msgstr "장비 및 수리"
+
+msgid "Insurance & Admin"
+msgstr "보험 및 관리비"
+
+msgid "Other"
+msgstr "기타"
+
+msgid "Date & Time"
+msgstr "일시"
+
+msgid "Financial Transaction"
+msgstr "재무 거래"
+
+msgid "Financial Transactions"
+msgstr "재무 거래 목록"
+
+msgid "Info"
+msgstr "정보"
+
+msgid "Success"
+msgstr "성공"
+
+msgid "Warning"
+msgstr "주의"
+
+msgid "High Priority"
+msgstr "높은 우선순위"
+
+msgid "Orchard Alert"
+msgstr "과수원 알림"
+
+msgid "Orchard Alerts"
+msgstr "과수원 알림 목록"
+
+msgid "Orchard Event"
+msgstr "과수원 이벤트"
+
+msgid "Activity Chronicle"
+msgstr "활동 연대기"
+
+msgid "Jan"
+msgstr "1월"
+
+msgid "Feb"
+msgstr "2월"
+
+msgid "Mar"
+msgstr "3월"
+
+msgid "Apr"
+msgstr "4월"
+
+msgid "May"
+msgstr "5월"
+
+msgid "Jun"
+msgstr "6월"
+
+msgid "Jul"
+msgstr "7월"
+
+msgid "Aug"
+msgstr "8월"
+
+msgid "Sep"
+msgstr "9월"
+
+msgid "Oct"
+msgstr "10월"
+
+msgid "Nov"
+msgstr "11월"
+
+msgid "Dec"
+msgstr "12월"
+
+msgid "Mon"
+msgstr "월"
+
+msgid "Tue"
+msgstr "화"
+
+msgid "Wed"
+msgstr "수"
+
+msgid "Thu"
+msgstr "목"
+
+msgid "Fri"
+msgstr "금"
+
+msgid "Sat"
+msgstr "토"
+
+msgid "Sun"
+msgstr "일"
+
+#, python-format
+msgid "%(name)s Orchard"
+msgstr "%(name)s 과수원"
+
+msgid "Welcome to Classic Orchard"
+msgstr "클래식 과수원에 오신 것을 환영합니다"
+
+msgid "Register your land parcels, team, crops, and financial ledger so analytics and climate advisories stay live."
+msgstr "실시간 분석과 기후 권고를 받아보려면 토지 구획, 팀, 작물 및 재무 원장을 등록하세요."
+
+msgid "Onboarding"
+msgstr "온보딩"
+
+#, python-format
+msgid "Workspace '%(farm)s' was created."
+msgstr "'%(farm)s' 워크스페이스가 생성되었습니다."
+
+msgid "Income"
+msgstr "수입"
+
+msgid "Expense"
+msgstr "지출"
+
+#, python-format
+msgid "Recorded %(kind)s '%(title)s' (%(amount)s %(currency)s)"
+msgstr "%(kind)s 내역 '%(title)s' 기록됨 (%(amount)s %(currency)s)"
+
+#, python-format
+msgid "Million %(currency)s"
+msgstr "백만 %(currency)s"
+
+msgid "Operations Count"
+msgstr "작업 수"
+
+msgid "Clear to partly cloudy"
+msgstr "맑음~구름 조금"
+
+msgid "Frost Warning"
+msgstr "서리 경보"
+
+msgid "Overnight Watch"
+msgstr "야간 주의"
+
+msgid "Safe"
+msgstr "안전"
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone spraying to calm early morning hours."
+msgstr "풍속(%(wind)s km/h)이 안전 방제 기준을 초과했습니다. 바람이 잔잔한 이른 아침 시간대로 약제 살포를 연기해 주세요."
+
+msgid "Overnight temperatures may dip near freezing; protect young saplings and check irrigation lines."
+msgstr "야간 기온이 영하 부근까지 내려갈 수 있습니다. 어린 묘목을 보호하고 관수 배관을 점검해 주세요."
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable for spraying, pruning, and irrigation."
+msgstr "현재 풍속(%(wind)s km/h)과 대기 조건은 방제(약제 살포), 전정 및 관수 작업에 적합합니다."
+
+msgid "You do not have permission to manage land parcels."
+msgstr "토지 구획을 관리할 권한이 없습니다."
+
+#, python-format
+msgid "Parcel '%(name)s' was registered."
+msgstr "'%(name)s' 구획이 등록되었습니다."
+
+#, python-format
+msgid "Parcel '%(name)s' saved successfully."
+msgstr "'%(name)s' 구획이 성공적으로 저장되었습니다."
+
+msgid "Please check the land parcel details and try again."
+msgstr "토지 구획 정보를 확인한 후 다시 시도해 주세요."
+
+msgid "You do not have permission to edit land parcels."
+msgstr "토지 구획을 수정할 권한이 없습니다."
+
+#, python-format
+msgid "Parcel '%(name)s' was updated."
+msgstr "'%(name)s' 구획이 업데이트되었습니다."
+
+msgid "Parcel updated successfully."
+msgstr "구획이 성공적으로 업데이트되었습니다."
+
+#, python-format
+msgid "Edit Parcel: %(name)s"
+msgstr "구획 수정: %(name)s"
+
+msgid "You do not have permission to delete land parcels."
+msgstr "토지 구획을 삭제할 권한이 없습니다."
+
+#, python-format
+msgid "Parcel '%(name)s' was deleted."
+msgstr "'%(name)s' 구획이 삭제되었습니다."
+
+#, python-format
+msgid "Parcel '%(name)s' deleted."
+msgstr "'%(name)s' 구획을 삭제했습니다."
+
+msgid "You do not have permission to manage workers."
+msgstr "작업자를 관리할 권한이 없습니다."
+
+#, python-format
+msgid "Worker '%(name)s' was added."
+msgstr "'%(name)s' 작업자가 추가되었습니다."
+
+#, python-format
+msgid "Worker '%(name)s' saved successfully."
+msgstr "'%(name)s' 작업자가 성공적으로 저장되었습니다."
+
+msgid "Please check the worker details and try again."
+msgstr "작업자 정보를 확인한 후 다시 시도해 주세요."
+
+msgid "You do not have permission to edit workers."
+msgstr "작업자를 수정할 권한이 없습니다."
+
+#, python-format
+msgid "Worker '%(name)s' was updated."
+msgstr "'%(name)s' 작업자가 업데이트되었습니다."
+
+msgid "Worker updated successfully."
+msgstr "작업자가 성공적으로 업데이트되었습니다."
+
+#, python-format
+msgid "Edit Worker: %(name)s"
+msgstr "작업자 수정: %(name)s"
+
+msgid "You do not have permission to delete workers."
+msgstr "작업자를 삭제할 권한이 없습니다."
+
+#, python-format
+msgid "Worker '%(name)s' was removed."
+msgstr "'%(name)s' 작업자가 제거되었습니다."
+
+#, python-format
+msgid "Worker '%(name)s' deleted."
+msgstr "'%(name)s' 작업자를 삭제했습니다."
+
+msgid "You do not have permission to create operations."
+msgstr "작업을 생성할 권한이 없습니다."
+
+#, python-format
+msgid "Operation '%(name)s' created (%(pct)s%%)."
+msgstr "'%(name)s' 작업이 생성되었습니다 (%(pct)s%%)."
+
+#, python-format
+msgid "Operation '%(name)s' created successfully."
+msgstr "'%(name)s' 작업이 성공적으로 생성되었습니다."
+
+msgid "Please review the operation details and try again."
+msgstr "작업 정보를 확인한 후 다시 시도해 주세요."
+
+msgid "You do not have permission to edit operations."
+msgstr "작업을 수정할 권한이 없습니다."
+
+#, python-format
+msgid "Operation '%(name)s' updated."
+msgstr "'%(name)s' 작업이 업데이트되었습니다."
+
+msgid "Operation updated successfully."
+msgstr "작업이 성공적으로 업데이트되었습니다."
+
+#, python-format
+msgid "Edit Operation: %(name)s"
+msgstr "작업 수정: %(name)s"
+
+msgid "You do not have permission to delete operations."
+msgstr "작업을 삭제할 권한이 없습니다."
+
+#, python-format
+msgid "Operation '%(name)s' deleted."
+msgstr "'%(name)s' 작업을 삭제했습니다."
+
+msgid "You do not have permission to manage products."
+msgstr "농산물을 관리할 권한이 없습니다."
+
+#, python-format
+msgid "Product '%(name)s' registered."
+msgstr "'%(name)s' 농산물이 등록되었습니다."
+
+#, python-format
+msgid "Product '%(name)s' saved successfully."
+msgstr "'%(name)s' 농산물이 성공적으로 저장되었습니다."
+
+msgid "Please check the product details and try again."
+msgstr "농산물 정보를 확인한 후 다시 시도해 주세요."
+
+msgid "You do not have permission to edit products."
+msgstr "농산물을 수정할 권한이 없습니다."
+
+#, python-format
+msgid "Product '%(name)s' updated."
+msgstr "'%(name)s' 농산물이 업데이트되었습니다."
+
+msgid "Product updated successfully."
+msgstr "농산물이 성공적으로 업데이트되었습니다."
+
+#, python-format
+msgid "Edit Product: %(name)s"
+msgstr "농산물 수정: %(name)s"
+
+msgid "You do not have permission to delete products."
+msgstr "농산물을 삭제할 권한이 없습니다."
+
+#, python-format
+msgid "Product '%(name)s' deleted."
+msgstr "'%(name)s' 농산물을 삭제했습니다."
+
+msgid "You do not have permission to manage equipment."
+msgstr "장비를 관리할 권한이 없습니다."
+
+#, python-format
+msgid "Equipment '%(name)s' added."
+msgstr "'%(name)s' 장비가 추가되었습니다."
+
+#, python-format
+msgid "Equipment '%(name)s' saved successfully."
+msgstr "'%(name)s' 장비가 성공적으로 저장되었습니다."
+
+msgid "Please check the equipment details and try again."
+msgstr "장비 정보를 확인한 후 다시 시도해 주세요."
+
+msgid "You do not have permission to edit equipment."
+msgstr "장비를 수정할 권한이 없습니다."
+
+#, python-format
+msgid "Equipment '%(name)s' updated."
+msgstr "'%(name)s' 장비가 업데이트되었습니다."
+
+msgid "Equipment updated successfully."
+msgstr "장비가 성공적으로 업데이트되었습니다."
+
+#, python-format
+msgid "Edit Equipment: %(name)s"
+msgstr "장비 수정: %(name)s"
+
+msgid "You do not have permission to delete equipment."
+msgstr "장비를 삭제할 권한이 없습니다."
+
+#, python-format
+msgid "Equipment '%(name)s' removed."
+msgstr "'%(name)s' 장비가 제거되었습니다."
+
+#, python-format
+msgid "Equipment '%(name)s' deleted."
+msgstr "'%(name)s' 장비를 삭제했습니다."
+
+msgid "You do not have permission to manage bank cards."
+msgstr "은행 카드를 관리할 권한이 없습니다."
+
+#, python-format
+msgid "Bank account '%(name)s' registered."
+msgstr "'%(name)s' 은행 계좌가 등록되었습니다."
+
+#, python-format
+msgid "Bank card '%(name)s' saved securely (masked)."
+msgstr "'%(name)s' 은행 카드가 안전하게(마스킹 처리) 저장되었습니다."
+
+msgid "Please check the bank card details and try again."
+msgstr "은행 카드 정보를 확인한 후 다시 시도해 주세요."
+
+msgid "You do not have permission to edit bank cards."
+msgstr "은행 카드를 수정할 권한이 없습니다."
+
+#, python-format
+msgid "Bank account '%(name)s' updated."
+msgstr "'%(name)s' 은행 계좌가 업데이트되었습니다."
+
+msgid "Bank card updated successfully."
+msgstr "은행 카드가 성공적으로 업데이트되었습니다."
+
+#, python-format
+msgid "Edit Card: %(name)s"
+msgstr "카드 수정: %(name)s"
+
+msgid "You do not have permission to delete bank cards."
+msgstr "은행 카드를 삭제할 권한이 없습니다."
+
+#, python-format
+msgid "Bank account '%(name)s' deleted."
+msgstr "'%(name)s' 은행 계좌가 삭제되었습니다."
+
+#, python-format
+msgid "Bank card '%(name)s' deleted."
+msgstr "'%(name)s' 은행 카드를 삭제했습니다."
+
+msgid "You do not have permission to record financial transactions."
+msgstr "재무 거래를 기록할 권한이 없습니다."
+
+#, python-format
+msgid "Transaction '%(title)s' recorded in ledger."
+msgstr "'%(title)s' 거래가 원장에 기록되었습니다."
+
+msgid "Please check the transaction details and try again."
+msgstr "거래 정보를 확인한 후 다시 시도해 주세요."
+
+#, python-format
+msgid "Reminder '%(title)s' added."
+msgstr "'%(title)s' 리마인더가 추가되었습니다."
+
+msgid "New reminder saved successfully."
+msgstr "새 리마인더가 성공적으로 저장되었습니다."
+
+msgid "Please fill in the reminder title and message."
+msgstr "리마인더 제목과 내용을 입력해 주세요."
+
+msgid "All alerts marked as read."
+msgstr "모든 알림을 읽음으로 표시했습니다."
+
+msgid "You do not have access to that orchard workspace."
+msgstr "해당 과수원 워크스페이스에 접근할 권한이 없습니다."
+
+#, python-format
+msgid "Switched active workspace to '%(farm)s'."
+msgstr "활성 워크스페이스를 '%(farm)s'(으)로 전환했습니다."
+
+#, python-format
+msgid "New orchard workspace '%(farm)s' created and activated."
+msgstr "새 '%(farm)s' 과수원 워크스페이스가 생성되어 활성화되었습니다."
+
+msgid "Please verify the new orchard workspace details."
+msgstr "새 과수원 워크스페이스 정보를 확인해 주세요."
+
+msgid "Only owners or managers can update farm settings."
+msgstr "소유주 또는 관리자만 농장 설정을 업데이트할 수 있습니다."
+
+#, python-format
+msgid "Farm settings for '%(farm)s' were updated."
+msgstr "'%(farm)s'의 농장 설정이 업데이트되었습니다."
+
+msgid "Farm settings saved successfully."
+msgstr "농장 설정이 성공적으로 저장되었습니다."
+
+msgid "Only owners or managers can manage team members."
+msgstr "소유주 또는 관리자만 팀 구성원을 관리할 수 있습니다."
+
+#, python-format
+msgid "Member '%(user)s' assigned role %(role)s."
+msgstr "'%(user)s' 구성원에게 %(role)s 역할이 부여되었습니다."
+
+#, python-format
+msgid "Team membership for '%(user)s' saved."
+msgstr "'%(user)s' 구성원의 팀 멤버십이 저장되었습니다."
+
+msgid "New API key generated. Copy it now as it will not be shown again."
+msgstr "새 API 키가 생성되었습니다. 다시 표시되지 않으므로 지금 복사해 두세요."
+
+msgid "API key revoked."
+msgstr "API 키가 폐기되었습니다."
+
+msgid "Date"
+msgstr "날짜"
+
+msgid "Type"
+msgstr "유형"
+
+#, python-format
+msgid "Amount (%(currency)s)"
+msgstr "금액 (%(currency)s)"
+
+msgid "Card"
+msgstr "카드"
+
+msgid "Cash"
+msgstr "현금"
+
+msgid "Section"
+msgstr "구분"
+
+msgid "Name"
+msgstr "이름"
+
+msgid "Amount / Budget"
+msgstr "금액 / 예산"

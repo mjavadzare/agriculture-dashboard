@@ -1,0 +1,1839 @@
+# Classic Orchard Management Platform — Arabic translation.
+# Copyright (C) 2026 Classic Orchard
+msgid ""
+msgstr ""
+"Project-Id-Version: Classic Orchard 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 18:26+0330\n"
+"PO-Revision-Date: 2026-12-29 18:30+0000\n"
+"Last-Translator: Classic Orchard i18n Team\n"
+"Language-Team: Arabic\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+msgid "First Name"
+msgstr "الاسم الأول"
+
+msgid "Last Name"
+msgstr "اسم العائلة"
+
+msgid "Email Address"
+msgstr "البريد الإلكتروني"
+
+msgid "Username"
+msgstr "اسم المستخدم"
+
+msgid "Orchard / Farm Name"
+msgstr "اسم البستان / المزرعة"
+
+msgid "This email address is already registered."
+msgstr "هذا البريد الإلكتروني مسجّل بالفعل."
+
+msgid "This username is already taken."
+msgstr "اسم المستخدم هذا محجوز بالفعل."
+
+msgid "Username or Email Address"
+msgstr "اسم المستخدم أو البريد الإلكتروني"
+
+msgid "New Password"
+msgstr "كلمة المرور الجديدة"
+
+msgid "Confirm New Password"
+msgstr "تأكيد كلمة المرور الجديدة"
+
+msgid "The two password fields did not match."
+msgstr "حقلا كلمة المرور غير متطابقين."
+
+msgid "Password Reset — Classic Orchard Management"
+msgstr "إعادة تعيين كلمة المرور — إدارة البستان الكلاسيكي"
+
+#, python-format
+msgid ""
+"Hello,\n"
+"\n"
+"A password reset was requested for your Classic Orchard account.\n"
+"Click the secure single-use link below to choose a new password:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"If you did not request this, you can safely ignore this email.\n"
+msgstr ""
+"مرحبًا،\n"
+"\n"
+"تلقّينا طلبًا لإعادة تعيين كلمة المرور الخاصة بحسابك في البستان الكلاسيكي.\n"
+"اضغط على الرابط الآمن الصالح للاستخدام مرة واحدة أدناه لاختيار كلمة مرور جديدة:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"إذا لم تطلب ذلك، يمكنك تجاهل هذه الرسالة بأمان.\n"
+
+msgid "Invalid username or password. Please try again."
+msgstr "اسم المستخدم أو كلمة المرور غير صحيحة. يُرجى المحاولة مجددًا."
+
+msgid "You have been signed out successfully."
+msgstr "تم تسجيل خروجك بنجاح."
+
+msgid "That username or email address is already registered."
+msgstr "اسم المستخدم أو البريد الإلكتروني هذا مسجّل بالفعل."
+
+msgid "Your account and orchard workspace have been created. Please sign in."
+msgstr "تم إنشاء حسابك ومساحة عمل البستان بنجاح. يُرجى تسجيل الدخول."
+
+msgid "Please review and fix the errors in the registration form."
+msgstr "يُرجى مراجعة الأخطاء الواردة في نموذج التسجيل وتصحيحها."
+
+msgid "If an active account matches that identifier, a password reset link has been emailed."
+msgstr "إذا كان هناك حساب نشط يطابق هذا المعرّف، فقد تم إرسال رابط إعادة تعيين كلمة المرور عبر البريد الإلكتروني."
+
+msgid "The password reset link is invalid or has expired."
+msgstr "رابط إعادة تعيين كلمة المرور غير صالح أو منتهي الصلاحية."
+
+msgid "Your password has been updated. Please sign in with your new password."
+msgstr "تم تحديث كلمة المرور بنجاح. يُرجى تسجيل الدخول بكلمة المرور الجديدة."
+
+msgid "Classic Orchard Administration"
+msgstr "إدارة البستان الكلاسيكي"
+
+msgid "Orchard Platform Admin Panel"
+msgstr "لوحة إدارة منصة البستان"
+
+msgid "Reset your Classic Orchard account password"
+msgstr "أعد تعيين كلمة مرور حسابك في البستان الكلاسيكي"
+
+msgid "Password Recovery"
+msgstr "استعادة كلمة المرور"
+
+msgid "Orchard Management"
+msgstr "إدارة البستان"
+
+msgid "Back to Sign In"
+msgstr "العودة إلى تسجيل الدخول"
+
+msgid "Toggle light and dark theme"
+msgstr "التبديل بين المظهر الفاتح والداكن"
+
+msgid "Enter your username or email to receive a secure single-use reset link."
+msgstr "أدخل اسم المستخدم أو البريد الإلكتروني لتلقّي رابط آمن لإعادة التعيين صالح للاستخدام مرة واحدة."
+
+msgid "Send Reset Link"
+msgstr "إرسال رابط إعادة التعيين"
+
+msgid "Remembered your password?"
+msgstr "هل تذكّرت كلمة المرور؟"
+
+msgid "Sign In"
+msgstr "تسجيل الدخول"
+
+msgid "Classic Orchard Commercial Platform"
+msgstr "منصة البستان الكلاسيكي التجارية"
+
+msgid "Ancient Persian Chaharbagh"
+msgstr "حديقة «جهارباغ» الفارسية العريقة"
+
+msgid "Ancient Persian Chaharbagh garden and limestone water channels"
+msgstr "حديقة «جهارباغ» الفارسية العريقة وقنوات المياه الحجرية الجيرية"
+
+msgid "Orchard Crest"
+msgstr "شعار البستان"
+
+msgid "Secure Account Recovery"
+msgstr "استعادة آمنة للحساب"
+
+msgid "Protecting your estate data is our foremost priority."
+msgstr "حماية بيانات ضيعتك هي أولويتنا القصوى."
+
+msgid "Reset tokens are cryptographically hashed, time-limited, and invalidated immediately after use."
+msgstr "رموز إعادة التعيين مشفّرة أمنيًا، ومحدودة الصلاحية، وتُبطل فور استخدامها."
+
+msgid "Sign in to Classic Orchard Management"
+msgstr "سجّل الدخول إلى إدارة البستان الكلاسيكي"
+
+msgid "Back to Dashboard"
+msgstr "العودة إلى لوحة التحكم"
+
+msgid "Sign In to Estate Ledger"
+msgstr "تسجيل الدخول إلى السجل المالي للبستان"
+
+msgid "Access your orchard operations, workforce, finances, and climate observatory."
+msgstr "اطّلع على عمليات البستان، والقوى العاملة، والشؤون المالية، ومرصد المناخ."
+
+msgid "Enter your username or email"
+msgstr "أدخل اسم المستخدم أو البريد الإلكتروني"
+
+msgid "Password"
+msgstr "كلمة المرور"
+
+msgid "Forgot password?"
+msgstr "هل نسيت كلمة المرور؟"
+
+msgid "Show password"
+msgstr "إظهار كلمة المرور"
+
+msgid "New to Classic Orchard?"
+msgstr "هل أنت جديد في البستان الكلاسيكي؟"
+
+msgid "Create an account"
+msgstr "إنشاء حساب"
+
+#, python-format
+msgid "Crafted with love by %(author)s for his dear father."
+msgstr "صُمّم بحبّ على يد %(author)s إهداءً لوالده العزيز."
+
+msgid "Orchard Landscape"
+msgstr "مشهد البستان"
+
+msgid "Golden hour terraced orchard in the mountains"
+msgstr "بستان مدرّج في الجبال عند الساعة الذهبية"
+
+msgid "Classic Estate Ledger"
+msgstr "السجل المالي الكلاسيكي للضيعة"
+
+msgid "The timeless harmony of a Persian garden, captured in a precise modern ledger."
+msgstr "الانسجام الخالد للبستان الفارسي، مجسّدًا في سجل حديث دقيق."
+
+msgid "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace."
+msgstr "أدِر القطع الزراعية، والقوى العاملة، والمحاصيل الموسمية، والحسابات المالية، والمناخ المحلي الدقيق في مساحة عمل واحدة هادئة."
+
+msgid "Choose a new password for your Classic Orchard account"
+msgstr "اختر كلمة مرور جديدة لحسابك في البستان الكلاسيكي"
+
+msgid "Set New Password"
+msgstr "تعيين كلمة مرور جديدة"
+
+msgid "Choose a strong password (at least 8 characters) for your account."
+msgstr "اختر كلمة مرور قوية لحسابك (8 أحرف على الأقل)."
+
+msgid "Min 8 characters"
+msgstr "8 أحرف على الأقل"
+
+msgid "Repeat password"
+msgstr "أعد إدخال كلمة المرور"
+
+msgid "Save New Password"
+msgstr "حفظ كلمة المرور الجديدة"
+
+msgid "Account Protection"
+msgstr "حماية الحساب"
+
+msgid "Secure access to your orchard ledger anytime, anywhere."
+msgstr "وصول آمن إلى السجل المالي لبستانك في أي وقت ومن أي مكان."
+
+msgid "Once your new password is saved, this reset link expires automatically."
+msgstr "بمجرد حفظ كلمة المرور الجديدة، تنتهي صلاحية رابط إعادة التعيين تلقائيًا."
+
+msgid "Create a Classic Orchard workspace account"
+msgstr "أنشئ حساب مساحة عمل في البستان الكلاسيكي"
+
+msgid "Sign Up"
+msgstr "إنشاء حساب"
+
+msgid "Create Account"
+msgstr "إنشاء حساب جديد"
+
+msgid "Enter your details to automatically provision your private orchard workspace."
+msgstr "أدخل بياناتك لتهيئة مساحة عمل بستانك الخاصة تلقائيًا."
+
+msgid "Orchard / Farm Name (optional)"
+msgstr "اسم البستان / المزرعة (اختياري)"
+
+msgid "Confirm Password"
+msgstr "تأكيد كلمة المرور"
+
+msgid "Create Workspace Account"
+msgstr "إنشاء حساب مساحة العمل"
+
+msgid "Already have an account?"
+msgstr "هل لديك حساب بالفعل؟"
+
+msgid "Ancient Persian Garden Pavilion"
+msgstr "جناح الحديقة الفارسية العريقة"
+
+msgid "Ancient Persian stone pavilion and reflecting pool"
+msgstr "جناح حجري فارسي عريق وحوض مائي عاكس"
+
+msgid "Every abundant harvest begins with disciplined stewardship and clarity."
+msgstr "كل حصاد وفير يبدأ برعاية منضبطة ورؤية واضحة."
+
+msgid "A calm, timeless commercial platform built for orchard owners and modern agricultural teams worldwide."
+msgstr "منصة تجارية هادئة وعريقة، صُمّمت لمالكي البساتين والفرق الزراعية الحديثة في جميع أنحاء العالم."
+
+msgid "Classic multi-tenant orchard management platform for operations, workforce, finances, and climate."
+msgstr "منصة إدارة البستان الكلاسيكي متعددة المستأجرين للعمليات، والقوى العاملة، والشؤون المالية، والمناخ."
+
+msgid "Classic Orchard"
+msgstr "البستان الكلاسيكي"
+
+msgid "Main Navigation"
+msgstr "القائمة الرئيسية للتنقّل"
+
+msgid "Close menu"
+msgstr "إغلاق القائمة"
+
+msgid "Active Orchard"
+msgstr "البستان النشط"
+
+msgid "Switch active orchard"
+msgstr "تبديل البستان النشط"
+
+msgid "Main"
+msgstr "الرئيسية"
+
+msgid "Dashboard"
+msgstr "لوحة التحكم"
+
+msgid "Registers & Tables"
+msgstr "السجلات والجداول"
+
+msgid "Billing & Ledger"
+msgstr "الفوترة والسجل المالي"
+
+msgid "Climate Observatory"
+msgstr "مرصد المناخ"
+
+msgid "Alerts & Reminders"
+msgstr "التنبيهات والتذكيرات"
+
+msgid "Management & API"
+msgstr "الإدارة وواجهة البرمجة"
+
+msgid "Farm, Team & API"
+msgstr "المزرعة والفريق وواجهة API"
+
+msgid "OpenAPI Docs"
+msgstr "توثيق OpenAPI"
+
+msgid "System Admin"
+msgstr "إدارة النظام"
+
+msgid "Sign Out"
+msgstr "تسجيل الخروج"
+
+msgid "Open menu"
+msgstr "فتح القائمة"
+
+msgid "Breadcrumb"
+msgstr "مسار التنقّل"
+
+msgid "Estate"
+msgstr "الضيعة"
+
+msgid "Today"
+msgstr "اليوم"
+
+msgid "Switch to light parchment theme"
+msgstr "التبديل إلى مظهر الرقّ الفاتح"
+
+msgid "Switch to orchard night theme"
+msgstr "التبديل إلى مظهر ليل البستان"
+
+#, python-format
+msgid "%(farm)s Finances"
+msgstr "الشؤون المالية — %(farm)s"
+
+msgid "Manage masked bank accounts, budgets, and live orchard income and expense ledger."
+msgstr "أدِر الحسابات البنكية المحجوبة، والميزانيات، والسجل المالي الحي لإيرادات ومصروفات البستان."
+
+msgid "Treasury & Accounting"
+msgstr "الخزينة والمحاسبة"
+
+msgid "Billing, Accounts & Financial Ledger"
+msgstr "الفوترة والحسابات والسجل المالي"
+
+msgid "Log harvest revenue and orchard expenses with atomic account balance updates."
+msgstr "سجّل إيرادات الحصاد ومصروفات البستان مع تحديث فوري ودقيق لأرصدة الحسابات."
+
+msgid "Export CSV"
+msgstr "تصدير CSV"
+
+msgid "Add Bank Card"
+msgstr "إضافة بطاقة بنكية"
+
+msgid "Record Transaction"
+msgstr "تسجيل معاملة"
+
+msgid "Primary Orchard Account"
+msgstr "الحساب الرئيسي للبستان"
+
+msgid "Account Title"
+msgstr "اسم الحساب"
+
+msgid "No card added"
+msgstr "لم تُضف أي بطاقة"
+
+msgid "Live Balance"
+msgstr "الرصيد الفوري"
+
+msgid "Bank logo"
+msgstr "شعار البنك"
+
+msgid "Monthly Income"
+msgstr "الإيرادات الشهرية"
+
+msgid "Total harvest sales & deposits"
+msgstr "إجمالي مبيعات الحصاد والإيداعات"
+
+msgid "Total Account Balance"
+msgstr "إجمالي أرصدة الحسابات"
+
+msgid "Monthly expenses"
+msgstr "المصروفات الشهرية"
+
+msgid "Registered Bank Accounts"
+msgstr "الحسابات البنكية المسجّلة"
+
+msgid "For security, only the final 4 digits are stored (PCI-safe)"
+msgstr "حرصًا على الأمان، لا يُحفظ سوى آخر 4 أرقام (متوافق مع معيار PCI)"
+
+msgid "accounts"
+msgstr "حسابات"
+
+msgid "Balance"
+msgstr "الرصيد"
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Delete this bank card?"
+msgstr "هل تريد حذف هذه البطاقة البنكية؟"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "No bank cards added yet"
+msgstr "لم تُضف أي بطاقات بنكية بعد"
+
+msgid "Add your orchard accounts so every transaction automatically balances."
+msgstr "أضف حسابات بستانك ليتوازن الرصيد تلقائيًا مع كل معاملة."
+
+msgid "General Transaction Ledger"
+msgstr "السجل العام للمعاملات"
+
+msgid "Verified income and expense entries"
+msgstr "قيود الإيرادات والمصروفات الموثّقة"
+
+msgid "Entry"
+msgstr "القيد"
+
+msgid "No transactions recorded yet"
+msgstr "لم تُسجّل أي معاملات بعد"
+
+msgid "Record your first sale or expense to populate live analytics."
+msgstr "سجّل أول عملية بيع أو مصروف لعرض التحليلات الحية."
+
+msgid "Add Bank Account / Card"
+msgstr "إضافة حساب بنكي / بطاقة"
+
+msgid "Account / Holder Title"
+msgstr "اسم الحساب / صاحب البطاقة"
+
+msgid "Bank Name"
+msgstr "اسم البنك"
+
+msgid "Card Number (only last 4 digits stored)"
+msgstr "رقم البطاقة (يُحفظ آخر 4 أرقام فقط)"
+
+msgid "Opening Balance"
+msgstr "الرصيد الافتتاحي"
+
+msgid "Set as primary account"
+msgstr "تعيين كحساب رئيسي"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Save Account"
+msgstr "حفظ الحساب"
+
+msgid "Record Ledger Transaction"
+msgstr "تسجيل معاملة في السجل المالي"
+
+msgid "Transaction Type"
+msgstr "نوع المعاملة"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "Amount"
+msgstr "المبلغ"
+
+msgid "Linked Account / Card"
+msgstr "الحساب / البطاقة المرتبطة"
+
+msgid "Linked Product"
+msgstr "المنتج المرتبط"
+
+msgid "Linked Operation"
+msgstr "العملية المرتبطة"
+
+msgid "Notes"
+msgstr "ملاحظات"
+
+msgid "Record Entry"
+msgstr "تسجيل القيد"
+
+#, python-format
+msgid "%(farm)s Overview"
+msgstr "نظرة عامة — %(farm)s"
+
+msgid "Live commercial overview of orchard finances, workforce, operations, and activity chronicle."
+msgstr "نظرة تجارية حية على مالية البستان، والقوى العاملة، والعمليات، وسجل الأنشطة."
+
+msgid "ha"
+msgstr "هكتار"
+
+#, python-format
+msgid "Welcome, %(user)s"
+msgstr "مرحبًا بك، %(user)s"
+
+#, python-format
+msgid "Live summary of financial balance, workforce readiness, operations, and recent chronicle for %(farm)s."
+msgstr "ملخص حي للرصيد المالي، وجاهزية القوى العاملة، والعمليات، وأحدث الأنشطة في %(farm)s."
+
+msgid "New Operation"
+msgstr "عملية جديدة"
+
+msgid "Financial Ledger"
+msgstr "السجل المالي"
+
+msgid "Key Orchard Indicators"
+msgstr "مؤشرات الأداء الرئيسية للبستان"
+
+msgid "Monthly Expenses"
+msgstr "المصروفات الشهرية"
+
+msgid "vs. last month"
+msgstr "مقارنة بالشهر الماضي"
+
+msgid "Live"
+msgstr "مباشر"
+
+msgid "Available Workers"
+msgstr "العمّال المتاحون"
+
+msgid "ready for field"
+msgstr "جاهزون للعمل الميداني"
+
+#, python-format
+msgid "Total registered: %(count)s"
+msgstr "إجمالي المسجّلين: %(count)s"
+
+msgid "Active"
+msgstr "نشط"
+
+msgid "Completed Operations"
+msgstr "العمليات المكتملة"
+
+#, python-format
+msgid "of %(total)s operations"
+msgstr "من أصل %(total)s عملية"
+
+msgid "parcels"
+msgstr "قطع زراعية"
+
+msgid "products"
+msgstr "منتجات"
+
+msgid "Annual Revenue"
+msgstr "الإيرادات السنوية"
+
+msgid "Net balance"
+msgstr "صافي الرصيد"
+
+msgid "Balanced"
+msgstr "متوازن"
+
+msgid "Live Orchard Analytics"
+msgstr "تحليلات البستان الحية"
+
+msgid "7-Day Work Hours"
+msgstr "ساعات العمل خلال 7 أيام"
+
+msgid "Logged field operation hours"
+msgstr "ساعات العمليات الميدانية المسجّلة"
+
+msgid "This Week"
+msgstr "هذا الأسبوع"
+
+msgid "Weekly work hours chart"
+msgstr "مخطط ساعات العمل الأسبوعية"
+
+msgid "6-Month Revenue & Cost"
+msgstr "الإيرادات والتكاليف لـ 6 أشهر"
+
+#, python-format
+msgid "Measured in %(unit)s"
+msgstr "مُقاسة بوحدة %(unit)s"
+
+msgid "Ledger"
+msgstr "السجل المالي"
+
+msgid "Monthly revenue and expense chart"
+msgstr "مخطط الإيرادات والمصروفات الشهرية"
+
+msgid "Monthly Operations"
+msgstr "العمليات الشهرية"
+
+msgid "Logged orchard activities (6 mo)"
+msgstr "أنشطة البستان المسجّلة (6 أشهر)"
+
+msgid "Seasonal"
+msgstr "موسمي"
+
+msgid "Monthly operations chart"
+msgstr "مخطط العمليات الشهرية"
+
+msgid "Operations & Projects Ledger"
+msgstr "سجل العمليات والمشاريع"
+
+#, python-format
+msgid "%(done)s of %(total)s operations completed"
+msgstr "تم إنجاز %(done)s من أصل %(total)s عملية"
+
+msgid "Operation"
+msgstr "العملية"
+
+msgid "Team"
+msgstr "الفريق"
+
+msgid "Budget"
+msgstr "الميزانية"
+
+msgid "Progress"
+msgstr "التقدّم"
+
+msgid "Actions"
+msgstr "الإجراءات"
+
+msgid "hrs"
+msgstr "ساعة"
+
+msgid "Unassigned"
+msgstr "غير مُسنَد"
+
+msgid "Completed"
+msgstr "مكتمل"
+
+msgid "In Progress"
+msgstr "قيد التنفيذ"
+
+msgid "Delete this operation?"
+msgstr "هل تريد حذف هذه العملية؟"
+
+msgid "No operations logged yet"
+msgstr "لم تُسجّل أي عمليات بعد"
+
+msgid "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest."
+msgstr "اضغط على «عملية جديدة» لجدولة الأعمال الموسمية للبستان مثل التقليم والرش والري والحصاد."
+
+msgid "Live Orchard Chronicle"
+msgstr "السجل الحي لأنشطة البستان"
+
+msgid "Audit trail of recent orchard activity"
+msgstr "سجل التدقيق لأحدث أنشطة البستان"
+
+#, python-format
+msgid "%(ago)s ago"
+msgstr "منذ %(ago)s"
+
+msgid "No activity recorded yet"
+msgstr "لم يُسجّل أي نشاط بعد"
+
+msgid "Every operation or financial transaction will automatically appear in this live chronicle."
+msgstr "ستظهر كل عملية أو معاملة مالية تلقائيًا في هذا السجل الحي."
+
+msgid "Create New Operation"
+msgstr "إنشاء عملية جديدة"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Operation Title"
+msgstr "عنوان العملية"
+
+msgid "Land Parcel"
+msgstr "القطعة الزراعية"
+
+msgid "Work Hours"
+msgstr "ساعات العمل"
+
+#, python-format
+msgid "Completion (0–100%%)"
+msgstr "نسبة الإنجاز (0–100%%)"
+
+msgid "Target Date"
+msgstr "التاريخ المستهدف"
+
+msgid "Assigned Team (Workers)"
+msgstr "الفريق المُكلَّف (العمّال)"
+
+msgid "Add workers in the Registers section first."
+msgstr "أضف العمّال في قسم السجلات أولًا."
+
+msgid "Save Operation"
+msgstr "حفظ العملية"
+
+msgid "Edit Record"
+msgstr "تعديل السجل"
+
+#, python-format
+msgid "Editing record in %(farm)s"
+msgstr "تعديل سجل في %(farm)s"
+
+msgid "Back"
+msgstr "رجوع"
+
+msgid "Update Details"
+msgstr "تحديث البيانات"
+
+msgid "Changes immediately update your dashboard analytics and ledger."
+msgstr "تنعكس التعديلات فورًا على تحليلات لوحة التحكم والسجل المالي."
+
+msgid "Save Changes"
+msgstr "حفظ التغييرات"
+
+msgid "Farm Settings"
+msgstr "إعدادات المزرعة"
+
+#, python-format
+msgid "%(farm)s Workspace"
+msgstr "مساحة العمل — %(farm)s"
+
+msgid "Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer tokens."
+msgstr "أدِر إعدادات البستان متعددة المستأجرين، وصلاحيات الفريق حسب الدور (RBAC)، ورموز Bearer لواجهة OpenAPI."
+
+msgid "Multi-Tenant Organization Settings"
+msgstr "إعدادات المؤسسة متعددة المساحات"
+
+msgid "Orchard Profile, Team & API Keys"
+msgstr "ملف البستان والفريق ومفاتيح API"
+
+msgid "Configure coordinates and currency, create new orchard workspaces, assign team roles (RBAC), and connect mobile apps via OpenAPI."
+msgstr "اضبط الإحداثيات والعملة، وأنشئ مساحات عمل جديدة للبساتين، وحدّد أدوار الفريق (RBAC)، واربط تطبيقات الجوّال عبر OpenAPI."
+
+msgid "Interactive API Docs"
+msgstr "توثيق API التفاعلي"
+
+msgid "Create New Orchard"
+msgstr "إنشاء بستان جديد"
+
+msgid "Your new API token has been issued (shown only once):"
+msgstr "تم إصدار رمز API الجديد الخاص بك (يُعرض مرة واحدة فقط):"
+
+msgid "Send header"
+msgstr "أرسل الترويسة"
+
+msgid "and optional"
+msgstr "واختياريًا"
+
+msgid "Active Orchard Profile & Coordinates"
+msgstr "ملف البستان النشط وإحداثياته"
+
+msgid "Plan"
+msgstr "الخطة"
+
+msgid "ID"
+msgstr "المعرّف"
+
+msgid "Region"
+msgstr "المنطقة"
+
+msgid "Total Area (ha)"
+msgstr "المساحة الإجمالية (هكتار)"
+
+msgid "Latitude"
+msgstr "خط العرض"
+
+msgid "Longitude"
+msgstr "خط الطول"
+
+msgid "Currency"
+msgstr "العملة"
+
+msgid "Monthly Budget Cap"
+msgstr "سقف الميزانية الشهرية"
+
+msgid "Save Orchard Settings"
+msgstr "حفظ إعدادات البستان"
+
+msgid "Only owners or operations managers can edit orchard settings."
+msgstr "يقتصر تعديل إعدادات البستان على المالكين أو مديري العمليات."
+
+msgid "Orchard Team & Access Control (RBAC)"
+msgstr "فريق البستان وضبط الصلاحيات (RBAC)"
+
+#, python-format
+msgid "Authorized members for %(farm)s"
+msgstr "الأعضاء المصرّح لهم في %(farm)s"
+
+msgid "members"
+msgstr "أعضاء"
+
+msgid "Member Username or Email"
+msgstr "اسم المستخدم أو البريد الإلكتروني للعضو"
+
+msgid "Role & Access Level"
+msgstr "الدور ومستوى الصلاحية"
+
+msgid "Add / Update Member"
+msgstr "إضافة / تحديث عضو"
+
+msgid "API Access Keys (Mobile & Integrations)"
+msgstr "مفاتيح الوصول إلى API (الجوّال والتكاملات)"
+
+msgid "Keys are stored hashed and authenticate via Bearer Auth"
+msgstr "تُحفظ المفاتيح مشفّرة وتتم المصادقة عبر Bearer Auth"
+
+msgid "Revoke"
+msgstr "إلغاء"
+
+msgid "New Key Title"
+msgstr "اسم المفتاح الجديد"
+
+msgid "Issue API Key"
+msgstr "إصدار مفتاح API"
+
+msgid "Create New Orchard Workspace"
+msgstr "إنشاء مساحة عمل بستان جديدة"
+
+msgid "Create Workspace"
+msgstr "إنشاء مساحة العمل"
+
+msgid "Please review and fix the following errors:"
+msgstr "يُرجى مراجعة الأخطاء التالية وتصحيحها:"
+
+#, python-format
+msgid "%(farm)s Alerts"
+msgstr "التنبيهات — %(farm)s"
+
+msgid "Manage climate, irrigation, spraying, and equipment reminders for your orchard."
+msgstr "أدِر تنبيهات المناخ والري والرش وصيانة المعدّات لبستانك."
+
+msgid "Proactive Monitoring"
+msgstr "المراقبة الاستباقية"
+
+msgid "Operational Alerts & Reminders"
+msgstr "التنبيهات والتذكيرات التشغيلية"
+
+#, python-format
+msgid "Track seasonal irrigation, spraying, maintenance, and financial reminders for %(farm)s."
+msgstr "تابع تذكيرات الري الموسمي، والرش، والصيانة، والشؤون المالية لـ %(farm)s."
+
+msgid "Mark all as read"
+msgstr "تحديد الكل كمقروء"
+
+msgid "New Reminder"
+msgstr "تذكير جديد"
+
+msgid "Alerts & Reminders Feed"
+msgstr "موجز التنبيهات والتذكيرات"
+
+#, python-format
+msgid "%(unread)s unread of %(total)s alerts"
+msgstr "%(unread)s غير مقروء من أصل %(total)s تنبيه"
+
+msgid "unread"
+msgstr "غير مقروء"
+
+msgid "All caught up"
+msgstr "لا توجد تنبيهات غير مقروءة"
+
+msgid "Mark Read"
+msgstr "تحديد كمقروء"
+
+msgid "No alerts or reminders yet"
+msgstr "لا توجد تنبيهات أو تذكيرات بعد"
+
+msgid "Create reminders for spraying windows, equipment maintenance, or seasonal deadlines."
+msgstr "أنشئ تذكيرات لمواعيد الرش، أو صيانة المعدّات، أو المواعيد الموسمية."
+
+msgid "Create New Reminder"
+msgstr "إنشاء تذكير جديد"
+
+msgid "Alert Title"
+msgstr "عنوان التنبيه"
+
+msgid "Severity"
+msgstr "درجة الأهمية"
+
+msgid "Details"
+msgstr "التفاصيل"
+
+msgid "Save Reminder"
+msgstr "حفظ التذكير"
+
+msgid "Select language"
+msgstr "اختر اللغة"
+
+#, python-format
+msgid "%(farm)s Registers"
+msgstr "السجلات — %(farm)s"
+
+msgid "Manage land parcels, orchard workforce, crops, and agricultural equipment registers."
+msgstr "أدِر سجلات القطع الزراعية، والقوى العاملة في البستان، والمحاصيل، والمعدّات الزراعية."
+
+msgid "Unified Resource Archive"
+msgstr "الأرشيف الموحّد للموارد"
+
+msgid "Parcels, Workforce, Crops & Equipment"
+msgstr "القطع الزراعية والقوى العاملة والمحاصيل والمعدّات"
+
+#, python-format
+msgid "Add, edit, search, and export CSV records for all assets of %(farm)s."
+msgstr "أضف، وعدّل، وابحث، وصدّر سجلات CSV لجميع أصول %(farm)s."
+
+msgid "Worker"
+msgstr "عامل"
+
+msgid "Product"
+msgstr "منتج"
+
+msgid "Equipment"
+msgstr "معدّات"
+
+msgid "Search parcels, workers, skills, products, or tools..."
+msgstr "ابحث في القطع الزراعية، أو العمّال، أو المهارات، أو المنتجات، أو الأدوات..."
+
+msgid "Search registers"
+msgstr "البحث في السجلات"
+
+msgid "Filter registers"
+msgstr "تصفية السجلات"
+
+msgid "All Registers"
+msgstr "جميع السجلات"
+
+msgid "Parcels"
+msgstr "القطع الزراعية"
+
+msgid "Workers"
+msgstr "العمّال"
+
+msgid "Products"
+msgstr "المنتجات"
+
+msgid "Land Parcels & Blocks"
+msgstr "القطع الزراعية والأحواض"
+
+msgid "Area, primary crop, tree count, and irrigation method per block"
+msgstr "المساحة، والمحصول الرئيسي، وعدد الأشجار، وطريقة الري لكل حوض"
+
+msgid "Parcel Name"
+msgstr "اسم القطعة الزراعية"
+
+msgid "Primary Crop"
+msgstr "المحصول الرئيسي"
+
+msgid "Area (ha)"
+msgstr "المساحة (هكتار)"
+
+msgid "Trees"
+msgstr "الأشجار"
+
+msgid "Irrigation"
+msgstr "الري"
+
+msgid "Soil"
+msgstr "التربة"
+
+msgid "Delete this parcel?"
+msgstr "هل تريد حذف هذه القطعة الزراعية؟"
+
+msgid "No land parcels registered"
+msgstr "لا توجد قطع زراعية مسجّلة"
+
+msgid "Add orchard blocks to link crops and operations accurately."
+msgstr "أضف أحواض البستان لربط المحاصيل والعمليات بدقة."
+
+msgid "Workforce & Specialists"
+msgstr "القوى العاملة والمتخصصون"
+
+msgid "Contact info, skills, daily wages, and availability"
+msgstr "بيانات التواصل، والمهارات، والأجور اليومية، وحالة التوفّر"
+
+msgid "registered"
+msgstr "مسجّل"
+
+msgid "Name & Phone"
+msgstr "الاسم والهاتف"
+
+msgid "Skill / Role"
+msgstr "المهارة / الدور"
+
+msgid "Daily Wage"
+msgstr "الأجر اليومي"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Last Collaboration"
+msgstr "آخر تعاون"
+
+msgid "Available"
+msgstr "متاح"
+
+msgid "Unavailable"
+msgstr "غير متاح"
+
+msgid "Delete this worker?"
+msgstr "هل تريد حذف هذا العامل؟"
+
+msgid "No workers registered"
+msgstr "لا يوجد عمّال مسجّلون"
+
+msgid "Add your orchard team to assign them to seasonal operations."
+msgstr "أضف فريق بستانك لتكليفهم بالعمليات الموسمية."
+
+msgid "Products & Crops"
+msgstr "المنتجات والمحاصيل"
+
+msgid "Allocated budget, yield forecast, and seasonal growth progress"
+msgstr "الميزانية المخصّصة، وتوقّعات الغلّة، وتقدّم النمو الموسمي"
+
+msgid "Est. Yield"
+msgstr "الغلّة التقديرية"
+
+msgid "Season Progress"
+msgstr "تقدّم الموسم"
+
+msgid "Whole Orchard"
+msgstr "كامل البستان"
+
+msgid "kg"
+msgstr "كغ"
+
+msgid "Growth"
+msgstr "النمو"
+
+msgid "Delete this product?"
+msgstr "هل تريد حذف هذا المنتج؟"
+
+msgid "No products registered"
+msgstr "لا توجد منتجات مسجّلة"
+
+msgid "Register orchard crops to track yield estimates and budgets."
+msgstr "سجّل محاصيل البستان لمتابعة تقديرات الغلّة والميزانيات."
+
+msgid "Equipment & Machinery Inventory"
+msgstr "مخزون المعدّات والآليات"
+
+msgid "Stock quantities and maintenance condition"
+msgstr "الكميات المتوفّرة وحالة الصيانة"
+
+msgid "items"
+msgstr "عناصر"
+
+msgid "Quantity"
+msgstr "الكمية"
+
+msgid "Condition"
+msgstr "الحالة الفنية"
+
+msgid "Central Barn"
+msgstr "المستودع المركزي"
+
+msgid "Delete this equipment?"
+msgstr "هل تريد حذف هذه المعدّة؟"
+
+msgid "No equipment registered"
+msgstr "لا توجد معدّات مسجّلة"
+
+msgid "Record sprayers, pumps, and orchard machinery here."
+msgstr "سجّل المرشّات والمضخّات وآليات البستان هنا."
+
+msgid "Add Land Parcel"
+msgstr "إضافة قطعة زراعية"
+
+msgid "Tree Count"
+msgstr "عدد الأشجار"
+
+msgid "Irrigation Method"
+msgstr "طريقة الري"
+
+msgid "Soil Texture"
+msgstr "قوام التربة"
+
+msgid "Save Parcel"
+msgstr "حفظ القطعة الزراعية"
+
+msgid "Add Worker"
+msgstr "إضافة عامل"
+
+msgid "Full Name"
+msgstr "الاسم الكامل"
+
+msgid "Phone Number"
+msgstr "رقم الهاتف"
+
+msgid "Available for work"
+msgstr "متاح للعمل"
+
+msgid "Save Worker"
+msgstr "حفظ بيانات العامل"
+
+msgid "Add Product"
+msgstr "إضافة منتج"
+
+msgid "Product Name"
+msgstr "اسم المنتج"
+
+msgid "Estimated Yield (kg)"
+msgstr "الغلّة التقديرية (كغ)"
+
+#, python-format
+msgid "Season Progress (%%)"
+msgstr "تقدّم الموسم (%%)"
+
+msgid "Save Product"
+msgstr "حفظ المنتج"
+
+msgid "Add Equipment"
+msgstr "إضافة معدّات"
+
+msgid "Equipment Name"
+msgstr "اسم المعدّة"
+
+msgid "Save Equipment"
+msgstr "حفظ المعدّة"
+
+#, python-format
+msgid "%(farm)s Climate"
+msgstr "المناخ — %(farm)s"
+
+msgid "Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and spraying wind advisories."
+msgstr "مؤشرات المناخ الزراعي اللحظية، ودرجات النمو الحرارية (GDD)، وحالة الصقيع، وإرشادات سرعة الرياح للرش."
+
+msgid "Hyperlocal Agro-Meteorology"
+msgstr "الأرصاد الزراعية المحلية الدقيقة"
+
+#, python-format
+msgid "Climate Observatory — %(farm)s"
+msgstr "مرصد المناخ — %(farm)s"
+
+msgid "Atmospheric conditions, wind speed, thermal growth units (GDD), and safe spraying & irrigation windows."
+msgstr "الأحوال الجوية، وسرعة الرياح، ودرجات النمو الحرارية (GDD)، والنوافذ الزمنية الآمنة للرش والري."
+
+msgid "Baseline climate data (OpenWeather API key not set)"
+msgstr "بيانات مناخية مرجعية (لم يُضبط مفتاح OpenWeather API)"
+
+msgid "Live spatially cached feed"
+msgstr "بيانات حية مخزّنة مؤقتًا حسب الموقع"
+
+msgid "Edit Coordinates"
+msgstr "تعديل الإحداثيات"
+
+msgid "Current Weather"
+msgstr "الطقس الحالي"
+
+msgid "Ancient Persian stone Qanat and reflecting water basin at sunrise"
+msgstr "قناة مائية حجرية فارسية عريقة وحوض مائي عاكس عند شروق الشمس"
+
+msgid "Smart Field Operations Advisory"
+msgstr "التوصية الذكية للعمليات الميدانية"
+
+msgid "Climate Parameters"
+msgstr "معايير المناخ"
+
+msgid "Feels Like & Daily Range"
+msgstr "الإحساس الحراري والمدى اليومي"
+
+msgid "Min"
+msgstr "الصغرى"
+
+msgid "Max"
+msgstr "العظمى"
+
+msgid "Relative Humidity"
+msgstr "الرطوبة النسبية"
+
+msgid "Key indicator for fungal disease pressure"
+msgstr "مؤشر رئيسي لمخاطر الأمراض الفطرية"
+
+msgid "Wind Speed"
+msgstr "سرعة الرياح"
+
+msgid "km/h"
+msgstr "كم/س"
+
+msgid "Safe spraying limit: under 15 km/h"
+msgstr "الحد الآمن للرش: أقل من 15 كم/س"
+
+msgid "Daily Growing Degree Days (GDD)"
+msgstr "درجات النمو الحرارية اليومية (GDD)"
+
+msgid "thermal units (base 10°C)"
+msgstr "وحدات حرارية (أساس 10°م)"
+
+msgid "Phenology model for pome & vineyard crops"
+msgstr "نموذج الفينولوجيا لمحاصيل التفاحيات والكروم"
+
+msgid "Orchard Coordinates"
+msgstr "إحداثيات البستان"
+
+msgid "Frost Risk Status"
+msgstr "حالة خطر الصقيع"
+
+msgid "Atmospheric pressure"
+msgstr "الضغط الجوي"
+
+msgid "No active user found with that username or email."
+msgstr "لم يُعثر على مستخدم نشط باسم المستخدم أو البريد الإلكتروني هذا."
+
+msgid "Whole Orchard (No Specific Parcel)"
+msgstr "كامل البستان (دون قطعة محددة)"
+
+msgid "e.g. 6104337845947852 (only last 4 digits stored)"
+msgstr "مثل 6104337845947852 (يُحفظ آخر 4 أرقام فقط)"
+
+msgid "Cash / No Card"
+msgstr "نقدي / دون بطاقة"
+
+msgid "Unlinked Operation"
+msgstr "دون عملية مرتبطة"
+
+msgid "Unlinked Product"
+msgstr "دون منتج مرتبط"
+
+msgid "API Key Title"
+msgstr "عنوان مفتاح API"
+
+msgid "e.g. Orchard Mobile App"
+msgstr "مثل: تطبيق البستان للجوّال"
+
+msgid "Toman"
+msgstr "تومان"
+
+msgid "Rial"
+msgstr "ريال"
+
+msgid "USD"
+msgstr "دولار أمريكي"
+
+msgid "EUR"
+msgstr "يورو"
+
+msgid "Free"
+msgstr "مجانية"
+
+msgid "Pro"
+msgstr "احترافية"
+
+msgid "Enterprise"
+msgstr "للمؤسسات"
+
+msgid "Subscription Plan"
+msgstr "خطة الاشتراك"
+
+msgid "Farm / Orchard"
+msgstr "المزرعة / البستان"
+
+msgid "Farms & Orchards"
+msgstr "المزارع والبساتين"
+
+msgid "Owner"
+msgstr "المالك"
+
+msgid "Operations Manager"
+msgstr "مدير العمليات"
+
+msgid "Agronomist"
+msgstr "مهندس زراعي"
+
+msgid "Accountant"
+msgstr "محاسب"
+
+msgid "Field Worker"
+msgstr "عامل ميداني"
+
+msgid "Farm Membership"
+msgstr "عضوية المزرعة"
+
+msgid "Farm Memberships"
+msgstr "عضويات المزرعة"
+
+msgid "Drip Irrigation"
+msgstr "الري بالتنقيط"
+
+msgid "Surface / Furrow"
+msgstr "الري السطحي / بالأخاديد"
+
+msgid "Sprinkler"
+msgstr "الري بالرش"
+
+msgid "Rainfed"
+msgstr "بعلي (مطري)"
+
+msgid "Parcel / Block Name"
+msgstr "اسم القطعة / الحوض"
+
+msgid "Land Parcels"
+msgstr "القطع الزراعية"
+
+msgid "Worker Name"
+msgstr "اسم العامل"
+
+msgid "Spraying"
+msgstr "الرش"
+
+msgid "Pruning"
+msgstr "التقليم"
+
+msgid "Harvest"
+msgstr "الحصاد"
+
+msgid "Fertilizing"
+msgstr "التسميد"
+
+msgid "Maintenance"
+msgstr "الصيانة"
+
+msgid "Other Operations"
+msgstr "عمليات أخرى"
+
+msgid "Operation / Project Title"
+msgstr "عنوان العملية / المشروع"
+
+msgid "Allocated Budget"
+msgstr "الميزانية المخصّصة"
+
+msgid "Completion (%)"
+msgstr "نسبة الإنجاز (%)"
+
+msgid "Project"
+msgstr "مشروع"
+
+msgid "Projects"
+msgstr "المشاريع"
+
+msgid "Product Status"
+msgstr "حالة المنتج"
+
+msgid "Product Statuses"
+msgstr "حالات المنتجات"
+
+msgid "Season Progress (%)"
+msgstr "تقدّم الموسم (%)"
+
+msgid "Equipment Status"
+msgstr "حالة المعدّات"
+
+msgid "Equipment Statuses"
+msgstr "حالات المعدّات"
+
+msgid "Tool / Equipment Name"
+msgstr "اسم الأداة / المعدّة"
+
+msgid "Equipment & Tools"
+msgstr "المعدّات والأدوات"
+
+msgid "Masked Card Number"
+msgstr "رقم البطاقة المحجوب"
+
+msgid "Account Balance"
+msgstr "رصيد الحساب"
+
+msgid "Primary Account"
+msgstr "الحساب الرئيسي"
+
+msgid "Bank Card"
+msgstr "البطاقة البنكية"
+
+msgid "Bank Cards"
+msgstr "البطاقات البنكية"
+
+msgid "Income / Deposit"
+msgstr "إيراد / إيداع"
+
+msgid "Expense / Withdrawal"
+msgstr "مصروف / سحب"
+
+msgid "Harvest Sale"
+msgstr "بيع الحصاد"
+
+msgid "Labor Wages"
+msgstr "أجور العمالة"
+
+msgid "Pesticides & Crop Protection"
+msgstr "المبيدات ووقاية المحاصيل"
+
+msgid "Fertilizer & Nutrition"
+msgstr "الأسمدة وتغذية النبات"
+
+msgid "Water & Irrigation"
+msgstr "المياه والري"
+
+msgid "Equipment & Repairs"
+msgstr "المعدّات والإصلاحات"
+
+msgid "Insurance & Admin"
+msgstr "التأمين والشؤون الإدارية"
+
+msgid "Other"
+msgstr "أخرى"
+
+msgid "Date & Time"
+msgstr "التاريخ والوقت"
+
+msgid "Financial Transaction"
+msgstr "معاملة مالية"
+
+msgid "Financial Transactions"
+msgstr "المعاملات المالية"
+
+msgid "Info"
+msgstr "معلومة"
+
+msgid "Success"
+msgstr "نجاح"
+
+msgid "Warning"
+msgstr "تحذير"
+
+msgid "High Priority"
+msgstr "أولوية قصوى"
+
+msgid "Orchard Alert"
+msgstr "تنبيه البستان"
+
+msgid "Orchard Alerts"
+msgstr "تنبيهات البستان"
+
+msgid "Orchard Event"
+msgstr "حدث البستان"
+
+msgid "Activity Chronicle"
+msgstr "سجل الأنشطة"
+
+msgid "Jan"
+msgstr "يناير"
+
+msgid "Feb"
+msgstr "فبراير"
+
+msgid "Mar"
+msgstr "مارس"
+
+msgid "Apr"
+msgstr "أبريل"
+
+msgid "May"
+msgstr "مايو"
+
+msgid "Jun"
+msgstr "يونيو"
+
+msgid "Jul"
+msgstr "يوليو"
+
+msgid "Aug"
+msgstr "أغسطس"
+
+msgid "Sep"
+msgstr "سبتمبر"
+
+msgid "Oct"
+msgstr "أكتوبر"
+
+msgid "Nov"
+msgstr "نوفمبر"
+
+msgid "Dec"
+msgstr "ديسمبر"
+
+msgid "Mon"
+msgstr "الإثنين"
+
+msgid "Tue"
+msgstr "الثلاثاء"
+
+msgid "Wed"
+msgstr "الأربعاء"
+
+msgid "Thu"
+msgstr "الخميس"
+
+msgid "Fri"
+msgstr "الجمعة"
+
+msgid "Sat"
+msgstr "السبت"
+
+msgid "Sun"
+msgstr "الأحد"
+
+#, python-format
+msgid "%(name)s Orchard"
+msgstr "بستان %(name)s"
+
+msgid "Welcome to Classic Orchard"
+msgstr "مرحبًا بك في البستان الكلاسيكي"
+
+msgid "Register your land parcels, team, crops, and financial ledger so analytics and climate advisories stay live."
+msgstr "سجّل القطع الزراعية، والفريق، والمحاصيل، والسجل المالي لتظل التحليلات والتوصيات المناخية محدثة لحظيًا."
+
+msgid "Onboarding"
+msgstr "التهيئة الأولية"
+
+#, python-format
+msgid "Workspace '%(farm)s' was created."
+msgstr "تم إنشاء مساحة العمل «%(farm)s»."
+
+msgid "Income"
+msgstr "إيراد"
+
+msgid "Expense"
+msgstr "مصروف"
+
+#, python-format
+msgid "Recorded %(kind)s '%(title)s' (%(amount)s %(currency)s)"
+msgstr "تم تسجيل %(kind)s «%(title)s» (%(amount)s %(currency)s)"
+
+#, python-format
+msgid "Million %(currency)s"
+msgstr "مليون %(currency)s"
+
+msgid "Operations Count"
+msgstr "عدد العمليات"
+
+msgid "Clear to partly cloudy"
+msgstr "صافٍ إلى غائم جزئيًا"
+
+msgid "Frost Warning"
+msgstr "تحذير من الصقيع"
+
+msgid "Overnight Watch"
+msgstr "مراقبة ليلية"
+
+msgid "Safe"
+msgstr "آمن"
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone spraying to calm early morning hours."
+msgstr "سرعة الرياح (%(wind)s كم/س) تتجاوز الحد الآمن للرش؛ يُنصح بتأجيل الرش إلى ساعات الصباح الباكر الهادئة."
+
+msgid "Overnight temperatures may dip near freezing; protect young saplings and check irrigation lines."
+msgstr "قد تنخفض درجات الحرارة ليلًا قرب نقطة التجمد؛ احمِ الشتلات الصغيرة وتفقّد خطوط الري."
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable for spraying, pruning, and irrigation."
+msgstr "سرعة الرياح (%(wind)s كم/س) والأحوال الجوية الحالية مواتية لأعمال الرش والتقليم والري."
+
+msgid "You do not have permission to manage land parcels."
+msgstr "ليس لديك صلاحية لإدارة القطع الزراعية."
+
+#, python-format
+msgid "Parcel '%(name)s' was registered."
+msgstr "تم تسجيل القطعة الزراعية «%(name)s»."
+
+#, python-format
+msgid "Parcel '%(name)s' saved successfully."
+msgstr "تم حفظ القطعة الزراعية «%(name)s» بنجاح."
+
+msgid "Please check the land parcel details and try again."
+msgstr "يُرجى التحقّق من بيانات القطعة الزراعية والمحاولة مجددًا."
+
+msgid "You do not have permission to edit land parcels."
+msgstr "ليس لديك صلاحية لتعديل القطع الزراعية."
+
+#, python-format
+msgid "Parcel '%(name)s' was updated."
+msgstr "تم تحديث القطعة الزراعية «%(name)s»."
+
+msgid "Parcel updated successfully."
+msgstr "تم تحديث القطعة الزراعية بنجاح."
+
+#, python-format
+msgid "Edit Parcel: %(name)s"
+msgstr "تعديل القطعة الزراعية: %(name)s"
+
+msgid "You do not have permission to delete land parcels."
+msgstr "ليس لديك صلاحية لحذف القطع الزراعية."
+
+#, python-format
+msgid "Parcel '%(name)s' was deleted."
+msgstr "تم حذف القطعة الزراعية «%(name)s»."
+
+#, python-format
+msgid "Parcel '%(name)s' deleted."
+msgstr "حُذفت القطعة الزراعية «%(name)s»."
+
+msgid "You do not have permission to manage workers."
+msgstr "ليس لديك صلاحية لإدارة العمّال."
+
+#, python-format
+msgid "Worker '%(name)s' was added."
+msgstr "تمت إضافة العامل «%(name)s»."
+
+#, python-format
+msgid "Worker '%(name)s' saved successfully."
+msgstr "تم حفظ بيانات العامل «%(name)s» بنجاح."
+
+msgid "Please check the worker details and try again."
+msgstr "يُرجى التحقّق من بيانات العامل والمحاولة مجددًا."
+
+msgid "You do not have permission to edit workers."
+msgstr "ليس لديك صلاحية لتعديل بيانات العمّال."
+
+#, python-format
+msgid "Worker '%(name)s' was updated."
+msgstr "تم تحديث بيانات العامل «%(name)s»."
+
+msgid "Worker updated successfully."
+msgstr "تم تحديث بيانات العامل بنجاح."
+
+#, python-format
+msgid "Edit Worker: %(name)s"
+msgstr "تعديل بيانات العامل: %(name)s"
+
+msgid "You do not have permission to delete workers."
+msgstr "ليس لديك صلاحية لحذف العمّال."
+
+#, python-format
+msgid "Worker '%(name)s' was removed."
+msgstr "تمت إزالة العامل «%(name)s»."
+
+#, python-format
+msgid "Worker '%(name)s' deleted."
+msgstr "تم حذف العامل «%(name)s»."
+
+msgid "You do not have permission to create operations."
+msgstr "ليس لديك صلاحية لإنشاء العمليات."
+
+#, python-format
+msgid "Operation '%(name)s' created (%(pct)s%%)."
+msgstr "تم إنشاء العملية «%(name)s» (%(pct)s%%)."
+
+#, python-format
+msgid "Operation '%(name)s' created successfully."
+msgstr "تم إنشاء العملية «%(name)s» بنجاح."
+
+msgid "Please review the operation details and try again."
+msgstr "يُرجى مراجعة تفاصيل العملية والمحاولة مجددًا."
+
+msgid "You do not have permission to edit operations."
+msgstr "ليس لديك صلاحية لتعديل العمليات."
+
+#, python-format
+msgid "Operation '%(name)s' updated."
+msgstr "تم تحديث العملية «%(name)s»."
+
+msgid "Operation updated successfully."
+msgstr "تم تحديث العملية بنجاح."
+
+#, python-format
+msgid "Edit Operation: %(name)s"
+msgstr "تعديل العملية: %(name)s"
+
+msgid "You do not have permission to delete operations."
+msgstr "ليس لديك صلاحية لحذف العمليات."
+
+#, python-format
+msgid "Operation '%(name)s' deleted."
+msgstr "تم حذف العملية «%(name)s»."
+
+msgid "You do not have permission to manage products."
+msgstr "ليس لديك صلاحية لإدارة المنتجات."
+
+#, python-format
+msgid "Product '%(name)s' registered."
+msgstr "تم تسجيل المنتج «%(name)s»."
+
+#, python-format
+msgid "Product '%(name)s' saved successfully."
+msgstr "تم حفظ المنتج «%(name)s» بنجاح."
+
+msgid "Please check the product details and try again."
+msgstr "يُرجى التحقّق من بيانات المنتج والمحاولة مجددًا."
+
+msgid "You do not have permission to edit products."
+msgstr "ليس لديك صلاحية لتعديل المنتجات."
+
+#, python-format
+msgid "Product '%(name)s' updated."
+msgstr "تم تحديث المنتج «%(name)s»."
+
+msgid "Product updated successfully."
+msgstr "تم تحديث المنتج بنجاح."
+
+#, python-format
+msgid "Edit Product: %(name)s"
+msgstr "تعديل المنتج: %(name)s"
+
+msgid "You do not have permission to delete products."
+msgstr "ليس لديك صلاحية لحذف المنتجات."
+
+#, python-format
+msgid "Product '%(name)s' deleted."
+msgstr "تم حذف المنتج «%(name)s»."
+
+msgid "You do not have permission to manage equipment."
+msgstr "ليس لديك صلاحية لإدارة المعدّات."
+
+#, python-format
+msgid "Equipment '%(name)s' added."
+msgstr "تمت إضافة المعدّة «%(name)s»."
+
+#, python-format
+msgid "Equipment '%(name)s' saved successfully."
+msgstr "تم حفظ المعدّة «%(name)s» بنجاح."
+
+msgid "Please check the equipment details and try again."
+msgstr "يُرجى التحقّق من بيانات المعدّة والمحاولة مجددًا."
+
+msgid "You do not have permission to edit equipment."
+msgstr "ليس لديك صلاحية لتعديل المعدّات."
+
+#, python-format
+msgid "Equipment '%(name)s' updated."
+msgstr "تم تحديث المعدّة «%(name)s»."
+
+msgid "Equipment updated successfully."
+msgstr "تم تحديث المعدّة بنجاح."
+
+#, python-format
+msgid "Edit Equipment: %(name)s"
+msgstr "تعديل المعدّة: %(name)s"
+
+msgid "You do not have permission to delete equipment."
+msgstr "ليس لديك صلاحية لحذف المعدّات."
+
+#, python-format
+msgid "Equipment '%(name)s' removed."
+msgstr "تمت إزالة المعدّة «%(name)s»."
+
+#, python-format
+msgid "Equipment '%(name)s' deleted."
+msgstr "تم حذف المعدّة «%(name)s»."
+
+msgid "You do not have permission to manage bank cards."
+msgstr "ليس لديك صلاحية لإدارة البطاقات البنكية."
+
+#, python-format
+msgid "Bank account '%(name)s' registered."
+msgstr "تم تسجيل الحساب البنكي «%(name)s»."
+
+#, python-format
+msgid "Bank card '%(name)s' saved securely (masked)."
+msgstr "تم حفظ البطاقة البنكية «%(name)s» بأمان (بصيغة محجوبة)."
+
+msgid "Please check the bank card details and try again."
+msgstr "يُرجى التحقّق من بيانات البطاقة البنكية والمحاولة مجددًا."
+
+msgid "You do not have permission to edit bank cards."
+msgstr "ليس لديك صلاحية لتعديل البطاقات البنكية."
+
+#, python-format
+msgid "Bank account '%(name)s' updated."
+msgstr "تم تحديث الحساب البنكي «%(name)s»."
+
+msgid "Bank card updated successfully."
+msgstr "تم تحديث البطاقة البنكية بنجاح."
+
+#, python-format
+msgid "Edit Card: %(name)s"
+msgstr "تعديل البطاقة: %(name)s"
+
+msgid "You do not have permission to delete bank cards."
+msgstr "ليس لديك صلاحية لحذف البطاقات البنكية."
+
+#, python-format
+msgid "Bank account '%(name)s' deleted."
+msgstr "تم حذف الحساب البنكي «%(name)s»."
+
+#, python-format
+msgid "Bank card '%(name)s' deleted."
+msgstr "تم حذف البطاقة البنكية «%(name)s»."
+
+msgid "You do not have permission to record financial transactions."
+msgstr "ليس لديك صلاحية لتسجيل المعاملات المالية."
+
+#, python-format
+msgid "Transaction '%(title)s' recorded in ledger."
+msgstr "تم تسجيل المعاملة «%(title)s» في السجل المالي."
+
+msgid "Please check the transaction details and try again."
+msgstr "يُرجى التحقّق من تفاصيل المعاملة والمحاولة مجددًا."
+
+#, python-format
+msgid "Reminder '%(title)s' added."
+msgstr "تمت إضافة التذكير «%(title)s»."
+
+msgid "New reminder saved successfully."
+msgstr "تم حفظ التذكير الجديد بنجاح."
+
+msgid "Please fill in the reminder title and message."
+msgstr "يُرجى إدخال عنوان التذكير ومحتواه."
+
+msgid "All alerts marked as read."
+msgstr "تم تحديد جميع التنبيهات كمقروءة."
+
+msgid "You do not have access to that orchard workspace."
+msgstr "ليس لديك صلاحية الوصول إلى مساحة عمل البستان هذه."
+
+#, python-format
+msgid "Switched active workspace to '%(farm)s'."
+msgstr "تم تبديل مساحة العمل النشطة إلى «%(farm)s»."
+
+#, python-format
+msgid "New orchard workspace '%(farm)s' created and activated."
+msgstr "تم إنشاء مساحة عمل البستان الجديدة «%(farm)s» وتفعيلها."
+
+msgid "Please verify the new orchard workspace details."
+msgstr "يُرجى التحقّق من بيانات مساحة عمل البستان الجديدة."
+
+msgid "Only owners or managers can update farm settings."
+msgstr "يقتصر تحديث إعدادات المزرعة على المالكين أو المديرين."
+
+#, python-format
+msgid "Farm settings for '%(farm)s' were updated."
+msgstr "تم تحديث إعدادات المزرعة لـ «%(farm)s»."
+
+msgid "Farm settings saved successfully."
+msgstr "تم حفظ إعدادات المزرعة بنجاح."
+
+msgid "Only owners or managers can manage team members."
+msgstr "تقتصر إدارة أعضاء الفريق على المالكين أو المديرين."
+
+#, python-format
+msgid "Member '%(user)s' assigned role %(role)s."
+msgstr "تم تعيين الدور «%(role)s» للعضو «%(user)s»."
+
+#, python-format
+msgid "Team membership for '%(user)s' saved."
+msgstr "تم حفظ عضوية الفريق لـ «%(user)s»."
+
+msgid "New API key generated. Copy it now as it will not be shown again."
+msgstr "تم توليد مفتاح API جديد. انسخه الآن لأنه لن يُعرض مرة أخرى."
+
+msgid "API key revoked."
+msgstr "تم إلغاء مفتاح API."
+
+msgid "Date"
+msgstr "التاريخ"
+
+msgid "Type"
+msgstr "النوع"
+
+#, python-format
+msgid "Amount (%(currency)s)"
+msgstr "المبلغ (%(currency)s)"
+
+msgid "Card"
+msgstr "بطاقة"
+
+msgid "Cash"
+msgstr "نقدي"
+
+msgid "Section"
+msgstr "القسم"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Amount / Budget"
+msgstr "المبلغ / الميزانية"

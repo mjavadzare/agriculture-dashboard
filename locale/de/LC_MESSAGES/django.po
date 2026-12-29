@@ -1,0 +1,1839 @@
+# Classic Orchard Management Platform — German translation.
+# Copyright (C) 2026 Classic Orchard
+msgid ""
+msgstr ""
+"Project-Id-Version: Classic Orchard 2.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 18:26+0330\n"
+"PO-Revision-Date: 2026-12-29 18:30+0000\n"
+"Last-Translator: Classic Orchard i18n Team\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "First Name"
+msgstr "Vorname"
+
+msgid "Last Name"
+msgstr "Nachname"
+
+msgid "Email Address"
+msgstr "E-Mail-Adresse"
+
+msgid "Username"
+msgstr "Benutzername"
+
+msgid "Orchard / Farm Name"
+msgstr "Name des Obstgartens / Betriebs"
+
+msgid "This email address is already registered."
+msgstr "Diese E-Mail-Adresse ist bereits registriert."
+
+msgid "This username is already taken."
+msgstr "Dieser Benutzername ist bereits vergeben."
+
+msgid "Username or Email Address"
+msgstr "Benutzername oder E-Mail-Adresse"
+
+msgid "New Password"
+msgstr "Neues Passwort"
+
+msgid "Confirm New Password"
+msgstr "Neues Passwort bestätigen"
+
+msgid "The two password fields did not match."
+msgstr "Die beiden Passwortfelder stimmen nicht überein."
+
+msgid "Password Reset — Classic Orchard Management"
+msgstr "Passwort zurücksetzen — Classic Orchard Management"
+
+#, python-format
+msgid ""
+"Hello,\n"
+"\n"
+"A password reset was requested for your Classic Orchard account.\n"
+"Click the secure single-use link below to choose a new password:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"If you did not request this, you can safely ignore this email.\n"
+msgstr ""
+"Guten Tag,\n"
+"\n"
+"für Ihr Classic Orchard-Konto wurde das Zurücksetzen des Passworts angefordert.\n"
+"Klicken Sie auf den folgenden sicheren Einmallink, um ein neues Passwort festzulegen:\n"
+"\n"
+"%(url)s\n"
+"\n"
+"Falls Sie diese Anfrage nicht gestellt haben, können Sie diese E-Mail einfach ignorieren.\n"
+
+msgid "Invalid username or password. Please try again."
+msgstr "Ungültiger Benutzername oder ungültiges Passwort. Bitte versuchen Sie es erneut."
+
+msgid "You have been signed out successfully."
+msgstr "Sie wurden erfolgreich abgemeldet."
+
+msgid "That username or email address is already registered."
+msgstr "Dieser Benutzername oder diese E-Mail-Adresse ist bereits registriert."
+
+msgid "Your account and orchard workspace have been created. Please sign in."
+msgstr "Ihr Konto und Ihr Obstgarten-Arbeitsbereich wurden erstellt. Bitte melden Sie sich an."
+
+msgid "Please review and fix the errors in the registration form."
+msgstr "Bitte prüfen und korrigieren Sie die Fehler im Registrierungsformular."
+
+msgid "If an active account matches that identifier, a password reset link has been emailed."
+msgstr "Falls ein aktives Konto zu dieser Angabe existiert, wurde ein Link zum Zurücksetzen des Passworts per E-Mail gesendet."
+
+msgid "The password reset link is invalid or has expired."
+msgstr "Der Link zum Zurücksetzen des Passworts ist ungültig oder abgelaufen."
+
+msgid "Your password has been updated. Please sign in with your new password."
+msgstr "Ihr Passwort wurde aktualisiert. Bitte melden Sie sich mit Ihrem neuen Passwort an."
+
+msgid "Classic Orchard Administration"
+msgstr "Classic Orchard-Administration"
+
+msgid "Orchard Platform Admin Panel"
+msgstr "Administrationsbereich der Obstgarten-Plattform"
+
+msgid "Reset your Classic Orchard account password"
+msgstr "Passwort Ihres Classic Orchard-Kontos zurücksetzen"
+
+msgid "Password Recovery"
+msgstr "Passwortwiederherstellung"
+
+msgid "Orchard Management"
+msgstr "Obstgarten-Verwaltung"
+
+msgid "Back to Sign In"
+msgstr "Zurück zur Anmeldung"
+
+msgid "Toggle light and dark theme"
+msgstr "Zwischen hellem und dunklem Design wechseln"
+
+msgid "Enter your username or email to receive a secure single-use reset link."
+msgstr "Geben Sie Ihren Benutzernamen oder Ihre E-Mail-Adresse ein, um einen sicheren Einmallink zum Zurücksetzen zu erhalten."
+
+msgid "Send Reset Link"
+msgstr "Link zum Zurücksetzen senden"
+
+msgid "Remembered your password?"
+msgstr "Passwort wieder eingefallen?"
+
+msgid "Sign In"
+msgstr "Anmelden"
+
+msgid "Classic Orchard Commercial Platform"
+msgstr "Classic Orchard – Gewerbliche Obstgarten-Plattform"
+
+msgid "Ancient Persian Chaharbagh"
+msgstr "Historischer persischer Chaharbagh-Garten"
+
+msgid "Ancient Persian Chaharbagh garden and limestone water channels"
+msgstr "Historischer persischer Chaharbagh-Garten mit Wasserkanälen aus Kalkstein"
+
+msgid "Orchard Crest"
+msgstr "Obstgarten-Wappen"
+
+msgid "Secure Account Recovery"
+msgstr "Sichere Kontowiederherstellung"
+
+msgid "Protecting your estate data is our foremost priority."
+msgstr "Der Schutz Ihrer Betriebsdaten hat für uns oberste Priorität."
+
+msgid "Reset tokens are cryptographically hashed, time-limited, and invalidated immediately after use."
+msgstr "Zurücksetzungs-Token werden kryptografisch gehasht, zeitlich begrenzt und unmittelbar nach Verwendung ungültig gemacht."
+
+msgid "Sign in to Classic Orchard Management"
+msgstr "Bei Classic Orchard Management anmelden"
+
+msgid "Back to Dashboard"
+msgstr "Zurück zum Dashboard"
+
+msgid "Sign In to Estate Ledger"
+msgstr "Beim Gutsbuch anmelden"
+
+msgid "Access your orchard operations, workforce, finances, and climate observatory."
+msgstr "Greifen Sie auf Ihre Maßnahmen, Fachkräfte, Finanzen und das Klima-Observatorium zu."
+
+msgid "Enter your username or email"
+msgstr "Benutzername oder E-Mail-Adresse eingeben"
+
+msgid "Password"
+msgstr "Passwort"
+
+msgid "Forgot password?"
+msgstr "Passwort vergessen?"
+
+msgid "Show password"
+msgstr "Passwort anzeigen"
+
+msgid "New to Classic Orchard?"
+msgstr "Neu bei Classic Orchard?"
+
+msgid "Create an account"
+msgstr "Konto erstellen"
+
+#, python-format
+msgid "Crafted with love by %(author)s for his dear father."
+msgstr "Mit Liebe von %(author)s für seinen lieben Vater geschaffen."
+
+msgid "Orchard Landscape"
+msgstr "Obstgarten-Landschaft"
+
+msgid "Golden hour terraced orchard in the mountains"
+msgstr "Terrassierter Obstgarten in den Bergen zur goldenen Stunde"
+
+msgid "Classic Estate Ledger"
+msgstr "Klassisches Gutsbuch"
+
+msgid "The timeless harmony of a Persian garden, captured in a precise modern ledger."
+msgstr "Die zeitlose Harmonie eines persischen Gartens, eingefangen in einem präzisen modernen Finanzbuch."
+
+msgid "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace."
+msgstr "Verwalten Sie Parzellen, Fachkräfte, saisonale Ernten, Finanzkonten und das lokale Klima in einem ruhigen, klaren Arbeitsbereich."
+
+msgid "Choose a new password for your Classic Orchard account"
+msgstr "Wählen Sie ein neues Passwort für Ihr Classic Orchard-Konto"
+
+msgid "Set New Password"
+msgstr "Neues Passwort festlegen"
+
+msgid "Choose a strong password (at least 8 characters) for your account."
+msgstr "Wählen Sie ein sicheres Passwort (mindestens 8 Zeichen) für Ihr Konto."
+
+msgid "Min 8 characters"
+msgstr "Mind. 8 Zeichen"
+
+msgid "Repeat password"
+msgstr "Passwort wiederholen"
+
+msgid "Save New Password"
+msgstr "Neues Passwort speichern"
+
+msgid "Account Protection"
+msgstr "Kontoschutz"
+
+msgid "Secure access to your orchard ledger anytime, anywhere."
+msgstr "Sicherer Zugriff auf Ihr Obstgarten-Finanzbuch – jederzeit und überall."
+
+msgid "Once your new password is saved, this reset link expires automatically."
+msgstr "Sobald Ihr neues Passwort gespeichert ist, verliert dieser Link automatisch seine Gültigkeit."
+
+msgid "Create a Classic Orchard workspace account"
+msgstr "Ein Classic Orchard-Arbeitsbereichskonto erstellen"
+
+msgid "Sign Up"
+msgstr "Registrieren"
+
+msgid "Create Account"
+msgstr "Konto erstellen"
+
+msgid "Enter your details to automatically provision your private orchard workspace."
+msgstr "Geben Sie Ihre Daten ein, um Ihren privaten Obstgarten-Arbeitsbereich automatisch einzurichten."
+
+msgid "Orchard / Farm Name (optional)"
+msgstr "Name des Obstgartens / Betriebs (optional)"
+
+msgid "Confirm Password"
+msgstr "Passwort bestätigen"
+
+msgid "Create Workspace Account"
+msgstr "Arbeitsbereichskonto erstellen"
+
+msgid "Already have an account?"
+msgstr "Sie haben bereits ein Konto?"
+
+msgid "Ancient Persian Garden Pavilion"
+msgstr "Historischer persischer Gartenpavillon"
+
+msgid "Ancient Persian stone pavilion and reflecting pool"
+msgstr "Historischer persischer Steinpavillon mit Spiegelbecken"
+
+msgid "Every abundant harvest begins with disciplined stewardship and clarity."
+msgstr "Jede reiche Ernte beginnt mit sorgfältiger Bewirtschaftung und Klarheit."
+
+msgid "A calm, timeless commercial platform built for orchard owners and modern agricultural teams worldwide."
+msgstr "Eine ruhige, zeitlose Plattform für Obstgartenbesitzer und moderne landwirtschaftliche Teams weltweit."
+
+msgid "Classic multi-tenant orchard management platform for operations, workforce, finances, and climate."
+msgstr "Klassische mandantenfähige Obstgarten-Plattform für Maßnahmen, Fachkräfte, Finanzen und Klima."
+
+msgid "Classic Orchard"
+msgstr "Klassischer Obstgarten"
+
+msgid "Main Navigation"
+msgstr "Hauptnavigation"
+
+msgid "Close menu"
+msgstr "Menü schließen"
+
+msgid "Active Orchard"
+msgstr "Aktiver Obstgarten"
+
+msgid "Switch active orchard"
+msgstr "Aktiven Obstgarten wechseln"
+
+msgid "Main"
+msgstr "Hauptbereich"
+
+msgid "Dashboard"
+msgstr "Dashboard"
+
+msgid "Registers & Tables"
+msgstr "Register & Tabellen"
+
+msgid "Billing & Ledger"
+msgstr "Abrechnung & Finanzbuch"
+
+msgid "Climate Observatory"
+msgstr "Klima-Observatorium"
+
+msgid "Alerts & Reminders"
+msgstr "Meldungen & Erinnerungen"
+
+msgid "Management & API"
+msgstr "Verwaltung & API"
+
+msgid "Farm, Team & API"
+msgstr "Betrieb, Team & API"
+
+msgid "OpenAPI Docs"
+msgstr "OpenAPI-Dokumentation"
+
+msgid "System Admin"
+msgstr "Systemadministration"
+
+msgid "Sign Out"
+msgstr "Abmelden"
+
+msgid "Open menu"
+msgstr "Menü öffnen"
+
+msgid "Breadcrumb"
+msgstr "Navigationspfad"
+
+msgid "Estate"
+msgstr "Gutshof"
+
+msgid "Today"
+msgstr "Heute"
+
+msgid "Switch to light parchment theme"
+msgstr "Zum hellen Pergament-Design wechseln"
+
+msgid "Switch to orchard night theme"
+msgstr "Zum dunklen Nacht-Design wechseln"
+
+#, python-format
+msgid "%(farm)s Finances"
+msgstr "%(farm)s — Finanzen"
+
+msgid "Manage masked bank accounts, budgets, and live orchard income and expense ledger."
+msgstr "Verwalten Sie maskierte Bankkonten, Budgets sowie das aktuelle Einnahmen- und Ausgaben-Finanzbuch Ihres Obstgartens."
+
+msgid "Treasury & Accounting"
+msgstr "Finanzen & Buchhaltung"
+
+msgid "Billing, Accounts & Financial Ledger"
+msgstr "Abrechnung, Konten & Finanzbuch"
+
+msgid "Log harvest revenue and orchard expenses with atomic account balance updates."
+msgstr "Erfassen Sie Ernteerlöse und Betriebsausgaben mit direkter, konsistenter Kontostandsaktualisierung."
+
+msgid "Export CSV"
+msgstr "CSV exportieren"
+
+msgid "Add Bank Card"
+msgstr "Bankkarte hinzufügen"
+
+msgid "Record Transaction"
+msgstr "Transaktion erfassen"
+
+msgid "Primary Orchard Account"
+msgstr "Hauptkonto des Obstgartens"
+
+msgid "Account Title"
+msgstr "Kontobezeichnung"
+
+msgid "No card added"
+msgstr "Keine Karte hinterlegt"
+
+msgid "Live Balance"
+msgstr "Aktueller Saldo"
+
+msgid "Bank logo"
+msgstr "Banklogo"
+
+msgid "Monthly Income"
+msgstr "Monatliche Einnahmen"
+
+msgid "Total harvest sales & deposits"
+msgstr "Gesamte Ernteerlöse & Einzahlungen"
+
+msgid "Total Account Balance"
+msgstr "Gesamtkontostand"
+
+msgid "Monthly expenses"
+msgstr "Monatliche Ausgaben"
+
+msgid "Registered Bank Accounts"
+msgstr "Registrierte Bankkonten"
+
+msgid "For security, only the final 4 digits are stored (PCI-safe)"
+msgstr "Aus Sicherheitsgründen werden nur die letzten 4 Ziffern gespeichert (PCI-konform)"
+
+msgid "accounts"
+msgstr "Konten"
+
+msgid "Balance"
+msgstr "Kontostand"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Delete this bank card?"
+msgstr "Diese Bankkarte wirklich löschen?"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "No bank cards added yet"
+msgstr "Noch keine Bankkarten hinzugefügt"
+
+msgid "Add your orchard accounts so every transaction automatically balances."
+msgstr "Hinterlegen Sie Ihre Betriebskonten, damit jede Transaktion automatisch verbucht wird."
+
+msgid "General Transaction Ledger"
+msgstr "Allgemeines Transaktionsbuch"
+
+msgid "Verified income and expense entries"
+msgstr "Geprüfte Einnahmen- und Ausgabenbuchungen"
+
+msgid "Entry"
+msgstr "Buchung"
+
+msgid "No transactions recorded yet"
+msgstr "Noch keine Transaktionen erfasst"
+
+msgid "Record your first sale or expense to populate live analytics."
+msgstr "Erfassen Sie Ihren ersten Verkauf oder Ihre erste Ausgabe, um die Live-Auswertungen zu füllen."
+
+msgid "Add Bank Account / Card"
+msgstr "Bankkonto / Karte hinzufügen"
+
+msgid "Account / Holder Title"
+msgstr "Kontobezeichnung / Inhaber"
+
+msgid "Bank Name"
+msgstr "Name der Bank"
+
+msgid "Card Number (only last 4 digits stored)"
+msgstr "Kartennummer (nur die letzten 4 Ziffern werden gespeichert)"
+
+msgid "Opening Balance"
+msgstr "Anfangssaldo"
+
+msgid "Set as primary account"
+msgstr "Als Hauptkonto festlegen"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Save Account"
+msgstr "Konto speichern"
+
+msgid "Record Ledger Transaction"
+msgstr "Buchung im Finanzbuch erfassen"
+
+msgid "Transaction Type"
+msgstr "Transaktionsart"
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "Amount"
+msgstr "Betrag"
+
+msgid "Linked Account / Card"
+msgstr "Verknüpftes Konto / Karte"
+
+msgid "Linked Product"
+msgstr "Verknüpftes Produkt"
+
+msgid "Linked Operation"
+msgstr "Verknüpfte Maßnahme"
+
+msgid "Notes"
+msgstr "Notizen"
+
+msgid "Record Entry"
+msgstr "Buchung speichern"
+
+#, python-format
+msgid "%(farm)s Overview"
+msgstr "%(farm)s — Übersicht"
+
+msgid "Live commercial overview of orchard finances, workforce, operations, and activity chronicle."
+msgstr "Aktuelle betriebswirtschaftliche Übersicht über Finanzen, Fachkräfte, Maßnahmen und Aktivitätschronik des Obstgartens."
+
+msgid "ha"
+msgstr "ha"
+
+#, python-format
+msgid "Welcome, %(user)s"
+msgstr "Willkommen, %(user)s"
+
+#, python-format
+msgid "Live summary of financial balance, workforce readiness, operations, and recent chronicle for %(farm)s."
+msgstr "Aktuelle Übersicht über Finanzsaldo, Einsatzbereitschaft des Teams, Maßnahmen und jüngste Chronik für %(farm)s."
+
+msgid "New Operation"
+msgstr "Neue Maßnahme"
+
+msgid "Financial Ledger"
+msgstr "Finanzbuch"
+
+msgid "Key Orchard Indicators"
+msgstr "Zentrale Betriebskennzahlen"
+
+msgid "Monthly Expenses"
+msgstr "Monatliche Ausgaben"
+
+msgid "vs. last month"
+msgstr "ggü. Vormonat"
+
+msgid "Live"
+msgstr "Live"
+
+msgid "Available Workers"
+msgstr "Verfügbare Mitarbeiter"
+
+msgid "ready for field"
+msgstr "einsatzbereit"
+
+#, python-format
+msgid "Total registered: %(count)s"
+msgstr "Insgesamt registriert: %(count)s"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Completed Operations"
+msgstr "Abgeschlossene Maßnahmen"
+
+#, python-format
+msgid "of %(total)s operations"
+msgstr "von %(total)s Maßnahmen"
+
+msgid "parcels"
+msgstr "Parzellen"
+
+msgid "products"
+msgstr "Produkte"
+
+msgid "Annual Revenue"
+msgstr "Jahresumsatz"
+
+msgid "Net balance"
+msgstr "Nettosaldo"
+
+msgid "Balanced"
+msgstr "Ausgeglichen"
+
+msgid "Live Orchard Analytics"
+msgstr "Aktuelle Obstgarten-Analysen"
+
+msgid "7-Day Work Hours"
+msgstr "Arbeitsstunden (7 Tage)"
+
+msgid "Logged field operation hours"
+msgstr "Erfasste Einsatzstunden im Obstgarten"
+
+msgid "This Week"
+msgstr "Diese Woche"
+
+msgid "Weekly work hours chart"
+msgstr "Diagramm der wöchentlichen Arbeitsstunden"
+
+msgid "6-Month Revenue & Cost"
+msgstr "Umsatz & Kosten (6 Monate)"
+
+#, python-format
+msgid "Measured in %(unit)s"
+msgstr "Angabe in %(unit)s"
+
+msgid "Ledger"
+msgstr "Finanzbuch"
+
+msgid "Monthly revenue and expense chart"
+msgstr "Diagramm der monatlichen Einnahmen und Ausgaben"
+
+msgid "Monthly Operations"
+msgstr "Monatliche Maßnahmen"
+
+msgid "Logged orchard activities (6 mo)"
+msgstr "Erfasste Betriebstätigkeiten (6 Monate)"
+
+msgid "Seasonal"
+msgstr "Saisonal"
+
+msgid "Monthly operations chart"
+msgstr "Diagramm der monatlichen Maßnahmen"
+
+msgid "Operations & Projects Ledger"
+msgstr "Maßnahmen- & Projektverzeichnis"
+
+#, python-format
+msgid "%(done)s of %(total)s operations completed"
+msgstr "%(done)s von %(total)s Maßnahmen abgeschlossen"
+
+msgid "Operation"
+msgstr "Maßnahme"
+
+msgid "Team"
+msgstr "Team"
+
+msgid "Budget"
+msgstr "Budget"
+
+msgid "Progress"
+msgstr "Fortschritt"
+
+msgid "Actions"
+msgstr "Aktionen"
+
+msgid "hrs"
+msgstr "Std."
+
+msgid "Unassigned"
+msgstr "Nicht zugewiesen"
+
+msgid "Completed"
+msgstr "Abgeschlossen"
+
+msgid "In Progress"
+msgstr "In Arbeit"
+
+msgid "Delete this operation?"
+msgstr "Diese Maßnahme wirklich löschen?"
+
+msgid "No operations logged yet"
+msgstr "Noch keine Maßnahmen erfasst"
+
+msgid "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest."
+msgstr "Klicken Sie auf „Neue Maßnahme“, um saisonale Arbeiten wie Baumschnitt, Pflanzenschutz, Bewässerung oder Ernte zu planen."
+
+msgid "Live Orchard Chronicle"
+msgstr "Live-Chronik des Obstgartens"
+
+msgid "Audit trail of recent orchard activity"
+msgstr "Verlauf der jüngsten Aktivitäten im Obstgarten"
+
+#, python-format
+msgid "%(ago)s ago"
+msgstr "vor %(ago)s"
+
+msgid "No activity recorded yet"
+msgstr "Noch keine Aktivitäten protokolliert"
+
+msgid "Every operation or financial transaction will automatically appear in this live chronicle."
+msgstr "Jede Maßnahme und jede Finanztransaktion erscheint automatisch in dieser Live-Chronik."
+
+msgid "Create New Operation"
+msgstr "Neue Maßnahme anlegen"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "Operation Title"
+msgstr "Titel der Maßnahme"
+
+msgid "Land Parcel"
+msgstr "Parzelle"
+
+msgid "Work Hours"
+msgstr "Arbeitsstunden"
+
+#, python-format
+msgid "Completion (0–100%%)"
+msgstr "Fortschritt (0–100 %%)"
+
+msgid "Target Date"
+msgstr "Zieldatum"
+
+msgid "Assigned Team (Workers)"
+msgstr "Zugewiesenes Team (Mitarbeiter)"
+
+msgid "Add workers in the Registers section first."
+msgstr "Fügen Sie zuerst Mitarbeiter im Bereich „Register & Tabellen“ hinzu."
+
+msgid "Save Operation"
+msgstr "Maßnahme speichern"
+
+msgid "Edit Record"
+msgstr "Eintrag bearbeiten"
+
+#, python-format
+msgid "Editing record in %(farm)s"
+msgstr "Eintrag in %(farm)s bearbeiten"
+
+msgid "Back"
+msgstr "Zurück"
+
+msgid "Update Details"
+msgstr "Angaben aktualisieren"
+
+msgid "Changes immediately update your dashboard analytics and ledger."
+msgstr "Änderungen aktualisieren Ihre Dashboard-Analysen und das Finanzbuch unmittelbar."
+
+msgid "Save Changes"
+msgstr "Änderungen speichern"
+
+msgid "Farm Settings"
+msgstr "Betriebseinstellungen"
+
+#, python-format
+msgid "%(farm)s Workspace"
+msgstr "%(farm)s — Arbeitsbereich"
+
+msgid "Manage multi-tenant orchard settings, RBAC team roles, and OpenAPI Bearer tokens."
+msgstr "Verwalten Sie mandantenfähige Betriebseinstellungen, rollenbasierte Teamrechte (RBAC) und OpenAPI-Bearer-Token."
+
+msgid "Multi-Tenant Organization Settings"
+msgstr "Mandantenfähige Organisationseinstellungen"
+
+msgid "Orchard Profile, Team & API Keys"
+msgstr "Obstgarten-Profil, Team & API-Schlüssel"
+
+msgid "Configure coordinates and currency, create new orchard workspaces, assign team roles (RBAC), and connect mobile apps via OpenAPI."
+msgstr "Konfigurieren Sie Koordinaten und Währung, erstellen Sie neue Arbeitsbereiche, weisen Sie Teamrollen (RBAC) zu und binden Sie mobile Apps über OpenAPI an."
+
+msgid "Interactive API Docs"
+msgstr "Interaktive API-Dokumentation"
+
+msgid "Create New Orchard"
+msgstr "Neuen Obstgarten erstellen"
+
+msgid "Your new API token has been issued (shown only once):"
+msgstr "Ihr neues API-Token wurde ausgestellt (wird nur einmal angezeigt):"
+
+msgid "Send header"
+msgstr "Senden Sie den Header"
+
+msgid "and optional"
+msgstr "und optional"
+
+msgid "Active Orchard Profile & Coordinates"
+msgstr "Aktives Obstgarten-Profil & Koordinaten"
+
+msgid "Plan"
+msgstr "Tarif"
+
+msgid "ID"
+msgstr "ID"
+
+msgid "Region"
+msgstr "Region"
+
+msgid "Total Area (ha)"
+msgstr "Gesamtfläche (ha)"
+
+msgid "Latitude"
+msgstr "Breitengrad"
+
+msgid "Longitude"
+msgstr "Längengrad"
+
+msgid "Currency"
+msgstr "Währung"
+
+msgid "Monthly Budget Cap"
+msgstr "Monatliche Budgetobergrenze"
+
+msgid "Save Orchard Settings"
+msgstr "Obstgarten-Einstellungen speichern"
+
+msgid "Only owners or operations managers can edit orchard settings."
+msgstr "Nur Eigentümer oder Betriebsleiter können Obstgarten-Einstellungen bearbeiten."
+
+msgid "Orchard Team & Access Control (RBAC)"
+msgstr "Team & Zugriffskontrolle (RBAC)"
+
+#, python-format
+msgid "Authorized members for %(farm)s"
+msgstr "Autorisierte Mitglieder für %(farm)s"
+
+msgid "members"
+msgstr "Mitglieder"
+
+msgid "Member Username or Email"
+msgstr "Benutzername oder E-Mail-Adresse des Mitglieds"
+
+msgid "Role & Access Level"
+msgstr "Rolle & Zugriffsstufe"
+
+msgid "Add / Update Member"
+msgstr "Mitglied hinzufügen / aktualisieren"
+
+msgid "API Access Keys (Mobile & Integrations)"
+msgstr "API-Zugriffsschlüssel (Mobil & Integrationen)"
+
+msgid "Keys are stored hashed and authenticate via Bearer Auth"
+msgstr "Schlüssel werden gehasht gespeichert und per Bearer-Authentifizierung geprüft"
+
+msgid "Revoke"
+msgstr "Widerrufen"
+
+msgid "New Key Title"
+msgstr "Titel des neuen Schlüssels"
+
+msgid "Issue API Key"
+msgstr "API-Schlüssel ausstellen"
+
+msgid "Create New Orchard Workspace"
+msgstr "Neuen Obstgarten-Arbeitsbereich erstellen"
+
+msgid "Create Workspace"
+msgstr "Arbeitsbereich erstellen"
+
+msgid "Please review and fix the following errors:"
+msgstr "Bitte prüfen und beheben Sie die folgenden Fehler:"
+
+#, python-format
+msgid "%(farm)s Alerts"
+msgstr "%(farm)s — Meldungen"
+
+msgid "Manage climate, irrigation, spraying, and equipment reminders for your orchard."
+msgstr "Verwalten Sie Klima-, Bewässerungs-, Pflanzenschutz- und Geräteerinnerungen für Ihren Obstgarten."
+
+msgid "Proactive Monitoring"
+msgstr "Vorausschauende Überwachung"
+
+msgid "Operational Alerts & Reminders"
+msgstr "Betriebliche Meldungen & Erinnerungen"
+
+#, python-format
+msgid "Track seasonal irrigation, spraying, maintenance, and financial reminders for %(farm)s."
+msgstr "Behalten Sie saisonale Bewässerungs-, Pflanzenschutz-, Wartungs- und Finanzerinnerungen für %(farm)s im Blick."
+
+msgid "Mark all as read"
+msgstr "Alle als gelesen markieren"
+
+msgid "New Reminder"
+msgstr "Neue Erinnerung"
+
+msgid "Alerts & Reminders Feed"
+msgstr "Meldungs- & Erinnerungsübersicht"
+
+#, python-format
+msgid "%(unread)s unread of %(total)s alerts"
+msgstr "%(unread)s ungelesen von %(total)s Meldungen"
+
+msgid "unread"
+msgstr "ungelesen"
+
+msgid "All caught up"
+msgstr "Alles auf dem neuesten Stand"
+
+msgid "Mark Read"
+msgstr "Als gelesen markieren"
+
+msgid "No alerts or reminders yet"
+msgstr "Noch keine Meldungen oder Erinnerungen"
+
+msgid "Create reminders for spraying windows, equipment maintenance, or seasonal deadlines."
+msgstr "Erstellen Sie Erinnerungen für Spritzfenster, Gerätewartungen oder saisonale Termine."
+
+msgid "Create New Reminder"
+msgstr "Neue Erinnerung erstellen"
+
+msgid "Alert Title"
+msgstr "Titel der Meldung"
+
+msgid "Severity"
+msgstr "Dringlichkeit"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Save Reminder"
+msgstr "Erinnerung speichern"
+
+msgid "Select language"
+msgstr "Sprache auswählen"
+
+#, python-format
+msgid "%(farm)s Registers"
+msgstr "%(farm)s — Register"
+
+msgid "Manage land parcels, orchard workforce, crops, and agricultural equipment registers."
+msgstr "Verwalten Sie Register für Parzellen, Fachkräfte, Kulturen und landwirtschaftliche Ausrüstung."
+
+msgid "Unified Resource Archive"
+msgstr "Zentrales Ressourcenarchiv"
+
+msgid "Parcels, Workforce, Crops & Equipment"
+msgstr "Parzellen, Fachkräfte, Kulturen & Ausrüstung"
+
+#, python-format
+msgid "Add, edit, search, and export CSV records for all assets of %(farm)s."
+msgstr "Erfassen, bearbeiten, durchsuchen und exportieren Sie alle Bestände von %(farm)s als CSV."
+
+msgid "Worker"
+msgstr "Mitarbeiter"
+
+msgid "Product"
+msgstr "Produkt"
+
+msgid "Equipment"
+msgstr "Ausrüstung"
+
+msgid "Search parcels, workers, skills, products, or tools..."
+msgstr "Parzellen, Mitarbeiter, Qualifikationen, Produkte oder Geräte durchsuchen …"
+
+msgid "Search registers"
+msgstr "Register durchsuchen"
+
+msgid "Filter registers"
+msgstr "Register filtern"
+
+msgid "All Registers"
+msgstr "Alle Register"
+
+msgid "Parcels"
+msgstr "Parzellen"
+
+msgid "Workers"
+msgstr "Mitarbeiter"
+
+msgid "Products"
+msgstr "Produkte"
+
+msgid "Land Parcels & Blocks"
+msgstr "Parzellen & Flurstücke"
+
+msgid "Area, primary crop, tree count, and irrigation method per block"
+msgstr "Fläche, Hauptkultur, Baumbestand und Bewässerungsart je Flurstück"
+
+msgid "Parcel Name"
+msgstr "Parzellenname"
+
+msgid "Primary Crop"
+msgstr "Hauptkultur"
+
+msgid "Area (ha)"
+msgstr "Fläche (ha)"
+
+msgid "Trees"
+msgstr "Bäume"
+
+msgid "Irrigation"
+msgstr "Bewässerung"
+
+msgid "Soil"
+msgstr "Boden"
+
+msgid "Delete this parcel?"
+msgstr "Diese Parzelle wirklich löschen?"
+
+msgid "No land parcels registered"
+msgstr "Keine Parzellen registriert"
+
+msgid "Add orchard blocks to link crops and operations accurately."
+msgstr "Fügen Sie Flurstücke hinzu, um Kulturen und Maßnahmen präzise zuzuordnen."
+
+msgid "Workforce & Specialists"
+msgstr "Fachkräfte & Team"
+
+msgid "Contact info, skills, daily wages, and availability"
+msgstr "Kontaktdaten, Qualifikationen, Tagessätze und Verfügbarkeit"
+
+msgid "registered"
+msgstr "registriert"
+
+msgid "Name & Phone"
+msgstr "Name & Telefon"
+
+msgid "Skill / Role"
+msgstr "Qualifikation / Rolle"
+
+msgid "Daily Wage"
+msgstr "Tagessatz"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Last Collaboration"
+msgstr "Letzter Einsatz"
+
+msgid "Available"
+msgstr "Verfügbar"
+
+msgid "Unavailable"
+msgstr "Nicht verfügbar"
+
+msgid "Delete this worker?"
+msgstr "Diesen Mitarbeiter wirklich löschen?"
+
+msgid "No workers registered"
+msgstr "Keine Mitarbeiter registriert"
+
+msgid "Add your orchard team to assign them to seasonal operations."
+msgstr "Erfassen Sie Ihr Team, um Mitarbeiter saisonalen Maßnahmen zuzuweisen."
+
+msgid "Products & Crops"
+msgstr "Produkte & Kulturen"
+
+msgid "Allocated budget, yield forecast, and seasonal growth progress"
+msgstr "Zugewiesenes Budget, Ertragsprognose und saisonaler Wachstumsfortschritt"
+
+msgid "Est. Yield"
+msgstr "Erwarteter Ertrag"
+
+msgid "Season Progress"
+msgstr "Saisonfortschritt"
+
+msgid "Whole Orchard"
+msgstr "Gesamter Obstgarten"
+
+msgid "kg"
+msgstr "kg"
+
+msgid "Growth"
+msgstr "Wachstum"
+
+msgid "Delete this product?"
+msgstr "Dieses Produkt wirklich löschen?"
+
+msgid "No products registered"
+msgstr "Keine Produkte registriert"
+
+msgid "Register orchard crops to track yield estimates and budgets."
+msgstr "Erfassen Sie Ihre Kulturen, um Ertragsprognosen und Budgets zu verfolgen."
+
+msgid "Equipment & Machinery Inventory"
+msgstr "Maschinen- & Gerätebestand"
+
+msgid "Stock quantities and maintenance condition"
+msgstr "Stückzahlen und Wartungszustand"
+
+msgid "items"
+msgstr "Einträge"
+
+msgid "Quantity"
+msgstr "Menge"
+
+msgid "Condition"
+msgstr "Zustand"
+
+msgid "Central Barn"
+msgstr "Hauptscheune"
+
+msgid "Delete this equipment?"
+msgstr "Diese Ausrüstung wirklich löschen?"
+
+msgid "No equipment registered"
+msgstr "Keine Ausrüstung registriert"
+
+msgid "Record sprayers, pumps, and orchard machinery here."
+msgstr "Erfassen Sie hier Sprühgeräte, Pumpen und Obstbaumaschinen."
+
+msgid "Add Land Parcel"
+msgstr "Parzelle hinzufügen"
+
+msgid "Tree Count"
+msgstr "Anzahl der Bäume"
+
+msgid "Irrigation Method"
+msgstr "Bewässerungsart"
+
+msgid "Soil Texture"
+msgstr "Bodenart"
+
+msgid "Save Parcel"
+msgstr "Parzelle speichern"
+
+msgid "Add Worker"
+msgstr "Mitarbeiter hinzufügen"
+
+msgid "Full Name"
+msgstr "Vollständiger Name"
+
+msgid "Phone Number"
+msgstr "Telefonnummer"
+
+msgid "Available for work"
+msgstr "Für Einsätze verfügbar"
+
+msgid "Save Worker"
+msgstr "Mitarbeiter speichern"
+
+msgid "Add Product"
+msgstr "Produkt hinzufügen"
+
+msgid "Product Name"
+msgstr "Produktname"
+
+msgid "Estimated Yield (kg)"
+msgstr "Geschätzter Ertrag (kg)"
+
+#, python-format
+msgid "Season Progress (%%)"
+msgstr "Saisonfortschritt (%%)"
+
+msgid "Save Product"
+msgstr "Produkt speichern"
+
+msgid "Add Equipment"
+msgstr "Ausrüstung hinzufügen"
+
+msgid "Equipment Name"
+msgstr "Bezeichnung der Ausrüstung"
+
+msgid "Save Equipment"
+msgstr "Ausrüstung speichern"
+
+#, python-format
+msgid "%(farm)s Climate"
+msgstr "%(farm)s — Klima"
+
+msgid "Real-time agro-climate metrics, Growing Degree Days (GDD), frost status, and spraying wind advisories."
+msgstr "Echtzeit-Agrarklimadaten, Wachstumsgradtage (GDD), Froststatus und Windhinweise für Pflanzenschutzmaßnahmen."
+
+msgid "Hyperlocal Agro-Meteorology"
+msgstr "Lokale Agrarmeteorologie"
+
+#, python-format
+msgid "Climate Observatory — %(farm)s"
+msgstr "Klima-Observatorium — %(farm)s"
+
+msgid "Atmospheric conditions, wind speed, thermal growth units (GDD), and safe spraying & irrigation windows."
+msgstr "Witterungsbedingungen, Windgeschwindigkeit, Wachstumsgradtage (GDD) sowie sichere Zeitfenster für Pflanzenschutz und Bewässerung."
+
+msgid "Baseline climate data (OpenWeather API key not set)"
+msgstr "Basis-Klimadaten (kein OpenWeather-API-Schlüssel konfiguriert)"
+
+msgid "Live spatially cached feed"
+msgstr "Aktueller, geografisch zwischengespeicherter Datenfeed"
+
+msgid "Edit Coordinates"
+msgstr "Koordinaten bearbeiten"
+
+msgid "Current Weather"
+msgstr "Aktuelles Wetter"
+
+msgid "Ancient Persian stone Qanat and reflecting water basin at sunrise"
+msgstr "Historischer persischer Stein-Qanat und Wasserbecken bei Sonnenaufgang"
+
+msgid "Smart Field Operations Advisory"
+msgstr "Intelligente Handlungsempfehlung für den Betrieb"
+
+msgid "Climate Parameters"
+msgstr "Klimaparameter"
+
+msgid "Feels Like & Daily Range"
+msgstr "Gefühlte Temperatur & Tagesspanne"
+
+msgid "Min"
+msgstr "Min."
+
+msgid "Max"
+msgstr "Max."
+
+msgid "Relative Humidity"
+msgstr "Relative Luftfeuchtigkeit"
+
+msgid "Key indicator for fungal disease pressure"
+msgstr "Wichtiger Indikator für Pilzinfektionsdruck"
+
+msgid "Wind Speed"
+msgstr "Windgeschwindigkeit"
+
+msgid "km/h"
+msgstr "km/h"
+
+msgid "Safe spraying limit: under 15 km/h"
+msgstr "Sicherer Grenzwert für Pflanzenschutz: unter 15 km/h"
+
+msgid "Daily Growing Degree Days (GDD)"
+msgstr "Tägliche Wachstumsgradtage (GDD)"
+
+msgid "thermal units (base 10°C)"
+msgstr "Wärmeeinheiten (Basis 10 °C)"
+
+msgid "Phenology model for pome & vineyard crops"
+msgstr "Phänologiemodell für Kernobst & Weinbau"
+
+msgid "Orchard Coordinates"
+msgstr "Koordinaten des Obstgartens"
+
+msgid "Frost Risk Status"
+msgstr "Frostrisiko-Status"
+
+msgid "Atmospheric pressure"
+msgstr "Luftdruck"
+
+msgid "No active user found with that username or email."
+msgstr "Kein aktiver Benutzer mit diesem Benutzernamen oder dieser E-Mail-Adresse gefunden."
+
+msgid "Whole Orchard (No Specific Parcel)"
+msgstr "Gesamter Obstgarten (keine bestimmte Parzelle)"
+
+msgid "e.g. 6104337845947852 (only last 4 digits stored)"
+msgstr "z. B. 6104337845947852 (nur die letzten 4 Ziffern werden gespeichert)"
+
+msgid "Cash / No Card"
+msgstr "Barzahlung / Keine Karte"
+
+msgid "Unlinked Operation"
+msgstr "Keine verknüpfte Maßnahme"
+
+msgid "Unlinked Product"
+msgstr "Kein verknüpftes Produkt"
+
+msgid "API Key Title"
+msgstr "Titel des API-Schlüssels"
+
+msgid "e.g. Orchard Mobile App"
+msgstr "z. B. Obstgarten-Mobil-App"
+
+msgid "Toman"
+msgstr "Toman"
+
+msgid "Rial"
+msgstr "Rial"
+
+msgid "USD"
+msgstr "USD"
+
+msgid "EUR"
+msgstr "EUR"
+
+msgid "Free"
+msgstr "Kostenlos"
+
+msgid "Pro"
+msgstr "Pro"
+
+msgid "Enterprise"
+msgstr "Enterprise"
+
+msgid "Subscription Plan"
+msgstr "Abonnementtarif"
+
+msgid "Farm / Orchard"
+msgstr "Betrieb / Obstgarten"
+
+msgid "Farms & Orchards"
+msgstr "Betriebe & Obstgärten"
+
+msgid "Owner"
+msgstr "Eigentümer"
+
+msgid "Operations Manager"
+msgstr "Betriebsleiter"
+
+msgid "Agronomist"
+msgstr "Agronom"
+
+msgid "Accountant"
+msgstr "Buchhalter"
+
+msgid "Field Worker"
+msgstr "Feldarbeiter"
+
+msgid "Farm Membership"
+msgstr "Betriebsmitgliedschaft"
+
+msgid "Farm Memberships"
+msgstr "Betriebsmitgliedschaften"
+
+msgid "Drip Irrigation"
+msgstr "Tröpfchenbewässerung"
+
+msgid "Surface / Furrow"
+msgstr "Oberflächen- / Furchenbewässerung"
+
+msgid "Sprinkler"
+msgstr "Beregnung"
+
+msgid "Rainfed"
+msgstr "Regenfeldbau"
+
+msgid "Parcel / Block Name"
+msgstr "Name der Parzelle / des Flurstücks"
+
+msgid "Land Parcels"
+msgstr "Parzellen"
+
+msgid "Worker Name"
+msgstr "Name des Mitarbeiters"
+
+msgid "Spraying"
+msgstr "Pflanzenschutz / Spritzen"
+
+msgid "Pruning"
+msgstr "Baumschnitt"
+
+msgid "Harvest"
+msgstr "Ernte"
+
+msgid "Fertilizing"
+msgstr "Düngung"
+
+msgid "Maintenance"
+msgstr "Wartung"
+
+msgid "Other Operations"
+msgstr "Sonstige Maßnahmen"
+
+msgid "Operation / Project Title"
+msgstr "Titel der Maßnahme / des Projekts"
+
+msgid "Allocated Budget"
+msgstr "Zugewiesenes Budget"
+
+msgid "Completion (%)"
+msgstr "Fortschritt (%)"
+
+msgid "Project"
+msgstr "Projekt"
+
+msgid "Projects"
+msgstr "Projekte"
+
+msgid "Product Status"
+msgstr "Produktstatus"
+
+msgid "Product Statuses"
+msgstr "Produktstatus"
+
+msgid "Season Progress (%)"
+msgstr "Saisonfortschritt (%)"
+
+msgid "Equipment Status"
+msgstr "Ausrüstungsstatus"
+
+msgid "Equipment Statuses"
+msgstr "Ausrüstungsstatus"
+
+msgid "Tool / Equipment Name"
+msgstr "Bezeichnung des Werkzeugs / der Ausrüstung"
+
+msgid "Equipment & Tools"
+msgstr "Ausrüstung & Werkzeuge"
+
+msgid "Masked Card Number"
+msgstr "Maskierte Kartennummer"
+
+msgid "Account Balance"
+msgstr "Kontostand"
+
+msgid "Primary Account"
+msgstr "Hauptkonto"
+
+msgid "Bank Card"
+msgstr "Bankkarte"
+
+msgid "Bank Cards"
+msgstr "Bankkarten"
+
+msgid "Income / Deposit"
+msgstr "Einnahme / Einzahlung"
+
+msgid "Expense / Withdrawal"
+msgstr "Ausgabe / Abbuchung"
+
+msgid "Harvest Sale"
+msgstr "Ernteverkauf"
+
+msgid "Labor Wages"
+msgstr "Löhne & Gehälter"
+
+msgid "Pesticides & Crop Protection"
+msgstr "Pflanzenschutzmittel"
+
+msgid "Fertilizer & Nutrition"
+msgstr "Dünger & Pflanzenernährung"
+
+msgid "Water & Irrigation"
+msgstr "Wasser & Bewässerung"
+
+msgid "Equipment & Repairs"
+msgstr "Ausrüstung & Reparaturen"
+
+msgid "Insurance & Admin"
+msgstr "Versicherung & Verwaltung"
+
+msgid "Other"
+msgstr "Sonstiges"
+
+msgid "Date & Time"
+msgstr "Datum & Uhrzeit"
+
+msgid "Financial Transaction"
+msgstr "Finanztransaktion"
+
+msgid "Financial Transactions"
+msgstr "Finanztransaktionen"
+
+msgid "Info"
+msgstr "Hinweis"
+
+msgid "Success"
+msgstr "Erfolg"
+
+msgid "Warning"
+msgstr "Warnung"
+
+msgid "High Priority"
+msgstr "Hohe Priorität"
+
+msgid "Orchard Alert"
+msgstr "Obstgarten-Meldung"
+
+msgid "Orchard Alerts"
+msgstr "Obstgarten-Meldungen"
+
+msgid "Orchard Event"
+msgstr "Obstgarten-Ereignis"
+
+msgid "Activity Chronicle"
+msgstr "Aktivitätschronik"
+
+msgid "Jan"
+msgstr "Jan"
+
+msgid "Feb"
+msgstr "Feb"
+
+msgid "Mar"
+msgstr "Mär"
+
+msgid "Apr"
+msgstr "Apr"
+
+msgid "May"
+msgstr "Mai"
+
+msgid "Jun"
+msgstr "Jun"
+
+msgid "Jul"
+msgstr "Jul"
+
+msgid "Aug"
+msgstr "Aug"
+
+msgid "Sep"
+msgstr "Sep"
+
+msgid "Oct"
+msgstr "Okt"
+
+msgid "Nov"
+msgstr "Nov"
+
+msgid "Dec"
+msgstr "Dez"
+
+msgid "Mon"
+msgstr "Mo"
+
+msgid "Tue"
+msgstr "Di"
+
+msgid "Wed"
+msgstr "Mi"
+
+msgid "Thu"
+msgstr "Do"
+
+msgid "Fri"
+msgstr "Fr"
+
+msgid "Sat"
+msgstr "Sa"
+
+msgid "Sun"
+msgstr "So"
+
+#, python-format
+msgid "%(name)s Orchard"
+msgstr "Obstgarten %(name)s"
+
+msgid "Welcome to Classic Orchard"
+msgstr "Willkommen bei Classic Orchard"
+
+msgid "Register your land parcels, team, crops, and financial ledger so analytics and climate advisories stay live."
+msgstr "Erfassen Sie Ihre Parzellen, Ihr Team, Ihre Kulturen und Ihr Finanzbuch, damit Analysen und Klimahinweise stets aktuell bleiben."
+
+msgid "Onboarding"
+msgstr "Ersteinrichtung"
+
+#, python-format
+msgid "Workspace '%(farm)s' was created."
+msgstr "Der Arbeitsbereich „%(farm)s“ wurde erstellt."
+
+msgid "Income"
+msgstr "Einnahme"
+
+msgid "Expense"
+msgstr "Ausgabe"
+
+#, python-format
+msgid "Recorded %(kind)s '%(title)s' (%(amount)s %(currency)s)"
+msgstr "%(kind)s „%(title)s“ verbucht (%(amount)s %(currency)s)"
+
+#, python-format
+msgid "Million %(currency)s"
+msgstr "Mio. %(currency)s"
+
+msgid "Operations Count"
+msgstr "Anzahl der Maßnahmen"
+
+msgid "Clear to partly cloudy"
+msgstr "Klar bis leicht bewölkt"
+
+msgid "Frost Warning"
+msgstr "Frostwarnung"
+
+msgid "Overnight Watch"
+msgstr "Nachtfrost-Beobachtung"
+
+msgid "Safe"
+msgstr "Sicher"
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) exceeds safe spraying threshold; postpone spraying to calm early morning hours."
+msgstr "Die Windgeschwindigkeit (%(wind)s km/h) überschreitet den sicheren Grenzwert für Pflanzenschutzmaßnahmen; verschieben Sie das Spritzen auf windstille frühe Morgenstunden."
+
+msgid "Overnight temperatures may dip near freezing; protect young saplings and check irrigation lines."
+msgstr "Die Nachttemperaturen können nahe den Gefrierpunkt sinken; schützen Sie junge Setzlinge und prüfen Sie die Bewässerungsleitungen."
+
+#, python-format
+msgid "Wind speed (%(wind)s km/h) and current atmospheric conditions are favorable for spraying, pruning, and irrigation."
+msgstr "Windgeschwindigkeit (%(wind)s km/h) und aktuelle Witterungsbedingungen sind günstig für Pflanzenschutz, Baumschnitt und Bewässerung."
+
+msgid "You do not have permission to manage land parcels."
+msgstr "Sie haben keine Berechtigung zur Verwaltung von Parzellen."
+
+#, python-format
+msgid "Parcel '%(name)s' was registered."
+msgstr "Parzelle „%(name)s“ wurde registriert."
+
+#, python-format
+msgid "Parcel '%(name)s' saved successfully."
+msgstr "Parzelle „%(name)s“ erfolgreich gespeichert."
+
+msgid "Please check the land parcel details and try again."
+msgstr "Bitte prüfen Sie die Angaben zur Parzelle und versuchen Sie es erneut."
+
+msgid "You do not have permission to edit land parcels."
+msgstr "Sie haben keine Berechtigung zum Bearbeiten von Parzellen."
+
+#, python-format
+msgid "Parcel '%(name)s' was updated."
+msgstr "Parzelle „%(name)s“ wurde aktualisiert."
+
+msgid "Parcel updated successfully."
+msgstr "Parzelle erfolgreich aktualisiert."
+
+#, python-format
+msgid "Edit Parcel: %(name)s"
+msgstr "Parzelle bearbeiten: %(name)s"
+
+msgid "You do not have permission to delete land parcels."
+msgstr "Sie haben keine Berechtigung zum Löschen von Parzellen."
+
+#, python-format
+msgid "Parcel '%(name)s' was deleted."
+msgstr "Parzelle „%(name)s“ wurde gelöscht."
+
+#, python-format
+msgid "Parcel '%(name)s' deleted."
+msgstr "Parzelle „%(name)s“ gelöscht."
+
+msgid "You do not have permission to manage workers."
+msgstr "Sie haben keine Berechtigung zur Verwaltung von Mitarbeitern."
+
+#, python-format
+msgid "Worker '%(name)s' was added."
+msgstr "Mitarbeiter „%(name)s“ wurde hinzugefügt."
+
+#, python-format
+msgid "Worker '%(name)s' saved successfully."
+msgstr "Mitarbeiter „%(name)s“ erfolgreich gespeichert."
+
+msgid "Please check the worker details and try again."
+msgstr "Bitte prüfen Sie die Mitarbeiterdaten und versuchen Sie es erneut."
+
+msgid "You do not have permission to edit workers."
+msgstr "Sie haben keine Berechtigung zum Bearbeiten von Mitarbeitern."
+
+#, python-format
+msgid "Worker '%(name)s' was updated."
+msgstr "Mitarbeiter „%(name)s“ wurde aktualisiert."
+
+msgid "Worker updated successfully."
+msgstr "Mitarbeiter erfolgreich aktualisiert."
+
+#, python-format
+msgid "Edit Worker: %(name)s"
+msgstr "Mitarbeiter bearbeiten: %(name)s"
+
+msgid "You do not have permission to delete workers."
+msgstr "Sie haben keine Berechtigung zum Löschen von Mitarbeitern."
+
+#, python-format
+msgid "Worker '%(name)s' was removed."
+msgstr "Mitarbeiter „%(name)s“ wurde entfernt."
+
+#, python-format
+msgid "Worker '%(name)s' deleted."
+msgstr "Mitarbeiter „%(name)s“ gelöscht."
+
+msgid "You do not have permission to create operations."
+msgstr "Sie haben keine Berechtigung zum Anlegen von Maßnahmen."
+
+#, python-format
+msgid "Operation '%(name)s' created (%(pct)s%%)."
+msgstr "Maßnahme „%(name)s“ erstellt (%(pct)s %%)."
+
+#, python-format
+msgid "Operation '%(name)s' created successfully."
+msgstr "Maßnahme „%(name)s“ erfolgreich erstellt."
+
+msgid "Please review the operation details and try again."
+msgstr "Bitte prüfen Sie die Angaben zur Maßnahme und versuchen Sie es erneut."
+
+msgid "You do not have permission to edit operations."
+msgstr "Sie haben keine Berechtigung zum Bearbeiten von Maßnahmen."
+
+#, python-format
+msgid "Operation '%(name)s' updated."
+msgstr "Maßnahme „%(name)s“ aktualisiert."
+
+msgid "Operation updated successfully."
+msgstr "Maßnahme erfolgreich aktualisiert."
+
+#, python-format
+msgid "Edit Operation: %(name)s"
+msgstr "Maßnahme bearbeiten: %(name)s"
+
+msgid "You do not have permission to delete operations."
+msgstr "Sie haben keine Berechtigung zum Löschen von Maßnahmen."
+
+#, python-format
+msgid "Operation '%(name)s' deleted."
+msgstr "Maßnahme „%(name)s“ gelöscht."
+
+msgid "You do not have permission to manage products."
+msgstr "Sie haben keine Berechtigung zur Verwaltung von Produkten."
+
+#, python-format
+msgid "Product '%(name)s' registered."
+msgstr "Produkt „%(name)s“ registriert."
+
+#, python-format
+msgid "Product '%(name)s' saved successfully."
+msgstr "Produkt „%(name)s“ erfolgreich gespeichert."
+
+msgid "Please check the product details and try again."
+msgstr "Bitte prüfen Sie die Produktangaben und versuchen Sie es erneut."
+
+msgid "You do not have permission to edit products."
+msgstr "Sie haben keine Berechtigung zum Bearbeiten von Produkten."
+
+#, python-format
+msgid "Product '%(name)s' updated."
+msgstr "Produkt „%(name)s“ aktualisiert."
+
+msgid "Product updated successfully."
+msgstr "Produkt erfolgreich aktualisiert."
+
+#, python-format
+msgid "Edit Product: %(name)s"
+msgstr "Produkt bearbeiten: %(name)s"
+
+msgid "You do not have permission to delete products."
+msgstr "Sie haben keine Berechtigung zum Löschen von Produkten."
+
+#, python-format
+msgid "Product '%(name)s' deleted."
+msgstr "Produkt „%(name)s“ gelöscht."
+
+msgid "You do not have permission to manage equipment."
+msgstr "Sie haben keine Berechtigung zur Verwaltung von Ausrüstung."
+
+#, python-format
+msgid "Equipment '%(name)s' added."
+msgstr "Ausrüstung „%(name)s“ hinzugefügt."
+
+#, python-format
+msgid "Equipment '%(name)s' saved successfully."
+msgstr "Ausrüstung „%(name)s“ erfolgreich gespeichert."
+
+msgid "Please check the equipment details and try again."
+msgstr "Bitte prüfen Sie die Angaben zur Ausrüstung und versuchen Sie es erneut."
+
+msgid "You do not have permission to edit equipment."
+msgstr "Sie haben keine Berechtigung zum Bearbeiten von Ausrüstung."
+
+#, python-format
+msgid "Equipment '%(name)s' updated."
+msgstr "Ausrüstung „%(name)s“ aktualisiert."
+
+msgid "Equipment updated successfully."
+msgstr "Ausrüstung erfolgreich aktualisiert."
+
+#, python-format
+msgid "Edit Equipment: %(name)s"
+msgstr "Ausrüstung bearbeiten: %(name)s"
+
+msgid "You do not have permission to delete equipment."
+msgstr "Sie haben keine Berechtigung zum Löschen von Ausrüstung."
+
+#, python-format
+msgid "Equipment '%(name)s' removed."
+msgstr "Ausrüstung „%(name)s“ entfernt."
+
+#, python-format
+msgid "Equipment '%(name)s' deleted."
+msgstr "Ausrüstung „%(name)s“ gelöscht."
+
+msgid "You do not have permission to manage bank cards."
+msgstr "Sie haben keine Berechtigung zur Verwaltung von Bankkarten."
+
+#, python-format
+msgid "Bank account '%(name)s' registered."
+msgstr "Bankkonto „%(name)s“ registriert."
+
+#, python-format
+msgid "Bank card '%(name)s' saved securely (masked)."
+msgstr "Bankkarte „%(name)s“ sicher (maskiert) gespeichert."
+
+msgid "Please check the bank card details and try again."
+msgstr "Bitte prüfen Sie die Bankkartendaten und versuchen Sie es erneut."
+
+msgid "You do not have permission to edit bank cards."
+msgstr "Sie haben keine Berechtigung zum Bearbeiten von Bankkarten."
+
+#, python-format
+msgid "Bank account '%(name)s' updated."
+msgstr "Bankkonto „%(name)s“ aktualisiert."
+
+msgid "Bank card updated successfully."
+msgstr "Bankkarte erfolgreich aktualisiert."
+
+#, python-format
+msgid "Edit Card: %(name)s"
+msgstr "Karte bearbeiten: %(name)s"
+
+msgid "You do not have permission to delete bank cards."
+msgstr "Sie haben keine Berechtigung zum Löschen von Bankkarten."
+
+#, python-format
+msgid "Bank account '%(name)s' deleted."
+msgstr "Bankkonto „%(name)s“ gelöscht."
+
+#, python-format
+msgid "Bank card '%(name)s' deleted."
+msgstr "Bankkarte „%(name)s“ gelöscht."
+
+msgid "You do not have permission to record financial transactions."
+msgstr "Sie haben keine Berechtigung zum Erfassen von Finanztransaktionen."
+
+#, python-format
+msgid "Transaction '%(title)s' recorded in ledger."
+msgstr "Transaktion „%(title)s“ im Finanzbuch erfasst."
+
+msgid "Please check the transaction details and try again."
+msgstr "Bitte prüfen Sie die Transaktionsdaten und versuchen Sie es erneut."
+
+#, python-format
+msgid "Reminder '%(title)s' added."
+msgstr "Erinnerung „%(title)s“ hinzugefügt."
+
+msgid "New reminder saved successfully."
+msgstr "Neue Erinnerung erfolgreich gespeichert."
+
+msgid "Please fill in the reminder title and message."
+msgstr "Bitte geben Sie einen Titel und eine Nachricht für die Erinnerung ein."
+
+msgid "All alerts marked as read."
+msgstr "Alle Meldungen als gelesen markiert."
+
+msgid "You do not have access to that orchard workspace."
+msgstr "Sie haben keinen Zugriff auf diesen Obstgarten-Arbeitsbereich."
+
+#, python-format
+msgid "Switched active workspace to '%(farm)s'."
+msgstr "Aktiver Arbeitsbereich auf „%(farm)s“ gewechselt."
+
+#, python-format
+msgid "New orchard workspace '%(farm)s' created and activated."
+msgstr "Neuer Obstgarten-Arbeitsbereich „%(farm)s“ erstellt und aktiviert."
+
+msgid "Please verify the new orchard workspace details."
+msgstr "Bitte überprüfen Sie die Angaben zum neuen Obstgarten-Arbeitsbereich."
+
+msgid "Only owners or managers can update farm settings."
+msgstr "Nur Eigentümer oder Betriebsleiter können die Betriebseinstellungen aktualisieren."
+
+#, python-format
+msgid "Farm settings for '%(farm)s' were updated."
+msgstr "Die Betriebseinstellungen für „%(farm)s“ wurden aktualisiert."
+
+msgid "Farm settings saved successfully."
+msgstr "Betriebseinstellungen erfolgreich gespeichert."
+
+msgid "Only owners or managers can manage team members."
+msgstr "Nur Eigentümer oder Betriebsleiter können Teammitglieder verwalten."
+
+#, python-format
+msgid "Member '%(user)s' assigned role %(role)s."
+msgstr "Dem Mitglied „%(user)s“ wurde die Rolle „%(role)s“ zugewiesen."
+
+#, python-format
+msgid "Team membership for '%(user)s' saved."
+msgstr "Teammitgliedschaft für „%(user)s“ gespeichert."
+
+msgid "New API key generated. Copy it now as it will not be shown again."
+msgstr "Neuer API-Schlüssel erstellt. Kopieren Sie ihn jetzt, da er nicht erneut angezeigt wird."
+
+msgid "API key revoked."
+msgstr "API-Schlüssel widerrufen."
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Type"
+msgstr "Art"
+
+#, python-format
+msgid "Amount (%(currency)s)"
+msgstr "Betrag (%(currency)s)"
+
+msgid "Card"
+msgstr "Karte"
+
+msgid "Cash"
+msgstr "Barzahlung"
+
+msgid "Section"
+msgstr "Bereich"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Amount / Budget"
+msgstr "Betrag / Budget"
