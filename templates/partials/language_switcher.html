@@ -1,0 +1,15 @@
+{% load i18n %}
+{% get_current_language as CURRENT_LANG %}
+{% get_available_languages as AVAILABLE_LANGS %}
+<form method="post" action="{% url 'set_language' %}" class="lang-switcher-form">
+  {% csrf_token %}
+  <input type="hidden" name="next" value="{{ request.get_full_path }}">
+  <div class="lang-switcher-wrap">
+    <svg class="lang-switcher-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    <select id="languageSwitcherSelect" name="language" class="lang-switcher-select" aria-label="{% trans 'Select language' %}" onchange="this.form.submit()">
+      {% for code, name in AVAILABLE_LANGS %}
+      <option value="{{ code }}" {% if code == CURRENT_LANG %}selected{% endif %}>{{ name }}</option>
+      {% endfor %}
+    </select>
+  </div>
+</form>

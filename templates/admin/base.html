@@ -1,60 +1,87 @@
 {% extends 'admin/base.html' %}
+{% load static %}
 
 {% block extrahead %}{{ block.super }}
+<link rel="preload" href="{% static 'fonts/mikhak/Mikhak-VF.woff2' %}" as="font" type="font/woff2" crossorigin>
 <style>
-/* VARIABLE DEFINITIONS */
+@font-face {
+  font-family: 'Mikhak';
+  src: url("{% static 'fonts/mikhak/Mikhak-VF.woff2' %}") format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Classic Orchard Heritage Theme for Django Admin */
 :root {
-  --primary: #3ab721;
-  --secondary: #003b32;
-  --accent: #f5dd5d;
-  --primary-fg: #fff;
+  --primary: #1e4736;
+  --secondary: #152b22;
+  --accent: #d1aa62;
+  --primary-fg: #fcf9f3;
 
-  --body-fg: #333;
-  --body-bg: #fff;
-  --body-quiet-color: #666;
-  --body-loud-color: #000;
+  --body-fg: #18241e;
+  --body-bg: #f4efe6;
+  --body-quiet-color: #5a6860;
+  --body-loud-color: #101b16;
 
-  --header-color: #a4d7ff;
+  --header-color: #e8e3d7;
   --header-branding-color: var(--accent);
   --header-bg: var(--secondary);
   --header-link-color: var(--primary-fg);
 
-  --breadcrumbs-fg: #c4dce8;
-  --breadcrumbs-link-fg: var(--body-bg);
+  --breadcrumbs-fg: #d9d1c1;
+  --breadcrumbs-link-fg: #fcf9f3;
   --breadcrumbs-bg: var(--primary);
 
-  --link-fg: #447e9b;
-  --link-hover-color: #036;
-  --link-selected-fg: #5b80b2;
+  --link-fg: #1e4736;
+  --link-hover-color: #8e6929;
+  --link-selected-fg: #b58a3e;
 
-  --hairline-color: #e8e8e8;
-  --border-color: #ccc;
+  --hairline-color: rgba(24, 36, 30, 0.10);
+  --border-color: rgba(24, 36, 30, 0.18);
 
-  --error-fg: #ba2121;
+  --error-fg: #94342d;
 
-  --message-success-bg: #dfd;
-  --message-warning-bg: #ffc;
-  --message-error-bg: #ffefef;
+  --message-success-bg: #e6f2ec;
+  --message-warning-bg: #fbf1de;
+  --message-error-bg: #f9eae8;
 
-  --darkened-bg: #f8f8f8; /* A bit darker than --body-bg */
-  --selected-bg: #e4e4e4; /* E.g. selected table cells */
-  --selected-row: #ffc;
+  --darkened-bg: #fcf9f3;
+  --selected-bg: #ede6d8;
+  --selected-row: #faf1de;
 
-  --button-fg: #fff;
+  --button-fg: #fcf9f3;
   --button-bg: var(--primary);
-  --button-hover-bg: #609ab6;
-  --default-button-bg: var(--secondary);
-  --default-button-hover-bg: #205067;
-  --close-button-bg: #888; /* Previously #bbb, contrast 1.92 */
-  --close-button-hover-bg: #747474;
-  --delete-button-bg: #ba2121;
-  --delete-button-hover-bg: #a41515;
+  --button-hover-bg: #163629;
+  --default-button-bg: #b58a3e;
+  --default-button-hover-bg: #8e6929;
+  --close-button-bg: #6b7870;
+  --close-button-hover-bg: #54635a;
+  --delete-button-bg: #94342d;
+  --delete-button-hover-bg: #792721;
 
   --object-tools-fg: var(--button-fg);
-  --object-tools-bg: var(--close-button-bg);
-  --object-tools-hover-bg: var(--close-button-hover-bg);
+  --object-tools-bg: var(--secondary);
+  --object-tools-hover-bg: var(--primary);
 }
 
+body,
+input,
+textarea,
+select,
+button {
+  font-family: 'Mikhak', -apple-system, BlinkMacSystemFont, sans-serif !important;
+}
 
+#header {
+  border-bottom: 2px solid #b58a3e;
+}
+
+.module {
+  background: #fcf9f3;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(24, 36, 30, 0.10);
+}
 </style>
 {% endblock %}

@@ -1,290 +1,432 @@
 {% extends 'base.html' %}
-{% load static %}
+{% load static i18n website_tags %}
 
-{% block nav %}
-
-<div class="collapse navbar-collapse  w-auto " id="sidenav-collapse-main">
-  <ul class="navbar-nav">
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'website:dashboard' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">dashboard</i>
-        </div>
-        <span class="nav-link-text ms-1">داشبورد</span>
-      </a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link text-white active bg-gradient-primary" href="{% url 'website:tables' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">table_view</i>
-        </div>
-        <span class="nav-link-text ms-1">جدول‌ها</span>
-      </a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'website:billing' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">receipt_long</i>
-        </div>
-        <span class="nav-link-text ms-1">صورت حساب</span>
-      </a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link text-white " href="https://www.google.com/search?q=%D8%A2%D8%A8+%D9%88+%D9%87%D9%88%D8%A7+%D9%82%D9%88%DA%86%D8%A7%D9%86">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">cloud</i>
-        </div>
-        <span class="nav-link-text ms-1">آب و هوا</span>
-      </a>
-    </li>
-    <!-- <li class="nav-item">
-      <a class="nav-link text-white " href="../pages/rtl.html">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">format_textdirection_r_to_l</i>
-        </div>
-        <span class="nav-link-text ms-1">RTL</span>
-      </a>
-    </li> -->
-    <!-- <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'website:notifications' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">notifications</i>
-        </div>
-        <span class="nav-link-text ms-1">اعلانات</span>
-      </a>
-    </li> -->
-    <li class="nav-item mt-3">
-      <h6 class="ps-4 ms-2 text-uppercase text-xs text-white font-weight-bolder opacity-8">حساب کاربری</h6>
-    </li>
-    <!-- <li class="nav-item">
-      <a class="nav-link text-white " href="../pages/profile.html">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">person</i>
-        </div>
-        <span class="nav-link-text ms-1">پروفایل</span>
-      </a>
-    </li> -->
-    {% if not request.user.is_authenticated %}
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'account:login' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">login</i>
-        </div>
-        <span class="nav-link-text ms-1">ورود</span>
-      </a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'account:signup' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">assignment</i>
-        </div>
-        <span class="nav-link-text ms-1">ثبت نام</span>
-      </a>
-    </li>
-    {% else %}
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'account:logout' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">login</i>
-        </div>
-        <span class="nav-link-text ms-1">خروج از حساب</span>
-      </a>
-    </li>
-    {% endif %}
-  </ul>
-</div>
-{% endblock %}
+{% block title %}{% trans "Registers & Tables" %}{% endblock %}
+{% block breadcrumb %}{% trans "Registers & Tables" %}{% endblock %}
+{% block topbar_title %}{% blocktrans with farm=active_farm.name %}{{ farm }} Registers{% endblocktrans %}{% endblock %}
+{% block meta_description %}{% trans "Manage land parcels, orchard workforce, crops, and agricultural equipment registers." %}{% endblock %}
 
 {% block content %}
+<section class="page-intro">
+  <div>
+    <div class="page-intro-eyebrow">{% trans "Unified Resource Archive" %}</div>
+    <h1 class="page-intro-title">{% trans "Parcels, Workforce, Crops & Equipment" %}</h1>
+    <p class="page-intro-desc">{% blocktrans with farm=active_farm.name %}Add, edit, search, and export CSV records for all assets of {{ farm }}.{% endblocktrans %}</p>
+  </div>
+  <div class="page-intro-actions">
+    <a href="{% url 'website:export-tables-csv' %}" class="btn btn-outline btn-sm">{% trans "Export CSV" %}</a>
+    {% if farm_membership.can_manage_operations %}
+    <button type="button" class="btn btn-outline btn-sm" data-modal-open="parcelModal">+ {% trans "Land Parcel" %}</button>
+    <button type="button" class="btn btn-outline btn-sm" data-modal-open="workerModal">+ {% trans "Worker" %}</button>
+    <button type="button" class="btn btn-outline btn-sm" data-modal-open="productModal">+ {% trans "Product" %}</button>
+    <button type="button" class="btn btn-primary btn-sm" data-modal-open="toolModal">+ {% trans "Equipment" %}</button>
+    {% endif %}
+  </div>
+</section>
 
-<div class="container-fluid py-4">
-  <div class="row">
-    <div class="col-12">
-      <div class="card my-4">
-        <div class="card-header p-0 position-relative mt-n4 mx-3 z-index-2">
-          <div class="bg-gradient-primary shadow-primary border-radius-lg pt-4 pb-3">
-            <h6 class="text-white text-capitalize ps-3">لیست کارگران</h6>
-          </div>
-        </div>
-        <div class="card-body px-0 pb-2">
-          <div class="table-responsive p-0">
-            <table class="table align-items-center mb-0">
-              <thead>
-                <tr>
-                  <th class="text-uppercase text-secondary text-xxs font-weight-bolder opacity-7">کارگر</th>
-                  <th class="text-uppercase text-secondary text-xxs font-weight-bolder opacity-7 ps-2">نقش</th>
-                  <th class="text-center text-uppercase text-secondary text-xxs font-weight-bolder opacity-7">وضعیت</th>
-                  <th class="text-center text-uppercase text-secondary text-xxs font-weight-bolder opacity-7">آخرین
-                    همکاری</th>
-                  <th class="text-secondary opacity-7"></th>
-                </tr>
-              </thead>
-              <tbody>
-                {% for worker in workers %}
-                <tr>
-                  <td>
-                    <div class="d-flex px-2 py-1">
-                      <div>
-                        <img src="{{worker.image.url}}" class="avatar avatar-sm me-3 border-radius-lg"
-                          alt="{{worker.name}}">
-                      </div>
-                      <div class="d-flex flex-column justify-content-center">
-                        <h6 class="mb-0 text-sm">{{worker.name}}</h6>
-                        <p class="text-xs text-secondary mb-0">{{worker.phone}}</p>
-                      </div>
-                    </div>
-                  </td>
-                  <td>
-                    <p class="text-xs font-weight-bold mb-0">{{worker.skill}}</p>
-                    <!-- <p class="text-xs text-secondary mb-0">Organization</p> -->
-                  </td>
-                  <td class="align-middle text-center text-sm">
-                    {% if worker.status %}
-                    <span class="badge badge-sm bg-gradient-success">در دسترس</span>
-                    {% else %}
-                    <span class="badge badge-sm bg-gradient-info">غیر قابل دسترس</span>
-                    {% endif %}
-                  </td>
-                  <td class="align-middle text-center">
-                    <span class="text-secondary text-xs font-weight-bold">{{worker.last_employed}}</span>
-                  </td>
-                  <td class="align-middle">
-                    <a href="http://127.0.0.1:8000/admin/website/worker/"
-                      class="text-secondary font-weight-bold text-xs" data-toggle="tooltip"
-                      data-original-title="Edit user">
-                      Edit
-                    </a>
-                  </td>
-                </tr>
-                {% endfor %}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </div>
+<div class="table-toolbar">
+  <div class="search-field">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input id="registerSearchInput" type="search" class="search-input" placeholder="{% trans 'Search parcels, workers, skills, products, or tools...' %}" aria-label="{% trans 'Search registers' %}">
   </div>
 
-    <div class="row">
-      <div class="col-12">
-        <div class="card my-4">
-          <div class="card-header p-0 position-relative mt-n4 mx-3 z-index-2">
-            <div class="bg-gradient-primary shadow-primary border-radius-lg pt-4 pb-3">
-              <h6 class="text-white text-capitalize ps-3">لیست محصولات</h6>
-            </div>
-          </div>
-          <div class="card-body px-0 pb-2">
-            <div class="table-responsive p-0">
-              <table class="table align-items-center justify-content-center mb-0">
-                <thead>
-                  <tr>
-                    <th class="text-uppercase text-secondary text-xxs font-weight-bolder opacity-7">محصول</th>
-                    <th class="text-uppercase text-secondary text-xxs font-weight-bolder opacity-7 ps-2">بودجه</th>
-                    <th class="text-uppercase text-secondary text-xxs font-weight-bolder opacity-7 ps-2">وضعیت</th>
-                    <th class="text-uppercase text-secondary text-xxs font-weight-bolder text-center opacity-7 ps-2">
-                      پیشرفت</th>
-                    <th></th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {% for product in products %}
-                  <tr>
-                    <td>
-                      <div class="d-flex px-2">
-                        <div>
-                          <img src="{{product.image.url}}" class="avatar avatar-sm rounded-circle me-2"
-                            alt="{{product.name}}">
-                        </div>
-                        <div class="my-auto">
-                          <h6 class="mb-0 text-sm">{{product.name}}</h6>
-                        </div>
-                      </div>
-                    </td>
-                    <td>
-                      <p class="text-sm font-weight-bold mb-0">{{product.budget}}</p>
-                    </td>
-                    <td>
-                      <span class="text-xs font-weight-bold">{{product.status}}</span>
-                    </td>
-                    <td class="align-middle text-center">
-                      <div class="d-flex align-items-center justify-content-center">
-                        <span class="me-2 text-xs font-weight-bold">{{product.completion}}%</span>
-                        <div>
-                          <div class="progress">
-                            <div class="progress-bar bg-gradient-info" role="progressbar"
-                              aria-valuenow="{{product.completion}}" aria-valuemin="0" aria-valuemax="100"
-                              style="width: {{product.completion}}%;"></div>
-                          </div>
-                        </div>
-                      </div>
-                    </td>
-                    <td class="align-middle">
-                      <a href="http://127.0.0.1:8000/admin/website/product/">
-                        <i class="fa fa-ellipsis-v text-xs"></i></a>
-                    </td>
-                  </tr>
-                  {% endfor %}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
+  <div class="filter-tabs" role="tablist" aria-label="{% trans 'Filter registers' %}">
+    <button type="button" class="filter-tab is-active" data-register-tab="all">{% trans "All Registers" %}</button>
+    <button type="button" class="filter-tab" data-register-tab="parcels">{% trans "Parcels" %} ({{ parcels|length|fa_number }})</button>
+    <button type="button" class="filter-tab" data-register-tab="workers">{% trans "Workers" %} ({{ workers|length|fa_number }})</button>
+    <button type="button" class="filter-tab" data-register-tab="products">{% trans "Products" %} ({{ products|length|fa_number }})</button>
+    <button type="button" class="filter-tab" data-register-tab="tools">{% trans "Equipment" %} ({{ tools|length|fa_number }})</button>
+  </div>
+</div>
+
+<div class="stack-gap">
+
+  <!-- 0. Parcels -->
+  <article class="panel-card" data-register-section="parcels">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Land Parcels & Blocks" %}</h2>
+        <p class="panel-subtitle">{% trans "Area, primary crop, tree count, and irrigation method per block" %}</p>
       </div>
+      <span class="status-badge status-badge--success">{{ parcels|length|fa_number }} {% trans "parcels" %}</span>
     </div>
-    
+    <div class="panel-body panel-body--flush">
+      {% if parcels %}
+      <div class="table-scroll">
+        <table class="classic-table">
+          <thead>
+            <tr>
+              <th>{% trans "Parcel Name" %}</th>
+              <th>{% trans "Primary Crop" %}</th>
+              <th>{% trans "Area (ha)" %}</th>
+              <th>{% trans "Trees" %}</th>
+              <th>{% trans "Irrigation" %}</th>
+              {% if farm_membership.can_manage_operations %}<th>{% trans "Actions" %}</th>{% endif %}
+            </tr>
+          </thead>
+          <tbody>
+            {% for parcel in parcels %}
+            <tr data-searchable-row>
+              <td>
+                <div class="entity-title">{{ parcel.name }}</div>
+                {% if parcel.soil_type %}<div class="entity-meta">{% trans "Soil" %}: {{ parcel.soil_type }}</div>{% endif %}
+              </td>
+              <td>{{ parcel.crop_type }}</td>
+              <td class="tabular-nums"><strong>{{ parcel.area_hectares|fa_number }}</strong> {% trans "ha" %}</td>
+              <td class="tabular-nums">{{ parcel.tree_count|fa_number }}</td>
+              <td><span class="status-badge status-badge--info">{{ parcel.get_irrigation_type_display }}</span></td>
+              {% if farm_membership.can_manage_operations %}
+              <td>
+                <div class="inline-actions">
+                  <a href="{% url 'website:parcel-edit' parcel.id %}" class="btn btn-ghost btn-sm">{% trans "Edit" %}</a>
+                  <form method="post" action="{% url 'website:parcel-delete' parcel.id %}" onsubmit="return confirm('{% trans 'Delete this parcel?' %}');">
+                    {% csrf_token %}
+                    <button type="submit" class="btn-danger-ghost">{% trans "Delete" %}</button>
+                  </form>
+                </div>
+              </td>
+              {% endif %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="empty-state">
+        <h3 class="empty-state-title">{% trans "No land parcels registered" %}</h3>
+        <p class="empty-state-text">{% trans "Add orchard blocks to link crops and operations accurately." %}</p>
+      </div>
+      {% endif %}
+    </div>
+  </article>
 
-      <div class="row">
-        <div class="col-12">
-          <div class="card my-4">
-            <div class="card-header p-0 position-relative mt-n4 mx-3 z-index-2">
-              <div class="bg-gradient-primary shadow-primary border-radius-lg pt-4 pb-3">
-                <h6 class="text-white text-capitalize ps-3">لیست ابزارآلات</h6>
-              </div>
-            </div>
-            <div class="card-body px-0 pb-2">
-              <div class="table-responsive p-0">
-                <table class="table align-items-center justify-content-center mb-0">
-                  <thead>
-                    <tr>
-                      <th class="text-uppercase text-secondary text-xxs font-weight-bolder opacity-7">ابزار</th>
-                      <th class="text-uppercase text-secondary text-xxs font-weight-bolder opacity-7 ps-2">تعداد</th>
-                      <th class="text-uppercase text-secondary text-xxs font-weight-bolder opacity-7 ps-2">وضعیت</th>
-                      <th></th>
-                    </tr>
-                  </thead>
-                  <tbody>
+  <!-- 1. Workers -->
+  <article class="panel-card" data-register-section="workers">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Workforce & Specialists" %}</h2>
+        <p class="panel-subtitle">{% trans "Contact info, skills, daily wages, and availability" %}</p>
+      </div>
+      <span class="status-badge status-badge--info">{{ workers|length|fa_number }} {% trans "registered" %}</span>
+    </div>
+    <div class="panel-body panel-body--flush">
+      {% if workers %}
+      <div class="table-scroll">
+        <table class="classic-table">
+          <thead>
+            <tr>
+              <th>{% trans "Name & Phone" %}</th>
+              <th>{% trans "Skill / Role" %}</th>
+              <th>{% trans "Daily Wage" %} ({{ active_farm.currency_label }})</th>
+              <th>{% trans "Status" %}</th>
+              <th>{% trans "Last Collaboration" %}</th>
+              {% if farm_membership.can_manage_operations %}<th>{% trans "Actions" %}</th>{% endif %}
+            </tr>
+          </thead>
+          <tbody>
+            {% for worker in workers %}
+            <tr data-searchable-row>
+              <td>
+                <div class="entity-cell">
+                  <img src="{{ worker.image.url }}" alt="{{ worker.name }}" class="entity-avatar entity-avatar--round">
+                  <div>
+                    <div class="entity-title">{{ worker.name }}</div>
+                    <div class="entity-meta ltr-inline tabular-nums">{{ worker.phone|default:"—" }}</div>
+                  </div>
+                </div>
+              </td>
+              <td>{{ worker.skill }}</td>
+              <td class="tabular-nums"><strong>{{ worker.salary|fa_number }}</strong></td>
+              <td>
+                {% if worker.status %}
+                <span class="status-badge status-badge--success">{% trans "Available" %}</span>
+                {% else %}
+                <span class="status-badge status-badge--neutral">{% trans "Unavailable" %}</span>
+                {% endif %}
+              </td>
+              <td class="tabular-nums">{{ worker.last_employed }}</td>
+              {% if farm_membership.can_manage_operations %}
+              <td>
+                <div class="inline-actions">
+                  <a href="{% url 'website:worker-edit' worker.id %}" class="btn btn-ghost btn-sm">{% trans "Edit" %}</a>
+                  <form method="post" action="{% url 'website:worker-delete' worker.id %}" onsubmit="return confirm('{% trans 'Delete this worker?' %}');">
+                    {% csrf_token %}
+                    <button type="submit" class="btn-danger-ghost">{% trans "Delete" %}</button>
+                  </form>
+                </div>
+              </td>
+              {% endif %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="empty-state">
+        <h3 class="empty-state-title">{% trans "No workers registered" %}</h3>
+        <p class="empty-state-text">{% trans "Add your orchard team to assign them to seasonal operations." %}</p>
+      </div>
+      {% endif %}
+    </div>
+  </article>
 
-                    {% for tool in tools %}
-                    <tr>
-                      <td>
-                        <div class="d-flex px-2">
-                          <div>
-                            <img src="{{tool.image.url}}" class="avatar avatar-sm rounded-circle me-2"
-                              alt="{{tool.name}}">
-                          </div>
-                          <div class="my-auto">
-                            <h6 class="mb-0 text-sm">{{tool.name}}</h6>
-                          </div>
-                        </div>
-                      </td>
-                      <td>
-                        <span class="text-xs font-weight-bold">{{tool.number}}</span>
-                      </td>
-                      <td>
-                        <span class="text-xs font-weight-bold">{{tool.status}}</span>
-                      </td>
-                      <td class="align-middle">
-                        <a href="http://127.0.0.1:8000/admin/website/tools/">
-                          <i class="fa fa-ellipsis-v text-xs"></i></a>
+  <!-- 2. Products -->
+  <article class="panel-card" data-register-section="products">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Products & Crops" %}</h2>
+        <p class="panel-subtitle">{% trans "Allocated budget, yield forecast, and seasonal growth progress" %}</p>
+      </div>
+      <span class="status-badge status-badge--success">{{ products|length|fa_number }} {% trans "products" %}</span>
+    </div>
+    <div class="panel-body panel-body--flush">
+      {% if products %}
+      <div class="table-scroll">
+        <table class="classic-table">
+          <thead>
+            <tr>
+              <th>{% trans "Product" %}</th>
+              <th>{% trans "Budget" %} ({{ active_farm.currency_label }})</th>
+              <th>{% trans "Est. Yield" %}</th>
+              <th>{% trans "Status" %}</th>
+              <th>{% trans "Season Progress" %}</th>
+              {% if farm_membership.can_manage_operations %}<th>{% trans "Actions" %}</th>{% endif %}
+            </tr>
+          </thead>
+          <tbody>
+            {% for product in products %}
+            <tr data-searchable-row>
+              <td>
+                <div class="entity-cell">
+                  <img src="{{ product.image.url }}" alt="{{ product.name }}" class="entity-avatar">
+                  <div>
+                    <div class="entity-title">{{ product.name }}</div>
+                    <div class="entity-meta">{% if product.parcel %}{{ product.parcel.name }}{% else %}{% trans "Whole Orchard" %}{% endif %}</div>
+                  </div>
+                </div>
+              </td>
+              <td class="tabular-nums"><strong>{{ product.budget|fa_number }}</strong></td>
+              <td class="tabular-nums">{{ product.expected_yield_kg|fa_number }} {% trans "kg" %}</td>
+              <td><span class="status-badge status-badge--warning">{{ product.status }}</span></td>
+              <td class="progress-cell">
+                <div class="progress-meta">
+                  <span>{% trans "Growth" %}</span>
+                  <span>{{ product.completion|fa_number }}%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="{{ product.completion }}" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill {% if product.completion >= 100 %}progress-fill--complete{% endif %}" style="width: {{ product.completion }}%;"></div>
+                </div>
+              </td>
+              {% if farm_membership.can_manage_operations %}
+              <td>
+                <div class="inline-actions">
+                  <a href="{% url 'website:product-edit' product.id %}" class="btn btn-ghost btn-sm">{% trans "Edit" %}</a>
+                  <form method="post" action="{% url 'website:product-delete' product.id %}" onsubmit="return confirm('{% trans 'Delete this product?' %}');">
+                    {% csrf_token %}
+                    <button type="submit" class="btn-danger-ghost">{% trans "Delete" %}</button>
+                  </form>
+                </div>
+              </td>
+              {% endif %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="empty-state">
+        <h3 class="empty-state-title">{% trans "No products registered" %}</h3>
+        <p class="empty-state-text">{% trans "Register orchard crops to track yield estimates and budgets." %}</p>
+      </div>
+      {% endif %}
+    </div>
+  </article>
 
-                      </td>
-                    </tr>
-                    {% endfor %}
-                  </tbody>
-                </table>
-              </div>
-            </div>
+  <!-- 3. Equipment -->
+  <article class="panel-card" data-register-section="tools">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Equipment & Machinery Inventory" %}</h2>
+        <p class="panel-subtitle">{% trans "Stock quantities and maintenance condition" %}</p>
+      </div>
+      <span class="status-badge status-badge--neutral">{{ tools|length|fa_number }} {% trans "items" %}</span>
+    </div>
+    <div class="panel-body panel-body--flush">
+      {% if tools %}
+      <div class="table-scroll">
+        <table class="classic-table">
+          <thead>
+            <tr>
+              <th>{% trans "Equipment" %}</th>
+              <th>{% trans "Quantity" %}</th>
+              <th>{% trans "Condition" %}</th>
+              {% if farm_membership.can_manage_operations %}<th>{% trans "Actions" %}</th>{% endif %}
+            </tr>
+          </thead>
+          <tbody>
+            {% for tool in tools %}
+            <tr data-searchable-row>
+              <td>
+                <div class="entity-cell">
+                  <img src="{{ tool.image.url }}" alt="{{ tool.name }}" class="entity-avatar">
+                  <div>
+                    <div class="entity-title">{{ tool.name }}</div>
+                    <div class="entity-meta">{% trans "Central Barn" %}</div>
+                  </div>
+                </div>
+              </td>
+              <td class="tabular-nums"><strong>{{ tool.number|fa_number }}</strong></td>
+              <td><span class="status-badge status-badge--info">{{ tool.status }}</span></td>
+              {% if farm_membership.can_manage_operations %}
+              <td>
+                <div class="inline-actions">
+                  <a href="{% url 'website:tool-edit' tool.id %}" class="btn btn-ghost btn-sm">{% trans "Edit" %}</a>
+                  <form method="post" action="{% url 'website:tool-delete' tool.id %}" onsubmit="return confirm('{% trans 'Delete this equipment?' %}');">
+                    {% csrf_token %}
+                    <button type="submit" class="btn-danger-ghost">{% trans "Delete" %}</button>
+                  </form>
+                </div>
+              </td>
+              {% endif %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="empty-state">
+        <h3 class="empty-state-title">{% trans "No equipment registered" %}</h3>
+        <p class="empty-state-text">{% trans "Record sprayers, pumps, and orchard machinery here." %}</p>
+      </div>
+      {% endif %}
+    </div>
+  </article>
+
+</div>
+
+{% if farm_membership.can_manage_operations %}
+<!-- Modal: Add Parcel -->
+<div class="estate-modal" id="parcelModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="estate-modal-backdrop" data-modal-close></div>
+  <div class="estate-modal-card">
+    <div class="estate-modal-header">
+      <h2 class="panel-title">{% trans "Add Land Parcel" %}</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-modal-close>×</button>
+    </div>
+    <form method="post" action="{% url 'website:parcel-create' %}">
+      {% csrf_token %}
+      <div class="estate-modal-body">
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Parcel Name" %}</label>{{ parcel_form.name }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Primary Crop" %}</label>{{ parcel_form.crop_type }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Area (ha)" %}</label>{{ parcel_form.area_hectares }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Tree Count" %}</label>{{ parcel_form.tree_count }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Irrigation Method" %}</label>{{ parcel_form.irrigation_type }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Soil Texture" %}</label>{{ parcel_form.soil_type }}</div>
+        </div>
+        <div class="form-group" style="margin-bottom:0;"><label class="form-label">{% trans "Notes" %}</label>{{ parcel_form.notes }}</div>
+      </div>
+      <div class="estate-modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" data-modal-close>{% trans "Cancel" %}</button>
+        <button type="submit" class="btn btn-primary btn-sm">{% trans "Save Parcel" %}</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Modal: Add Worker -->
+<div class="estate-modal" id="workerModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="estate-modal-backdrop" data-modal-close></div>
+  <div class="estate-modal-card">
+    <div class="estate-modal-header">
+      <h2 class="panel-title">{% trans "Add Worker" %}</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-modal-close>×</button>
+    </div>
+    <form method="post" action="{% url 'website:worker-create' %}">
+      {% csrf_token %}
+      <div class="estate-modal-body">
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Full Name" %}</label>{{ worker_form.name }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Skill / Role" %}</label>{{ worker_form.skill }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Daily Wage" %} ({{ active_farm.currency_label }})</label>{{ worker_form.salary }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Phone Number" %}</label>{{ worker_form.phone }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Last Collaboration" %}</label>{{ worker_form.last_employed }}</div>
+          <div class="form-group" style="display:flex; align-items:center; gap:0.5rem; padding-top:1.7rem;">
+            {{ worker_form.status }} <label class="form-label" style="margin:0;">{% trans "Available for work" %}</label>
           </div>
         </div>
       </div>
-      {% endblock %}
+      <div class="estate-modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" data-modal-close>{% trans "Cancel" %}</button>
+        <button type="submit" class="btn btn-primary btn-sm">{% trans "Save Worker" %}</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Modal: Add Product -->
+<div class="estate-modal" id="productModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="estate-modal-backdrop" data-modal-close></div>
+  <div class="estate-modal-card">
+    <div class="estate-modal-header">
+      <h2 class="panel-title">{% trans "Add Product" %}</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-modal-close>×</button>
+    </div>
+    <form method="post" action="{% url 'website:product-create' %}">
+      {% csrf_token %}
+      <div class="estate-modal-body">
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Product Name" %}</label>{{ product_form.name }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Land Parcel" %}</label>{{ product_form.parcel }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Status" %}</label>{{ product_form.status }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Budget" %} ({{ active_farm.currency_label }})</label>{{ product_form.budget }}</div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Estimated Yield (kg)" %}</label>{{ product_form.expected_yield_kg }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Season Progress (%)" %}</label>{{ product_form.completion }}</div>
+        </div>
+      </div>
+      <div class="estate-modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" data-modal-close>{% trans "Cancel" %}</button>
+        <button type="submit" class="btn btn-primary btn-sm">{% trans "Save Product" %}</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Modal: Add Tool -->
+<div class="estate-modal" id="toolModal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="estate-modal-backdrop" data-modal-close></div>
+  <div class="estate-modal-card">
+    <div class="estate-modal-header">
+      <h2 class="panel-title">{% trans "Add Equipment" %}</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-modal-close>×</button>
+    </div>
+    <form method="post" action="{% url 'website:tool-create' %}">
+      {% csrf_token %}
+      <div class="estate-modal-body">
+        <div class="form-group"><label class="form-label">{% trans "Equipment Name" %}</label>{{ tools_form.name }}</div>
+        <div class="form-grid-2">
+          <div class="form-group"><label class="form-label">{% trans "Quantity" %}</label>{{ tools_form.number }}</div>
+          <div class="form-group"><label class="form-label">{% trans "Condition" %}</label>{{ tools_form.status }}</div>
+        </div>
+      </div>
+      <div class="estate-modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" data-modal-close>{% trans "Cancel" %}</button>
+        <button type="submit" class="btn btn-primary btn-sm">{% trans "Save Equipment" %}</button>
+      </div>
+    </form>
+  </div>
+</div>
+{% endif %}
+{% endblock %}

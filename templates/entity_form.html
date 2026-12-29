@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+{% load i18n %}
+
+{% block title %}{{ entity_title }}{% endblock %}
+{% block breadcrumb %}{% trans "Edit Record" %}{% endblock %}
+{% block topbar_title %}{{ entity_title }}{% endblock %}
+
+{% block content %}
+<section class="page-intro">
+  <div>
+    <div class="page-intro-eyebrow">{% blocktrans with farm=active_farm.name %}Editing record in {{ farm }}{% endblocktrans %}</div>
+    <h1 class="page-intro-title">{{ entity_title }}</h1>
+  </div>
+  <div class="page-intro-actions">
+    <a href="{% url back_url %}" class="btn btn-outline btn-sm">{% trans "Back" %}</a>
+  </div>
+</section>
+
+<article class="panel-card" style="max-width: 680px;">
+  <div class="panel-header">
+    <div class="panel-title-group">
+      <h2 class="panel-title">{% trans "Update Details" %}</h2>
+      <p class="panel-subtitle">{% trans "Changes immediately update your dashboard analytics and ledger." %}</p>
+    </div>
+  </div>
+  <div class="panel-body">
+    <form method="post">
+      {% csrf_token %}
+      {% for field in form %}
+      <div class="form-group">
+        {% if field.field.widget.input_type == 'checkbox' %}
+          <label style="display:flex; align-items:center; gap:0.5rem; cursor:pointer;">
+            {{ field }} <span class="form-label" style="margin:0;">{{ field.label }}</span>
+          </label>
+        {% elif field.name == 'members' %}
+          <label class="form-label">{{ field.label }}</label>
+          <div class="checkbox-list">
+            {% for cb in field %}
+              <label>{{ cb.tag }} <span>{{ cb.choice_label }}</span></label>
+            {% endfor %}
+          </div>
+        {% else %}
+          <label class="form-label" for="{{ field.id_for_label }}">{{ field.label }}</label>
+          {{ field }}
+        {% endif %}
+        {% if field.errors %}
+          <div class="entity-meta" style="color:var(--status-danger); margin-top:4px;">{{ field.errors|join:" " }}</div>
+        {% endif %}
+      </div>
+      {% endfor %}
+
+      <div style="display:flex; gap:0.75rem; margin-top:1.25rem;">
+        <button type="submit" class="btn btn-primary">{% trans "Save Changes" %}</button>
+        <a href="{% url back_url %}" class="btn btn-outline">{% trans "Cancel" %}</a>
+      </div>
+    </form>
+  </div>
+</article>
+{% endblock %}

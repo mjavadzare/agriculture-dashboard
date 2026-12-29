@@ -1,186 +1,108 @@
-{% load static %}
+{% load static i18n %}
+{% get_current_language as LANGUAGE_CODE %}
+{% get_current_language_bidi as LANGUAGE_BIDI %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ LANGUAGE_CODE }}" dir="{% if LANGUAGE_BIDI %}rtl{% else %}ltr{% endif %}">
 
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <link rel="apple-touch-icon" sizes="76x76" href="{% static 'img/apple-icon.png' %}">
-  <link rel="icon" type="image/png" href="{% static 'img/favicon.png' %}">
-  <title>
-    Login
-  </title>
-  <!--     Fonts and icons     -->
-  <link rel="stylesheet" type="text/css"
-    href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700,900|Roboto+Slab:400,700" />
-  <!-- Nucleo Icons -->
-  <link href="{% static 'css/nucleo-icons.css' %}" rel="stylesheet" />
-  <link href="{% static 'css/nucleo-svg.css' %}" rel="stylesheet" />
-  <!-- Font Awesome Icons -->
-  <script src="https://kit.fontawesome.com/42d5adcbca.js" crossorigin="anonymous"></script>
-  <!-- Material Icons -->
-  <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
-  <!-- CSS Files -->
-  <link id="pagestyle" href="{% static 'css/material-dashboard.css' %}" rel="stylesheet" />
-  <!-- Nepcha Analytics (nepcha.com) -->
-  <!-- Nepcha is a easy-to-use web analytics. No cookies and fully compliant with GDPR, CCPA and PECR. -->
-  <script defer data-site="YOUR_DOMAIN_HERE" src="https://api.nepcha.com/js/nepcha-analytics.js"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{% trans 'Sign in to Classic Orchard Management' %}">
+  <link rel="icon" type="image/jpeg" href="{% static 'img/classic/estate-crest.jpg' %}">
+  <title>{% trans "Sign In" %} — {% trans "Orchard Management" %}</title>
+
+  {% include 'partials/i18n_fonts.html' %}
+  <link rel="stylesheet" href="{% static 'css/classic-orchard.css' %}">
 </head>
 
-<body class="bg-gray-200">
-  <div class="container position-sticky z-index-sticky top-0">
-    <div class="row">
-      <div class="col-12">
-        <!-- Navbar -->
-        <nav
-          class="navbar navbar-expand-lg blur border-radius-xl top-0 z-index-3 shadow position-absolute my-3 py-2 start-0 end-0 mx-4">
-          <div class="container-fluid ps-2 pe-0">
-            <a class="navbar-brand font-weight-bolder ms-lg-0 ms-3 " href="{% url 'website:dashboard' %}'">
-              <!-- مروارید سبز -->
-            </a>
-            <button class="navbar-toggler shadow-none ms-2" type="button" data-bs-toggle="collapse"
-              data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false"
-              aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon mt-2">
-                <span class="navbar-toggler-bar bar1"></span>
-                <span class="navbar-toggler-bar bar2"></span>
-                <span class="navbar-toggler-bar bar3"></span>
-              </span>
-            </button>
-            <div class="collapse navbar-collapse" id="navigation">
-              <ul class="navbar-nav mx-auto">
-                <li class="nav-item">
-                  <a class="nav-link d-flex align-items-center me-2 active" aria-current="page"
-                    href="{% url 'website:dashboard' %}">
-                    <i class="fa fa-chart-pie opacity-6 text-dark me-1"></i>
-                    داشبورد
-                  </a>
-                </li>
-                <!-- <li class="nav-item">
-                  <a class="nav-link me-2" href="../pages/profile.html">
-                    <i class="fa fa-user opacity-6 text-dark me-1"></i>
-                    پروفایل
-                  </a>
-                </li> -->
-                <li class="nav-item">
-                  <a class="nav-link me-2" href="{% url 'account:signup' %}">
-                    <i class="fas fa-user-circle opacity-6 text-dark me-1"></i>
-                    ثبت نام
-                  </a>
-                </li>
-                <!-- <li class="nav-item">
-                  <a class="nav-link me-2" href="../pages/sign-in.html">
-                    <i class="fas fa-key opacity-6 text-dark me-1"></i>
-                    Login
-                  </a>
-                </li> -->
-              </ul>
-              
-            </div>
-          </div>
-        </nav>
-        <!-- End Navbar -->
-      </div>
-    </div>
-  </div>
-  <main class="main-content  mt-0">
-    <div class="page-header align-items-start min-vh-100"
-      style="background-image: url('https://images.unsplash.com/photo-1497294815431-9365093b7331?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1950&q=80');">
-      <span class="mask bg-gradient-dark opacity-6"></span>
-      <div class="container my-auto">
-        <div class="row">
-          <div class="col-lg-4 col-md-8 col-12 mx-auto">
-            <div class="card z-index-0 fadeIn3 fadeInBottom">
-              <div class="card-header p-0 position-relative mt-n4 mx-3 z-index-2">
-                <div class="bg-gradient-primary shadow-primary border-radius-lg py-3 pe-1">
-                  <h4 class="text-white font-weight-bolder text-center mt-2 mb-0">ورود</h4>
-                  <div class="row mt-3">
-                    <!-- <div class="col-2 text-center ms-auto">
-                      <a class="btn btn-link px-3" href="javascript:;">
-                        <i class="fa fa-facebook text-white text-lg"></i>
-                      </a>
-                    </div>
-                    <div class="col-2 text-center px-1">
-                      <a class="btn btn-link px-3" href="javascript:;">
-                        <i class="fa fa-github text-white text-lg"></i>
-                      </a>
-                    </div>
-                    <div class="col-2 text-center me-auto">
-                      <a class="btn btn-link px-3" href="javascript:;">
-                        <i class="fa fa-google text-white text-lg"></i>
-                      </a>
-                    </div> -->
-                  </div>
-                </div>
-              </div>
-              <div class="card-body">
-                <form role="form" class="text-start" action="{% url 'account:login' %}" method="post">
-                  {% csrf_token %}
-                  <div class="input-group input-group-outline my-3">
-                    <input type="text" class="form-control" name="username" placeholder="ایمیل یا نام کاربری" required>
-                  </div>
-                  <div class="input-group input-group-outline mb-3">
-                    <input type="password" name="password" class="form-control" placeholder="رمز عبور" required>
-                  </div>
-                  <!-- <div class="form-check form-switch d-flex align-items-center mb-3">
-                    <input class="form-check-input" type="checkbox" id="rememberMe" checked>
-                    <label class="form-check-label mb-0 ms-3" for="rememberMe">Remember me</label>
-                  </div> -->
-                  <div class="text-center">
-                    <h6>{% include 'messages.html' %}</h6>
-                    <button type="submit" class="btn bg-gradient-primary w-100 my-4 mb-2">ورود به حساب</button>
-                  </div>
-                  <p class="mt-4 text-sm text-center">
-                    
-                    هنوز حساب کاربری ندارید؟
-                    <a href="{% url 'account:signup' %}" class="text-primary text-gradient font-weight-bold">ثبت نام</a>
-                  </p>
-                </form>
-              </div>
-            </div>
-          </div>
+<body>
+  <div class="auth-shell">
+
+    <section class="auth-form-panel">
+      <header class="auth-topbar">
+        <a href="{% url 'website:dashboard' %}" class="btn btn-ghost btn-sm">
+          <span>{% trans "Back to Dashboard" %}</span>
+        </a>
+        <div style="display:flex; align-items:center; gap:0.55rem;">
+          {% include 'partials/language_switcher.html' %}
+          <button type="button" class="icon-btn" id="themeToggleBtn" aria-label="{% trans 'Toggle light and dark theme' %}">
+            <svg data-icon-moon width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg data-icon-sun style="display:none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          </button>
         </div>
-      </div>
-      <footer class="footer position-absolute bottom-2 py-2 w-100">
-        <div class="container">
-          <div class="row align-items-center justify-content-lg-between">
-            <div class="col-12 col-md-6 my-auto">
-              <div class="copyright text-center text-sm text-white text-lg-start">
-                ©
-                <script>
-                  document.write(new Date().getFullYear())
-                </script>,
-                Developed by
-                <a href="https://github.com/mjavadzare" class="font-weight-bold" target="_blank">Mohamad Javad Zare</a>
-                for his dear father.<i class="fa fa-heart"></i></br>
-                <a href="https://github.com/mjavadzare"><i class="fab fa-github"></i></a>
-                <a href="https://t.me/www_Mohammad"><i class="fab fa-telegram"></i></a>
-                <a href="https://www.instagram.com/mmd.javad__/"><i class="fab fa-instagram"></i></a>
-              </div>
+      </header>
+
+      <main class="auth-card">
+        <h1 class="auth-card-title">{% trans "Sign In to Estate Ledger" %}</h1>
+        <p class="auth-card-subtitle">{% trans "Access your orchard operations, workforce, finances, and climate observatory." %}</p>
+
+        {% include 'messages.html' %}
+
+        <form id="login-form" action="{% url 'account:login' %}" method="post" novalidate>
+          {% csrf_token %}
+          {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+
+          <div class="form-group">
+            <label class="form-label" for="id_username">{% trans "Username or Email Address" %}</label>
+            <input id="id_username" type="text" name="username" class="form-control" placeholder="{% trans 'Enter your username or email' %}" autocomplete="username" required>
+          </div>
+
+          <div class="form-group">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+              <label class="form-label" for="id_password" style="margin-bottom:0;">{% trans "Password" %}</label>
+              <a href="{% url 'account:forget-password' %}" style="font-size:0.78rem; font-weight:600;">{% trans "Forgot password?" %}</a>
+            </div>
+            <div class="input-wrap">
+              <input id="id_password" type="password" name="password" class="form-control" placeholder="••••••••" autocomplete="current-password" required style="padding-inline-end: 2.5rem;">
+              <button type="button" class="password-toggle" data-toggle-password="id_password" aria-label="{% trans 'Show password' %}">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
             </div>
           </div>
-        </div>
+
+          <button id="login-submit-btn" type="submit" class="btn btn-primary btn-lg btn-block" style="margin-top: 0.6rem;">
+            {% trans "Sign In" %}
+          </button>
+        </form>
+
+        <p class="auth-switch-text">
+          {% trans "New to Classic Orchard?" %}
+          <a href="{% url 'account:signup' %}">{% trans "Create an account" %}</a>
+        </p>
+      </main>
+
+      <footer style="text-align:center; font-size:0.78rem; color:var(--text-muted);">
+        {% blocktrans trimmed with author='<a href="https://github.com/mjavadzare" target="_blank" rel="noopener noreferrer"><strong>Mohamad Javad Zare</strong></a>' %}Crafted with love by {{ author }} for his dear father.{% endblocktrans %}
       </footer>
-    </div>
-  </main>
-  <!--   Core JS Files   -->
-  <script src="{% static 'js/core/popper.min.js' %}"></script>
-  <script src="{% static 'js/core/bootstrap.min.js' %}"></script>
-  <script src="{% static 'js/plugins/perfect-scrollbar.min.js' %}"></script>
-  <script src="{% static 'js/plugins/smooth-scrollbar.min.js' %}"></script>
-  <script>
-    var win = navigator.platform.indexOf('Win') > -1;
-    if (win && document.querySelector('#sidenav-scrollbar')) {
-      var options = {
-        damping: '0.5'
-      }
-      Scrollbar.init(document.querySelector('#sidenav-scrollbar'), options);
-    }
-  </script>
-  <!-- Github buttons -->
-  <script async defer src="https://buttons.github.io/buttons.js"></script>
-  <!-- Control Center for Material Dashboard: parallax effects, scripts for the example pages etc -->
-  <script src="{% static 'js/material-dashboard.min.js' %}"></script>
+    </section>
+
+    <aside class="auth-visual-panel" aria-label="{% trans 'Orchard Landscape' %}">
+      <img src="{% static 'img/classic/estate-auth-bg.jpg' %}" alt="{% trans 'Golden hour terraced orchard in the mountains' %}" class="auth-visual-img">
+      <div class="auth-visual-scrim" aria-hidden="true"></div>
+
+      <div class="auth-visual-top">
+        <div class="auth-crest-row">
+          <img src="{% static 'img/classic/estate-crest.jpg' %}" alt="{% trans 'Orchard Crest' %}" class="auth-crest-img">
+          <div>
+            <div class="sidebar-brand-title" style="font-size:1.25rem;">{% trans "Orchard Management" %}</div>
+            <div class="sidebar-brand-sub">{% trans "Classic Estate Ledger" %}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-visual-bottom">
+        <blockquote class="auth-quote" style="margin:0;">
+          {% trans "The timeless harmony of a Persian garden, captured in a precise modern ledger." %}
+        </blockquote>
+        <p class="auth-quote-sub">
+          {% trans "Manage parcels, workforce, seasonal harvests, financial accounts, and hyperlocal climate in one serene workspace." %}
+        </p>
+      </div>
+    </aside>
+
+  </div>
+
+  <script src="{% static 'js/classic-orchard.js' %}"></script>
 </body>
 
 </html>

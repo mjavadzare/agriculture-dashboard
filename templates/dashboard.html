@@ -1,389 +1,498 @@
 {% extends 'base.html' %}
-{% load static %}
-{% load website_tags %}
-{% block nav %}
-<div class="collapse navbar-collapse  w-auto " id="sidenav-collapse-main">
-  <ul class="navbar-nav">
-    <li class="nav-item">
-      <a class="nav-link text-white active bg-gradient-primary" href="{% url 'website:dashboard' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">dashboard</i>
-        </div>
-        <span class="nav-link-text ms-1">داشبورد</span>
-      </a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'website:tables' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">table_view</i>
-        </div>
-        <span class="nav-link-text ms-1">جدول‌ها</span>
-      </a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'website:billing' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">receipt_long</i>
-        </div>
-        <span class="nav-link-text ms-1">صورت حساب</span>
-      </a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'website:weather' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">cloud</i>
-        </div>
-        <span class="nav-link-text ms-1">آب و هوا</span>
-      </a>
-    </li>
-    <!-- <li class="nav-item">
-      <a class="nav-link text-white " href="../pages/rtl.html">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">format_textdirection_r_to_l</i>
-        </div>
-        <span class="nav-link-text ms-1">RTL</span>
-      </a>
-    </li> -->
-    <!-- <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'website:notifications' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">notifications</i>
-        </div>
-        <span class="nav-link-text ms-1">اعلانات</span>
-      </a>
-    </li> -->
-    <li class="nav-item mt-3">
-      <h6 class="ps-4 ms-2 text-uppercase text-xs text-white font-weight-bolder opacity-8">حساب کاربری</h6>
-    </li>
-    <!-- <li class="nav-item">
-      <a class="nav-link text-white " href="../pages/profile.html">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">person</i>
-        </div>
-        <span class="nav-link-text ms-1">پروفایل</span>
-      </a>
-    </li> -->
-    {% if not request.user.is_authenticated %}
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'account:login' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">login</i>
-        </div>
-        <span class="nav-link-text ms-1">ورود</span>
-      </a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'account:signup' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">assignment</i>
-        </div>
-        <span class="nav-link-text ms-1">ثبت نام</span>
-      </a>
-    </li>
-    {% else %}
-    <li class="nav-item">
-      <a class="nav-link text-white " href="{% url 'account:logout' %}">
-        <div class="text-white text-center me-2 d-flex align-items-center justify-content-center">
-          <i class="material-icons opacity-10">login</i>
-        </div>
-        <span class="nav-link-text ms-1">خروج از حساب</span>
-      </a>
-    </li>
-    {% endif %}
-  </ul>
-</div>
-{% endblock %}
+{% load static i18n website_tags %}
+
+{% block title %}{% trans "Dashboard" %}{% endblock %}
+{% block breadcrumb %}{% trans "Dashboard" %}{% endblock %}
+{% block topbar_title %}{% blocktrans with farm=active_farm.name %}{{ farm }} Overview{% endblocktrans %}{% endblock %}
+{% block meta_description %}{% trans "Live commercial overview of orchard finances, workforce, operations, and activity chronicle." %}{% endblock %}
 
 {% block content %}
-
-<div class="container-fluid py-4">
-  <div class="row">
-    <div class="col-xl-3 col-sm-6 mb-xl-0 mb-4">
-      <div class="card">
-        <div class="card-header p-3 pt-2">
-          <div
-            class="icon icon-lg icon-shape bg-gradient-dark shadow-dark text-center border-radius-xl mt-n4 position-absolute">
-            <i class="material-icons opacity-10">attach_money</i>
-          </div>
-          <div class="text-end pt-1">
-            <p class="text-sm mb-0 text-capitalize">هزینه های این ماه (تومان)</p>
-            <h4 class="mb-0">$ 5,300,000</h4>
-          </div>
-        </div>
-        <hr class="dark horizontal my-0">
-        <div class="card-footer p-3">
-          <p class="mb-0"><span class="text-success text-sm font-weight-bolder">+55% </span>نسبت به ماه پیش</p>
-        </div>
-      </div>
-    </div>
-    <div class="col-xl-3 col-sm-6 mb-xl-0 mb-4">
-      <div class="card">
-        <div class="card-header p-3 pt-2">
-          <div
-            class="icon icon-lg icon-shape bg-gradient-primary shadow-primary text-center border-radius-xl mt-n4 position-absolute">
-            <i class="material-icons opacity-10">person</i>
-          </div>
-          <div class="text-end pt-1">
-            <p class="text-sm mb-0 text-capitalize">کارگران در دسترس</p>
-            <h4 class="mb-0">{% available_workers %}</h4>
-          </div>
-        </div>
-        <hr class="dark horizontal my-0">
-        <div class="card-footer p-3">
-          <p class="mb-0"><span class="text-success text-sm font-weight-bolder"><i class="material-icons opacity-10">done</i></span>کارگر قابل دسترس وجود دارد</p>
-        </div>
-      </div>
-    </div>
-    <div class="col-xl-3 col-sm-6 mb-xl-0 mb-4">
-      <div class="card">
-        <div class="card-header p-3 pt-2">
-          <div
-            class="icon icon-lg icon-shape bg-gradient-success shadow-success text-center border-radius-xl mt-n4 position-absolute">
-            <i class="material-icons opacity-10">weekend</i>
-          </div>
-          <div class="text-end pt-1">
-            <p class="text-sm mb-0 text-capitalize">فعالیت های این هفته</p>
-            <h4 class="mb-0">3</h4>
-          </div>
-        </div>
-        <hr class="dark horizontal my-0">
-        <div class="card-footer p-3">
-          <p class="mb-0"><span class="text-danger text-sm font-weight-bolder">-25%</span> نسبت به هفته پیش</p>
-        </div>
-      </div>
-    </div>
-    <div class="col-xl-3 col-sm-6">
-      <div class="card">
-        <div class="card-header p-3 pt-2">
-          <div
-            class="icon icon-lg icon-shape bg-gradient-info shadow-info text-center border-radius-xl mt-n4 position-absolute">
-            <i class="material-icons opacity-10">money</i>
-          </div>
-          <div class="text-end pt-1">
-            <p class="text-sm mb-0 text-capitalize">فروش امسال (تومان)</p>
-            <h4 class="mb-0">$ 50,000,000</h4>
-          </div>
-        </div>
-        <hr class="dark horizontal my-0">
-        <div class="card-footer p-3">
-          <p class="mb-0"><span class="text-success text-sm font-weight-bolder">+5% </span>نسبت به پارسال</p>
-        </div>
-      </div>
-    </div>
+<section class="page-intro">
+  <div>
+    <div class="page-intro-eyebrow"><bdi>{{ active_farm.region }}</bdi> · {{ analytics.total_parcel_area|fa_number }} {% trans "ha" %}</div>
+    <h1 class="page-intro-title">{% blocktrans with user=request.user.first_name|default:request.user.username %}Welcome, {{ user }}{% endblocktrans %}</h1>
+    <p class="page-intro-desc">{% blocktrans with farm=active_farm.name %}Live summary of financial balance, workforce readiness, operations, and recent chronicle for {{ farm }}.{% endblocktrans %}</p>
   </div>
-  <div class="row mt-4">
-    <div class="col-lg-4 col-md-6 mt-4 mb-4">
-      <div class="card z-index-2 ">
-        <div class="card-header p-0 position-relative mt-n4 mx-3 z-index-2 bg-transparent">
-          <div class="bg-gradient-primary shadow-primary border-radius-lg py-3 pe-1">
-            <div class="chart">
-              <canvas id="chart-bars" class="chart-canvas" height="170"></canvas>
-            </div>
-          </div>
-        </div>
-        <div class="card-body">
-          <h6 class="mb-0 ">ساعت فعالیت در باغ</h6>
-          <p class="text-sm ">نمودار ساعات فعالیت در هفته</p>
-          <hr class="dark horizontal">
-          <!-- <div class="d-flex ">
-            <i class="material-icons text-sm my-auto me-1">schedule</i>
-            <p class="mb-0 text-sm"> campaign sent 2 days ago </p>
-          </div> -->
-        </div>
-      </div>
-    </div>
-    <div class="col-lg-4 col-md-6 mt-4 mb-4">
-      <div class="card z-index-2  ">
-        <div class="card-header p-0 position-relative mt-n4 mx-3 z-index-2 bg-transparent">
-          <div class="bg-gradient-success shadow-success border-radius-lg py-3 pe-1">
-            <div class="chart">
-              <canvas id="chart-line" class="chart-canvas" height="170"></canvas>
-            </div>
-          </div>
-        </div>
-        <div class="card-body">
-          <h6 class="mb-0 ">فروش محصولات ماهانه</h6>
-          <p class="text-sm ">  <span class="font-weight-bolder">+15%</span> افزایش نسبت به ماه قبل</p>
-          <hr class="dark horizontal">
-          <!-- <div class="d-flex ">
-            <i class="material-icons text-sm my-auto me-1">schedule</i>
-            <p class="mb-0 text-sm"> updated 4 min ago </p>
-          </div> -->
-        </div>
-      </div>
-    </div>
-    <div class="col-lg-4 mt-4 mb-3">
-      <div class="card z-index-2 ">
-        <div class="card-header p-0 position-relative mt-n4 mx-3 z-index-2 bg-transparent">
-          <div class="bg-gradient-dark shadow-dark border-radius-lg py-3 pe-1">
-            <div class="chart">
-              <canvas id="chart-line-tasks" class="chart-canvas" height="170"></canvas>
-            </div>
-          </div>
-        </div>
-        <div class="card-body">
-          <h6 class="mb-0 ">فعالیت های انجام شده</h6>
-          <p class="text-sm ">نمودار فعالیت های انجام شده در هفته</p>
-          <hr class="dark horizontal">
-          <!-- <div class="d-flex ">
-            <i class="material-icons text-sm my-auto me-1">schedule</i>
-            <p class="mb-0 text-sm">just updated</p>
-          </div> -->
-        </div>
-      </div>
-    </div>
+  <div class="page-intro-actions">
+    {% if farm_membership.can_manage_operations %}
+    <button id="btn-open-project-modal" type="button" class="btn btn-primary" data-modal-open="projectModal">
+      <span>+ {% trans "New Operation" %}</span>
+    </button>
+    {% endif %}
+    <a id="cta-view-billing" href="{% url 'website:billing' %}" class="btn btn-outline">
+      <span>{% trans "Financial Ledger" %}</span>
+    </a>
+    <a id="cta-view-weather" href="{% url 'website:weather' %}" class="btn btn-outline">
+      <span>{% trans "Climate Observatory" %}</span>
+    </a>
   </div>
-  <div class="row mb-4">
-    <div class="col-lg-8 col-md-6 mb-md-0 mb-4">
-      <div class="card">
-        <div class="card-header pb-0">
-          <div class="row">
-            <div class="col-lg-6 col-7">
-              <h6>پروژه ها</h6>
-              <p class="text-sm mb-0">
-                <i class="fa fa-check text-info" aria-hidden="true"></i>
-                <span class="font-weight-bold ms-1">{{done_projects}} done</span> this month
-                
-              </p>
-            </div>
-            <div class="col-lg-6 col-5 my-auto text-end">
-              <!-- <div class="dropdown float-lg-end pe-4">
-                <a class="cursor-pointer" id="dropdownTable" data-bs-toggle="dropdown" aria-expanded="false">
-                  <i class="fa fa-ellipsis-v text-secondary"></i>
-                </a>
-                <ul class="dropdown-menu px-2 py-3 ms-sm-n4 ms-n5" aria-labelledby="dropdownTable">
-                  <li><a class="dropdown-item border-radius-md" href="javascript:;">Action</a></li>
-                  <li><a class="dropdown-item border-radius-md" href="javascript:;">Another action</a></li>
-                  <li><a class="dropdown-item border-radius-md" href="javascript:;">Something else here</a></li>
-                </ul>
-              </div> -->
-            </div>
+</section>
+
+<!-- 100% Live Database KPI Cards -->
+<section class="kpi-grid" aria-label="{% trans 'Key Orchard Indicators' %}">
+  <article class="kpi-card">
+    <div class="kpi-top">
+      <span class="kpi-label">{% trans "Monthly Expenses" %}</span>
+      <div class="kpi-icon-box kpi-icon-box--gold" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12V7H5a2 2 0 0 1 0-4h14v4"/><path d="M3 5v14a2 2 0 0 0 2 2h16v-5"/><path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/></svg>
+      </div>
+    </div>
+    <div class="kpi-value-row">
+      <span class="kpi-value">{{ analytics.monthly_expense|fa_number }}</span>
+      <span class="kpi-unit">{{ active_farm.currency_label }}</span>
+    </div>
+    <div class="kpi-footer">
+      <span>{% trans "vs. last month" %}</span>
+      {% if analytics.monthly_expense_delta is not None %}
+        <span class="{% if analytics.monthly_expense_delta > 0 %}trend-down{% else %}trend-up{% endif %}">
+          {% if analytics.monthly_expense_delta > 0 %}+{% endif %}{{ analytics.monthly_expense_delta|fa_number }}%
+        </span>
+      {% else %}
+        <span>{% trans "Live" %}</span>
+      {% endif %}
+    </div>
+  </article>
+
+  <article class="kpi-card kpi-card--forest">
+    <div class="kpi-top">
+      <span class="kpi-label">{% trans "Available Workers" %}</span>
+      <div class="kpi-icon-box" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+    </div>
+    <div class="kpi-value-row">
+      <span class="kpi-value">{{ analytics.available_workers_count|fa_number }}</span>
+      <span class="kpi-unit">{% trans "ready for field" %}</span>
+    </div>
+    <div class="kpi-footer">
+      <span>{% blocktrans with count=analytics.total_workers_count|fa_number %}Total registered: {{ count }}{% endblocktrans %}</span>
+      <span class="trend-up">{% trans "Active" %}</span>
+    </div>
+  </article>
+
+  <article class="kpi-card kpi-card--forest">
+    <div class="kpi-top">
+      <span class="kpi-label">{% trans "Completed Operations" %}</span>
+      <div class="kpi-icon-box" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+    </div>
+    <div class="kpi-value-row">
+      <span class="kpi-value">{{ analytics.done_projects_count|fa_number }}</span>
+      <span class="kpi-unit">{% blocktrans with total=analytics.total_projects_count|fa_number %}of {{ total }} operations{% endblocktrans %}</span>
+    </div>
+    <div class="kpi-footer">
+      <span>{{ analytics.total_parcels_count|fa_number }} {% trans "parcels" %} · {{ analytics.total_products_count|fa_number }} {% trans "products" %}</span>
+      <span class="trend-up">{% trans "Live" %}</span>
+    </div>
+  </article>
+
+  <article class="kpi-card">
+    <div class="kpi-top">
+      <span class="kpi-label">{% trans "Annual Revenue" %}</span>
+      <div class="kpi-icon-box kpi-icon-box--gold" aria-hidden="true">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+      </div>
+    </div>
+    <div class="kpi-value-row">
+      <span class="kpi-value">{{ analytics.annual_income|fa_number }}</span>
+      <span class="kpi-unit">{{ active_farm.currency_label }}</span>
+    </div>
+    <div class="kpi-footer">
+      <span>{% trans "Net balance" %}: {{ analytics.net_balance|fa_number }}</span>
+      {% if analytics.annual_income_delta is not None %}
+        <span class="{% if analytics.annual_income_delta >= 0 %}trend-up{% else %}trend-down{% endif %}">
+          {% if analytics.annual_income_delta >= 0 %}+{% endif %}{{ analytics.annual_income_delta|fa_number }}%
+        </span>
+      {% else %}
+        <span class="trend-up">{% trans "Balanced" %}</span>
+      {% endif %}
+    </div>
+  </article>
+</section>
+
+<!-- 100% Live Database Charts -->
+<section class="charts-grid" aria-label="{% trans 'Live Orchard Analytics' %}">
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "7-Day Work Hours" %}</h2>
+        <p class="panel-subtitle">{% trans "Logged field operation hours" %}</p>
+      </div>
+      <span class="status-badge status-badge--info">{% trans "This Week" %}</span>
+    </div>
+    <div class="panel-body">
+      <div class="chart-stage">
+        <canvas id="chart-bars" aria-label="{% trans 'Weekly work hours chart' %}"></canvas>
+      </div>
+    </div>
+  </article>
+
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "6-Month Revenue & Cost" %}</h2>
+        <p class="panel-subtitle">{% blocktrans with unit=chart_data.currency_unit %}Measured in {{ unit }}{% endblocktrans %}</p>
+      </div>
+      <span class="status-badge status-badge--success">{% trans "Ledger" %}</span>
+    </div>
+    <div class="panel-body">
+      <div class="chart-stage">
+        <canvas id="chart-line" aria-label="{% trans 'Monthly revenue and expense chart' %}"></canvas>
+      </div>
+    </div>
+  </article>
+
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Monthly Operations" %}</h2>
+        <p class="panel-subtitle">{% trans "Logged orchard activities (6 mo)" %}</p>
+      </div>
+      <span class="status-badge status-badge--neutral">{% trans "Seasonal" %}</span>
+    </div>
+    <div class="panel-body">
+      <div class="chart-stage">
+        <canvas id="chart-line-tasks" aria-label="{% trans 'Monthly operations chart' %}"></canvas>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- Live Projects Ledger + Live Activity Chronicle -->
+<section class="main-split-grid">
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Operations & Projects Ledger" %}</h2>
+        <p class="panel-subtitle">{% blocktrans with done=done_projects|fa_number total=total_projects|fa_number %}{{ done }} of {{ total }} operations completed{% endblocktrans %}</p>
+      </div>
+      {% if farm_membership.can_manage_operations %}
+      <button type="button" class="btn btn-outline btn-sm" data-modal-open="projectModal">+ {% trans "New Operation" %}</button>
+      {% endif %}
+    </div>
+    <div class="panel-body panel-body--flush">
+      {% if projects %}
+      <div class="table-scroll">
+        <table class="classic-table">
+          <thead>
+            <tr>
+              <th>{% trans "Operation" %}</th>
+              <th>{% trans "Team" %}</th>
+              <th>{% trans "Budget" %} ({{ active_farm.currency_label }})</th>
+              <th>{% trans "Progress" %}</th>
+              {% if farm_membership.can_manage_operations %}<th>{% trans "Actions" %}</th>{% endif %}
+            </tr>
+          </thead>
+          <tbody>
+            {% for project in projects %}
+            <tr>
+              <td>
+                <div class="entity-cell">
+                  <img src="{% static 'img/small-logos/shovel.png' %}" alt="" class="entity-avatar">
+                  <div>
+                    <div class="entity-title">{{ project.name }}</div>
+                    <div class="entity-meta">
+                      {{ project.get_category_display }}{% if project.parcel %} · {{ project.parcel.name }}{% endif %}{% if project.work_hours %} · {{ project.work_hours|fa_number }} {% trans "hrs" %}{% endif %}
+                    </div>
+                  </div>
+                </div>
+              </td>
+              <td>
+                <div class="avatar-stack">
+                  {% for member in project.members.all %}
+                  <img src="{{ member.image.url }}" alt="{{ member.name }}" title="{{ member.name }}" class="avatar-stack-item">
+                  {% empty %}
+                  <span class="entity-meta">{% trans "Unassigned" %}</span>
+                  {% endfor %}
+                </div>
+              </td>
+              <td class="tabular-nums"><strong>{{ project.budget|fa_number }}</strong></td>
+              <td class="progress-cell">
+                <div class="progress-meta">
+                  <span>{% if project.completion >= 100 %}{% trans "Completed" %}{% else %}{% trans "In Progress" %}{% endif %}</span>
+                  <span>{{ project.completion|fa_number }}%</span>
+                </div>
+                <div class="progress-track" role="progressbar" aria-valuenow="{{ project.completion }}" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-fill {% if project.completion >= 100 %}progress-fill--complete{% endif %}" style="width: {{ project.completion }}%;"></div>
+                </div>
+              </td>
+              {% if farm_membership.can_manage_operations %}
+              <td>
+                <div class="inline-actions">
+                  <a href="{% url 'website:project-edit' project.id %}" class="btn btn-ghost btn-sm">{% trans "Edit" %}</a>
+                  <form method="post" action="{% url 'website:project-delete' project.id %}" onsubmit="return confirm('{% trans 'Delete this operation?' %}');">
+                    {% csrf_token %}
+                    <button type="submit" class="btn-danger-ghost">{% trans "Delete" %}</button>
+                  </form>
+                </div>
+              </td>
+              {% endif %}
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      {% else %}
+      <div class="empty-state">
+        <h3 class="empty-state-title">{% trans "No operations logged yet" %}</h3>
+        <p class="empty-state-text">{% trans "Click 'New Operation' to schedule seasonal orchard work such as pruning, spraying, irrigation, or harvest." %}</p>
+      </div>
+      {% endif %}
+    </div>
+  </article>
+
+  <article class="panel-card">
+    <div class="panel-header">
+      <div class="panel-title-group">
+        <h2 class="panel-title">{% trans "Live Orchard Chronicle" %}</h2>
+        <p class="panel-subtitle">{% trans "Audit trail of recent orchard activity" %}</p>
+      </div>
+    </div>
+    <div class="panel-body">
+      {% if activities %}
+      <ul class="chronicle-list">
+        {% for act in activities %}
+        <li class="chronicle-item">
+          <span class="chronicle-dot {% if act.category == 'finance' %}chronicle-dot--forest{% elif act.category == 'alert' %}chronicle-dot--danger{% endif %}" aria-hidden="true"></span>
+          <div class="chronicle-title">{{ act.summary }}</div>
+          <div class="chronicle-time">
+            {% if act.actor %}{{ act.actor.get_full_name|default:act.actor.username }} · {% endif %}
+            {% blocktrans with ago=act.created_date|timesince %}{{ ago }} ago{% endblocktrans %}
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+      {% else %}
+      <div class="empty-state">
+        <h3 class="empty-state-title">{% trans "No activity recorded yet" %}</h3>
+        <p class="empty-state-text">{% trans "Every operation or financial transaction will automatically appear in this live chronicle." %}</p>
+      </div>
+      {% endif %}
+    </div>
+  </article>
+</section>
+
+<!-- In-App Create Project Modal -->
+{% if farm_membership.can_manage_operations %}
+<div class="estate-modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+  <div class="estate-modal-backdrop" data-modal-close></div>
+  <div class="estate-modal-card">
+    <div class="estate-modal-header">
+      <h2 class="panel-title" id="projectModalTitle">{% trans "Create New Operation" %}</h2>
+      <button type="button" class="btn btn-ghost btn-sm" data-modal-close aria-label="{% trans 'Close' %}">×</button>
+    </div>
+    <form method="post" action="{% url 'website:project-create' %}">
+      {% csrf_token %}
+      <div class="estate-modal-body">
+        <div class="form-group">
+          <label class="form-label" for="{{ project_form.name.id_for_label }}">{% trans "Operation Title" %}</label>
+          {{ project_form.name }}
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label" for="{{ project_form.category.id_for_label }}">{% trans "Category" %}</label>
+            {{ project_form.category }}
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="{{ project_form.parcel.id_for_label }}">{% trans "Land Parcel" %}</label>
+            {{ project_form.parcel }}
           </div>
         </div>
-        <div class="card-body px-0 pb-2">
-          <div class="table-responsive">
-            <table class="table align-items-center mb-0">
-              <thead>
-                <tr>
-                  <th class="text-uppercase text-secondary text-xxs font-weight-bolder opacity-7">کار ها</th>
-                  <th class="text-uppercase text-secondary text-xxs font-weight-bolder opacity-7 ps-2">کارکنان</th>
-                  <th class="text-center text-uppercase text-secondary text-xxs font-weight-bolder opacity-7">بودجه
-                  </th>
-                  <th class="text-center text-uppercase text-secondary text-xxs font-weight-bolder opacity-7">
-                      درصد پیشرفت</th>
-                </tr>
-              </thead>
-              <tbody>
-              {% for project in projects %}
-                <tr>
-                  <td>
-                    <div class="d-flex px-2 py-1">
-                      <div>
-                        <img src="{% static 'img/small-logos/shovel.png' %}" class="avatar-sm me-3" alt="xd">
-                      </div>
-                      <div class="d-flex flex-column justify-content-center">
-                        <h6 class="mb-0 text-sm">{{project.name}}</h6>
-                      </div>
-                    </div>
-                  </td>
-                  <td>
-                    <div class="avatar-group mt-2">
-                      {% for member in project.members.all %}
-                      <a href="javascript:;" class="avatar avatar-xs rounded-circle" data-bs-toggle="tooltip"
-                        data-bs-placement="bottom" title="{{member.name}}">
-                        <img src="{{member.image.url}}" alt="team1">
-                      </a>
-                      {% endfor %}
-                    </div>
-                  </td>
-                  <td class="align-middle text-center text-sm">
-                    <span class="text-xs font-weight-bold"> {{project.budget}} </span>
-                  </td>
-                  <td class="align-middle">
-                    <div class="progress-wrapper w-75 mx-auto">
-                      <div class="progress-info">
-                        <div class="progress-percentage">
-                          <span class="text-xs font-weight-bold">{{project.completion}}%</span>
-                        </div>
-                      </div>
-                      <div class="progress">
-                        <div class="progress-bar bg-gradient-info w-{{project.completion}}" role="progressbar" aria-valuenow="{{project.completion}}"
-                          aria-valuemin="0" aria-valuemax="100"></div>
-                      </div>
-                    </div>
-                  </td>
-                </tr>
-              {% endfor %}
-
-              </tbody>
-            </table>
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label" for="{{ project_form.budget.id_for_label }}">{% trans "Budget" %} ({{ active_farm.currency_label }})</label>
+            {{ project_form.budget }}
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="{{ project_form.work_hours.id_for_label }}">{% trans "Work Hours" %}</label>
+            {{ project_form.work_hours }}
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label class="form-label" for="{{ project_form.completion.id_for_label }}">{% trans "Completion (0–100%)" %}</label>
+            {{ project_form.completion }}
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="{{ project_form.due_date.id_for_label }}">{% trans "Target Date" %}</label>
+            {{ project_form.due_date }}
+          </div>
+        </div>
+        <div class="form-group" style="margin-bottom:0;">
+          <label class="form-label">{% trans "Assigned Team (Workers)" %}</label>
+          <div class="checkbox-list">
+            {% for cb in project_form.members %}
+              <label>{{ cb.tag }} <span>{{ cb.choice_label }}</span></label>
+            {% empty %}
+              <span class="entity-meta">{% trans "Add workers in the Registers section first." %}</span>
+            {% endfor %}
           </div>
         </div>
       </div>
-    </div>
-
-
-    <div class="col-lg-4 col-md-6">
-      <div class="card h-100">
-        <div class="card-header pb-0">
-          <h6>نمای کلی فعالیت ها</h6>
-          <!-- <p class="text-sm">
-            <i class="fa fa-arrow-up text-success" aria-hidden="true"></i>
-            <span class="font-weight-bold">24%</span> this month
-          </p> -->
-        </div>
-        <div class="card-body p-3">
-          <div class="timeline timeline-one-side">
-            <div class="timeline-block mb-3">
-              <span class="timeline-step">
-                <i class="material-icons text-success text-gradient">notifications</i>
-              </span>
-              <div class="timeline-content">
-                <h6 class="text-dark text-sm font-weight-bold mb-0">یک میلیون تومان برای بیمه ی باغ پرداخت شده</h6>
-                <p class="text-secondary font-weight-bold text-xs mt-1 mb-0">22 DEC 7:20 PM</p>
-              </div>
-            </div>
-            <div class="timeline-block mb-3">
-              <span class="timeline-step">
-                <i class="material-icons text-danger text-gradient">code</i>
-              </span>
-              <div class="timeline-content">
-                <h6 class="text-dark text-sm font-weight-bold mb-0">سفارش نهال سیب</h6>
-                <p class="text-secondary font-weight-bold text-xs mt-1 mb-0">21 DEC 11 PM</p>
-              </div>
-            </div>
-            <div class="timeline-block mb-3">
-              <span class="timeline-step">
-                <i class="material-icons text-info text-gradient">shopping_cart</i>
-              </span>
-              <div class="timeline-content">
-                <h6 class="text-dark text-sm font-weight-bold mb-0">خرید سم برای آفت زدایی</h6>
-                <p class="text-secondary font-weight-bold text-xs mt-1 mb-0">21 DEC 9:34 PM</p>
-              </div>
-            </div>
-            <div class="timeline-block mb-3">
-              <span class="timeline-step">
-                <i class="material-icons text-warning text-gradient">credit_card</i>
-              </span>
-              <div class="timeline-content">
-                <h6 class="text-dark text-sm font-weight-bold mb-0">کارت بانکی جدید اضافه شد</h6>
-                <p class="text-secondary font-weight-bold text-xs mt-1 mb-0">20 DEC 2:20 AM</p>
-              </div>
-            </div>
-            
-            <div class="timeline-block">
-              <span class="timeline-step">
-                <i class="material-icons text-dark text-gradient">payments</i>
-              </span>
-              <div class="timeline-content">
-                <h6 class="text-dark text-sm font-weight-bold mb-0">یک روز استراحت در خانه</h6>
-                <p class="text-secondary font-weight-bold text-xs mt-1 mb-0">17 DEC</p>
-              </div>
-            </div>
-          </div>
-        </div>
+      <div class="estate-modal-footer">
+        <button type="button" class="btn btn-outline btn-sm" data-modal-close>{% trans "Cancel" %}</button>
+        <button id="submit-project-btn" type="submit" class="btn btn-primary btn-sm">{% trans "Save Operation" %}</button>
       </div>
-    </div>
+    </form>
   </div>
+</div>
+{% endif %}
 
+{{ chart_data|json_script:"dashboard-chart-data" }}
+{% endblock %}
+
+{% block extra_js %}
+<script src="{% static 'js/plugins/chartjs.min.js' %}"></script>
+<script>
+(function () {
+  "use strict";
+  if (typeof Chart === "undefined") return;
+  const dataEl = document.getElementById("dashboard-chart-data");
+  if (!dataEl) return;
+  const chartData = JSON.parse(dataEl.textContent);
+  const chartInstances = [];
+
+  function activeFont() {
+    const val = getComputedStyle(document.documentElement).getPropertyValue("--font-sans");
+    return (val && val.trim()) || "sans-serif";
+  }
+
+  function palette() {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    return {
+      forest: isDark ? "#4d9a79" : "#1e4736",
+      forestFill: isDark ? "rgba(77, 154, 121, 0.16)" : "rgba(30, 71, 54, 0.10)",
+      gold: isDark ? "#d9b266" : "#b58a3e",
+      goldFill: isDark ? "rgba(217, 178, 102, 0.16)" : "rgba(181, 138, 62, 0.12)",
+      danger: isDark ? "#e38c84" : "#94342d",
+      grid: isDark ? "rgba(239, 234, 224, 0.08)" : "rgba(24, 36, 30, 0.08)",
+      tick: isDark ? "#a7b4ac" : "#647269",
+      tooltipBg: isDark ? "#0b1410" : "#152b22",
+      tooltipText: "#f8f2e4",
+      font: activeFont()
+    };
+  }
+
+  function commonOptions(p, showLegend) {
+    return {
+      responsive: true,
+      maintainAspectRatio: false,
+      plugins: {
+        legend: {
+          display: !!showLegend,
+          labels: { color: p.tick, font: { family: p.font, size: 11 }, boxWidth: 10 }
+        },
+        tooltip: {
+          backgroundColor: p.tooltipBg,
+          titleColor: p.tooltipText,
+          bodyColor: p.tooltipText,
+          padding: 10,
+          cornerRadius: 8,
+          titleFont: { family: p.font, size: 12 },
+          bodyFont: { family: p.font, size: 12 }
+        }
+      },
+      scales: {
+        y: {
+          beginAtZero: true,
+          grid: { color: p.grid, drawBorder: false },
+          ticks: { color: p.tick, font: { family: p.font, size: 11 } }
+        },
+        x: {
+          grid: { display: false, drawBorder: false },
+          ticks: { color: p.tick, font: { family: p.font, size: 11 } }
+        }
+      }
+    };
+  }
+
+  function renderCharts() {
+    while (chartInstances.length) {
+      chartInstances.pop().destroy();
+    }
+    const p = palette();
+
+    const barEl = document.getElementById("chart-bars");
+    if (barEl) {
+      chartInstances.push(new Chart(barEl.getContext("2d"), {
+        type: "bar",
+        data: {
+          labels: chartData.weekly_labels,
+          datasets: [{
+            label: chartData.label_hours,
+            data: chartData.weekly_hours,
+            backgroundColor: p.forest,
+            hoverBackgroundColor: p.gold,
+            borderRadius: 6,
+            maxBarThickness: 18
+          }]
+        },
+        options: commonOptions(p, false)
+      }));
+    }
+
+    const salesEl = document.getElementById("chart-line");
+    if (salesEl) {
+      chartInstances.push(new Chart(salesEl.getContext("2d"), {
+        type: "line",
+        data: {
+          labels: chartData.monthly_labels,
+          datasets: [
+            {
+              label: chartData.label_income + " (" + chartData.currency_unit + ")",
+              data: chartData.monthly_income,
+              borderColor: p.gold,
+              backgroundColor: p.goldFill,
+              borderWidth: 2.5,
+              pointRadius: 3.5,
+              pointBackgroundColor: p.gold,
+              tension: 0.35,
+              fill: true
+            },
+            {
+              label: chartData.label_expense + " (" + chartData.currency_unit + ")",
+              data: chartData.monthly_expense,
+              borderColor: p.danger,
+              backgroundColor: "transparent",
+              borderWidth: 2,
+              borderDash: [5, 4],
+              pointRadius: 3,
+              pointBackgroundColor: p.danger,
+              tension: 0.35,
+              fill: false
+            }
+          ]
+        },
+        options: commonOptions(p, true)
+      }));
+    }
+
+    const tasksEl = document.getElementById("chart-line-tasks");
+    if (tasksEl) {
+      chartInstances.push(new Chart(tasksEl.getContext("2d"), {
+        type: "line",
+        data: {
+          labels: chartData.monthly_labels,
+          datasets: [{
+            label: chartData.label_ops,
+            data: chartData.monthly_ops,
+            borderColor: p.forest,
+            backgroundColor: p.forestFill,
+            borderWidth: 2.5,
+            pointRadius: 3.5,
+            pointBackgroundColor: p.forest,
+            tension: 0.35,
+            fill: true
+          }]
+        },
+        options: commonOptions(p, false)
+      }));
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", renderCharts);
+  window.addEventListener("orchard:theme-change", renderCharts);
+})();
+</script>
 {% endblock %}
