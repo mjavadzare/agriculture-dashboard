@@ -24,8 +24,8 @@ class CommercialMultiTenancyAndApiTests(TestCase):
             username="owner_a",
             email="a@orchard.test",
             password="StrongPasswordA1!",
-            first_name="آرش",
-            last_name="کریمی",
+            first_name="محمدجواد",
+            last_name="زارع",
         )
         self.owner_b = User.objects.create_user(
             username="owner_b",
@@ -228,7 +228,8 @@ class MultilingualI18nTests(TestCase):
             username="i18n_owner",
             email="i18n@orchard.test",
             password="StrongI18nPassword1!",
-            first_name="Nima",
+            first_name="محمدجواد",
+            last_name="زارع",
         )
         self.farm = ensure_user_has_farm(self.user, preferred_name="Heritage Orchard")
 

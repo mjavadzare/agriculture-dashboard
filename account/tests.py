@@ -112,20 +112,20 @@ class AuthSecurityTestCase(TestCase):
         resp = self.client.post(
             reverse("account:signup"),
             {
-                "first_name": "رضا",
-                "last_name": "اکبری",
-                "farm_name": "باغ سیب اکبری",
-                "username": "reza_akbari",
-                "email": "reza@example.com",
+                "first_name": "محمدجواد",
+                "last_name": "زارع",
+                "farm_name": "باغ سیب بهارستان",
+                "username": "mjavad_demo",
+                "email": "mjavad@example.com",
                 "password1": "StrongOrchardPass99!",
                 "password2": "StrongOrchardPass99!",
             },
         )
         self.assertRedirects(resp, reverse("account:login"))
-        user = User.objects.get(username="reza_akbari")
+        user = User.objects.get(username="mjavad_demo")
         membership = FarmMembership.objects.get(user=user)
         self.assertEqual(membership.role, FarmMembership.Role.OWNER)
-        self.assertEqual(membership.farm.name, "باغ سیب اکبری")
+        self.assertEqual(membership.farm.name, "باغ سیب بهارستان")
 
     def test_logout_requires_post(self):
         self.client.force_login(self.victim)
