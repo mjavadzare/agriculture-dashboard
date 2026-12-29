@@ -81,7 +81,7 @@ server {
 }
 ```
 
-> **Note:** Static files (`/static/*`) — including self-hosted `Mikhak-VF.woff2`, CSS, JS, and heritage artwork — are served directly with gzip/brotli compression and immutable cache headers by **WhiteNoise** (`CompressedManifestStaticFilesStorage`).
+> **Note:** Static files (`/static/*`) — including self-hosted `Amiri`, `Parastoo VF`, and `Mikhak VF` WOFF2 fonts, CSS, JS, and heritage artwork — are served directly with gzip/brotli compression and immutable cache headers by **WhiteNoise** (`CompressedManifestStaticFilesStorage`).
 
 ---
 

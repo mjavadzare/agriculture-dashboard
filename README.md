@@ -26,7 +26,7 @@
 - **Precision Financial Ledger & PCI-Safe Cards** — Exact `DecimalField` accounting with `@transaction.atomic` income/expense entries that automatically balance linked bank accounts, PCI-masked card storage (`•••• •••• •••• 7852`), multi-currency support (`IRT`, `IRR`, `USD`, `EUR`), and UTF-8 Excel-friendly CSV exports.
 - **Hyperlocal Climate Observatory** — Spatially and language-cached OpenWeatherMap telemetry (with graceful offline fallback), daily Growing Degree Days (`GDD`, base 10 °C), overnight frost risk monitoring, and wind-speed safe spraying advisories (`< 15 km/h`).
 - **OpenAPI 3.1 REST API (`/api/v1/*`)** — Built with Django Ninja and Pydantic v2, supporting SHA-256 hashed Bearer tokens (`APIToken`), hardware `X-Device-Key` ingestion/command polling, `X-Farm-ID` tenant switching, and interactive Swagger docs at `/api/docs`.
-- **9-Language Internationalization & Soft SIL OFL Typography** — Full native localization across **9 languages** (`fa`, `en`, `ar`, `de`, `fr`, `nl`, `zh-hans`, `ja`, `ko`) with automatic RTL/LTR layout mirroring, locale-aware numerals/dates, and soft open-source SIL OFL 1.1 fonts (including self-hosted `Mikhak VF` for zero-CDN Persian/Arabic rendering).
+- **9-Language Internationalization & Heritage SIL OFL Typography** — Full native localization across **9 languages** (`fa`, `en`, `ar`, `de`, `fr`, `nl`, `zh-hans`, `ja`, `ko`) with automatic RTL/LTR layout mirroring, locale-aware numerals/dates, and open-source SIL OFL 1.1 manuscript & classical typography (self-hosted `Amiri` + `Parastoo VF` + `Mikhak VF` for zero-CDN Persian/Arabic, `Cormorant Garamond` + `Source Sans 3` for Latin).
 - **Hardened Security & Production Infra** — Duplicate-email-safe authentication backend, SHA-256 single-use expiring password reset tokens, CSRF-protected POST-only logout, WhiteNoise fingerprinted static assets, multi-stage `Dockerfile`, `docker-compose.yml` (PostgreSQL 16 + Redis 7), and GitHub Actions CI.
 
 ---
@@ -63,16 +63,16 @@ See [docs/architecture.md](docs/architecture.md) for the complete ER diagram, te
 
 ## Supported Languages & Open-Source Typography
 
-Every font family in the platform is **100% open-source under the SIL Open Font License 1.1**:
+Every font family in the platform is **100% open-source under the SIL Open Font License 1.1**, pairing classical ancient-Persian / medieval manuscript headings with crisp, uncluttered UI legibility:
 
-| Language | Code | Direction | Soft Open-Source Typography (SIL OFL 1.1) | Numerals & Calendar |
+| Language | Code | Direction | Open-Source Heritage Typography (SIL OFL 1.1) | Numerals & Calendar |
 | :--- | :---: | :---: | :--- | :--- |
-| **Persian** *(default)* | `fa` | `RTL` | **Mikhak VF** *(self-hosted local WOFF2, 66 KB)* | Persian digits + Jalali date |
-| **English** | `en` | `LTR` | **Fraunces (`SOFT=100`)** + **Nunito** | Standard Latin + Gregorian |
-| **Arabic** | `ar` | `RTL` | **Mikhak VF** *(self-hosted local WOFF2)* | Arabic-Indic digits + Arabic locale |
-| **German** | `de` | `LTR` | **Fraunces (`SOFT=100`)** + **Nunito** | European `.` thousands / `,` decimals |
-| **French** | `fr` | `LTR` | **Fraunces (`SOFT=100`)** + **Nunito** | International grouping + French locale |
-| **Dutch** | `nl` | `LTR` | **Fraunces (`SOFT=100`)** + **Nunito** | European `.` thousands / `,` decimals |
+| **Persian** *(default)* | `fa` | `RTL` | **Amiri** *(headings)* + **Parastoo VF** *(body, self-hosted WOFF2)* | Persian digits + Jalali date |
+| **English** | `en` | `LTR` | **Cormorant Garamond** *(headings)* + **Source Sans 3** *(body)* | Standard Latin + Gregorian |
+| **Arabic** | `ar` | `RTL` | **Amiri** *(headings)* + **Mikhak VF** *(body, self-hosted WOFF2)* | Arabic-Indic digits + Arabic locale |
+| **German** | `de` | `LTR` | **Cormorant Garamond** + **Source Sans 3** | European `.` thousands / `,` decimals |
+| **French** | `fr` | `LTR` | **Cormorant Garamond** + **Source Sans 3** | International grouping + French locale |
+| **Dutch** | `nl` | `LTR` | **Cormorant Garamond** + **Source Sans 3** | European `.` thousands / `,` decimals |
 | **Simplified Chinese** | `zh-hans` | `LTR` | **ZCOOL XiaoWei** + **Noto Sans SC** | Standard grouping + Chinese locale |
 | **Japanese** | `ja` | `LTR` | **Shippori Mincho** + **Zen Maru Gothic** | Standard grouping + Japanese locale |
 | **Korean** | `ko` | `LTR` | **Gowun Batang** + **Gowun Dodum** | Standard grouping + Korean locale |
@@ -142,7 +142,7 @@ agriculture-dashboard/
 ├── scripts/                # Edge MQTT-to-HTTP gateway bridge (mqtt_bridge.py) for ESP32 / LoRaWAN fleets
 ├── mysite/                 # Core Django 5.2 settings, split dev/prod modules, URL & API router wiring
 ├── templates/              # BiDi HTML templates (Dashboard, IoT Observatory, AI Copilot, CRUD modals)
-├── statics/                # Vanilla CSS design system, JS, bespoke artwork, self-hosted Mikhak VF
+├── statics/                # Vanilla CSS design system, JS, artwork, self-hosted Amiri / Parastoo / Mikhak fonts
 ├── locale/                 # Validated gettext .po catalogs for 8 non-English languages (864 strings each)
 ├── docs/                   # Architecture, API reference, IoT guide, Agentic AI guide, deployment, i18n
 ├── .github/workflows/      # Commercial CI pipeline (gettext, checks, migration drift, pytest)
@@ -170,4 +170,4 @@ agriculture-dashboard/
 
 ## License
 
-Released under the [MIT License](LICENSE). Bundled typography (`Mikhak VF`) is licensed under the [SIL Open Font License 1.1](statics/fonts/mikhak/OFL.txt).
+Released under the [MIT License](LICENSE). Bundled typography is licensed under the **SIL Open Font License 1.1**: [Amiri](statics/fonts/amiri/OFL.txt), [Parastoo](statics/fonts/parastoo/OFL.txt), and [Mikhak](statics/fonts/mikhak/OFL.txt).
