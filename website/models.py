@@ -24,12 +24,12 @@ class Farm(models.Model):
 
     name = models.CharField(max_length=120, verbose_name=_("Orchard / Farm Name"))
     slug = models.SlugField(max_length=140, unique=True, allow_unicode=True)
-    region = models.CharField(max_length=140, default="Bojnourd · North Khorasan", verbose_name=_("Region"))
+    region = models.CharField(max_length=140, blank=True, default="", verbose_name=_("Region"))
     latitude = models.DecimalField(
-        max_digits=9, decimal_places=6, default=Decimal("37.474806"), verbose_name=_("Latitude")
+        max_digits=9, decimal_places=6, default=Decimal("0.000000"), verbose_name=_("Latitude")
     )
     longitude = models.DecimalField(
-        max_digits=9, decimal_places=6, default=Decimal("57.315210"), verbose_name=_("Longitude")
+        max_digits=9, decimal_places=6, default=Decimal("0.000000"), verbose_name=_("Longitude")
     )
     area_hectares = models.DecimalField(
         max_digits=8,

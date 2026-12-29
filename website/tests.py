@@ -24,8 +24,8 @@ class CommercialMultiTenancyAndApiTests(TestCase):
             username="owner_a",
             email="a@orchard.test",
             password="StrongPasswordA1!",
-            first_name="محمدجواد",
-            last_name="زارع",
+            first_name="آرش",
+            last_name="کریمی",
         )
         self.owner_b = User.objects.create_user(
             username="owner_b",
@@ -40,7 +40,7 @@ class CommercialMultiTenancyAndApiTests(TestCase):
             password="StrongPasswordW1!",
         )
 
-        self.farm_a = ensure_user_has_farm(self.owner_a, preferred_name="باغ زارع")
+        self.farm_a = ensure_user_has_farm(self.owner_a, preferred_name="باغ سرو")
         self.farm_b = ensure_user_has_farm(self.owner_b, preferred_name="باغ احمدی")
         FarmMembership.objects.create(
             farm=self.farm_a,
@@ -59,7 +59,7 @@ class CommercialMultiTenancyAndApiTests(TestCase):
         )
         self.card_a = Card.objects.create(
             farm=self.farm_a,
-            name="حساب ملت باغ زارع",
+            name="حساب اصلی باغ سرو",
             bank_name="ملت",
             card_number="6104337845947852",
             budget=Decimal("10000000"),

@@ -9,7 +9,7 @@
 {% block content %}
 <section class="page-intro">
   <div>
-    <div class="page-intro-eyebrow"><bdi>{{ active_farm.region }}</bdi> · {{ analytics.total_parcel_area|fa_number }} {% trans "ha" %}</div>
+    <div class="page-intro-eyebrow">{% if active_farm.region %}<bdi>{{ active_farm.region }}</bdi> · {% endif %}{{ analytics.total_parcel_area|fa_number }} {% trans "ha" %}</div>
     <h1 class="page-intro-title">{% blocktrans with user=request.user.first_name|default:request.user.username %}Welcome, {{ user }}{% endblocktrans %}</h1>
     <p class="page-intro-desc">{% blocktrans with farm=active_farm.name %}Live summary of financial balance, workforce readiness, operations, and recent chronicle for {{ farm }}.{% endblocktrans %}</p>
   </div>

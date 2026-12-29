@@ -451,7 +451,7 @@ def fetch_farm_weather(farm: Farm) -> dict:
         if data is None:
             weather_is_fallback = True
             data = {
-                "name": farm.region,
+                "name": farm.region or farm.name,
                 "main": {
                     "temp": 14.5,
                     "feels_like": 13.8,
