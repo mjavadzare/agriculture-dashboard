@@ -18,7 +18,7 @@ pip install -r requirements-dev.txt
 
 cp .env.example .env
 python manage.py migrate
-python manage.py compilemessages --ignore=.venv
+# Required only when modifying .po files: python manage.py compilemessages --ignore=.venv
 python manage.py runserver
 ```
 
@@ -35,7 +35,7 @@ pip install -r requirements-dev.txt
 Copy-Item .env.example .env
 $env:PYTHONUTF8 = "1"
 python manage.py migrate
-python manage.py compilemessages --ignore=.venv
+# Required only when modifying .po files: python manage.py compilemessages --ignore=.venv
 python manage.py runserver
 ```
 
@@ -47,7 +47,7 @@ python manage.py runserver
 
 1. **Strict Tenant Isolation**: Every new model or query touching orchard data must scope explicitly to `farm=active_farm` (web) or `farm` from `_resolve_api_tenant(request)` (API). Include a cross-tenant isolation test for every new feature.
 2. **Exact Monetary Math**: Always use `DecimalField` / `Decimal` for financial quantities, budgets, wages, and yields — never `float`.
-3. **Internationalization**: Wrap all user-facing Python strings in `gettext` / `gettext_lazy` and template strings in `{% trans %}` / `{% blocktrans %}` using English as the canonical `msgid`. Never commit compiled `.mo` binaries.
+3. **Internationalization**: Wrap all user-facing Python strings in `gettext` / `gettext_lazy` and template strings in `{% trans %}` / `{% blocktrans %}` using English as the canonical `msgid`. Whenever you modify a `.po` catalog, recompile and commit its matching `locale/*/LC_MESSAGES/django.mo` binary so all 9 languages continue to work out of the box without requiring GNU `gettext` locally.
 4. **Design System Consistency**: Follow the Heritage Botanical Vanilla CSS system in `statics/css/classic-orchard.css` using CSS logical properties so RTL and LTR render symmetrically without external CSS frameworks.
 5. **No Personal or Hardcoded Tenant Defaults**: Keep all models, templates, and test fixtures globally generalized and white-label friendly.
 

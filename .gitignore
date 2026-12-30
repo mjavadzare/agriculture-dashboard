@@ -51,8 +51,9 @@ coverage.xml
 .pytest_cache/
 cover/
 
-# Translations
+# Translations (commit compiled locale/*.mo so all 9 languages work out of the box without gettext)
 *.mo
+!locale/*/LC_MESSAGES/*.mo
 *.pot
 
 # Django stuff:

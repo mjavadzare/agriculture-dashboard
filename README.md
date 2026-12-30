@@ -85,10 +85,10 @@ Every font family in the platform is **100% open-source under the SIL Open Font 
 
 **Prerequisites:**
 - **Python 3.12+** (on Windows, download from [python.org](https://www.python.org/downloads/) and check **"Add python.exe to PATH"**).
-- **GNU `gettext`** *(required by `compilemessages` for the 9-language catalogs)*:
+- **GNU `gettext`** *(optional — compiled 9-language `.mo` catalogs are already bundled in this repository so all 9 languages work immediately out of the box; only install `gettext` if you add or edit `.po` translations)*:
   - **Debian / Ubuntu:** `sudo apt-get install gettext`
   - **macOS:** `brew install gettext && brew link --force gettext`
-  - **Windows:** Install the 64-bit static build from [gettext & iconv for Windows](https://mlocati.github.io/articles/gettext-iconv-windows.html) *(automatically adds `msgfmt.exe` to `PATH`; reopen your terminal afterwards)* or via Winget: `winget install -e --id mlocati.gettext-iconv`.
+  - **Windows:** Install the 64-bit static build from [gettext & iconv for Windows](https://mlocati.github.io/articles/gettext-iconv-windows.html) or run `winget install -e --id mlocati.gettext-iconv`.
 
 #### Linux / macOS (Bash / Zsh)
 
@@ -102,7 +102,7 @@ pip install -r requirements-dev.txt
 
 cp .env.example .env
 python manage.py migrate
-python manage.py compilemessages --ignore=.venv
+# Optional (only if you edit .po translations): python manage.py compilemessages --ignore=.venv
 python manage.py createsuperuser
 python manage.py runserver
 ```
@@ -124,7 +124,7 @@ pip install -r requirements-dev.txt
 Copy-Item .env.example .env
 $env:PYTHONUTF8 = "1"
 python manage.py migrate
-python manage.py compilemessages --ignore=.venv
+# Optional (only if you edit .po translations): python manage.py compilemessages --ignore=.venv
 python manage.py createsuperuser
 python manage.py runserver
 ```

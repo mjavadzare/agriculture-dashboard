@@ -16,10 +16,10 @@
 
 ## اجرای سریع در محیط توسعه
 
-**پیش‌نیازها:** Python 3.12+ و ابزار GNU `gettext` (برای کامپایل ترجمه‌های ۹ زبان):
+**پیش‌نیازها:** Python 3.12+ *(فایل‌های ترجمه‌ی کامپایل‌شده `.mo` برای هر ۹ زبان داخل مخزن قرار دارند و بدون نیاز به نصب `gettext` بلافاصله فعال می‌شوند. نصب GNU `gettext` فقط در صورت ویرایش یا افزودن ترجمه جدید لازم است:)*
 - **لینوکس (Ubuntu/Debian):** `sudo apt-get install gettext`
 - **مک (macOS):** `brew install gettext`
-- **ویندوز:** نصب نسخه ۶۴ بیتی static از [gettext & iconv for Windows](https://mlocati.github.io/articles/gettext-iconv-windows.html) یا دستور `winget install -e --id mlocati.gettext-iconv` (پس از نصب، ترمینال را بسته و دوباره باز کنید).
+- **ویندوز:** نصب نسخه ۶۴ بیتی static از [gettext & iconv for Windows](https://mlocati.github.io/articles/gettext-iconv-windows.html) یا دستور `winget install -e --id mlocati.gettext-iconv`.
 
 ### لینوکس و macOS (Bash / Zsh)
 ```bash
@@ -31,7 +31,7 @@ source .venv/bin/activate
 pip install -r requirements-dev.txt
 cp .env.example .env
 python manage.py migrate
-python manage.py compilemessages --ignore=.venv
+# اختیاری (فقط در صورت ویرایش فایل‌های .po): python manage.py compilemessages --ignore=.venv
 python manage.py createsuperuser
 python manage.py runserver
 ```
@@ -51,7 +51,7 @@ pip install -r requirements-dev.txt
 Copy-Item .env.example .env
 $env:PYTHONUTF8 = "1"
 python manage.py migrate
-python manage.py compilemessages --ignore=.venv
+# اختیاری (فقط در صورت ویرایش فایل‌های .po): python manage.py compilemessages --ignore=.venv
 python manage.py createsuperuser
 python manage.py runserver
 ```
