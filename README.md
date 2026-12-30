@@ -31,6 +31,60 @@
 
 ---
 
+## Screenshots
+
+A visual tour of **Classic Orchard** across Persian RTL, Dark Mode English, Precision IoT Telemetry, Hybrid Agentic AI Copilot, Climate Advisory, Authentication, and Heritage Django Admin:
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/dashboard-fa-rtl.png" alt="Executive Orchard Dashboard (Persian RTL)" /><br />
+      <strong>Executive Dashboard — Persian RTL &amp; Financial Ledger</strong><br />
+      <sub>Self-hosted Amiri + Parastoo VF · Multi-tenant KPIs &amp; Chart.js analytics</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/dashboard-en-dark.png" alt="Executive Orchard Dashboard (English Dark Mode)" /><br />
+      <strong>Executive Dashboard — English LTR (Orchard Night)</strong><br />
+      <sub>Cormorant Garamond + Source Sans 3 · Real-time theme &amp; locale mirroring</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/iot-observatory-fa.png" alt="IoT Precision Agriculture Observatory" /><br />
+      <strong>IoT &amp; Precision Agriculture Observatory (<code>/iot/</code>)</strong><br />
+      <sub>FAO-56 ET0/ETc · Tetens canopy VPD · 7-point moisture curve &amp; valve queue</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/ai-copilot-fa.png" alt="Hybrid Agentic AI Agronomy Copilot" /><br />
+      <strong>Agentic AI Agronomy Copilot (<code>/copilot/</code>)</strong><br />
+      <sub>Multi-step ReAct tool trace &amp; Human-in-the-Loop (HITL) RBAC approval cards</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/weather-qanat-fa.png" alt="Hyperlocal Climate Qanat Observatory" /><br />
+      <strong>Hyperlocal Climate &amp; Frost Observatory (<code>/weather/</code>)</strong><br />
+      <sub>Ancient Persian Qanat banner · Daily GDD, frost watch &amp; spraying wind window</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/login-chaharbagh-fa.png" alt="Chaharbagh Heritage Login Portal" /><br />
+      <strong>Chaharbagh Heritage Authentication Portal</strong><br />
+      <sub>Ancient Persian garden aesthetic · Classical Naskh calligraphy &amp; RBAC access</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>Heritage Django Admin Panel (RTL Fixed Typography)</strong></summary>
+<br />
+<p align="center">
+  <img src="docs/screenshots/admin-heritage-fa.png" alt="Classic Orchard Heritage Django Admin (Persian RTL)" width="90%" /><br />
+  <sub>Unified Amiri + Parastoo VF RTL styling with cypress-green accents and zero clipped letter-spacing.</sub>
+</p>
+</details>
+
+---
+
 ## System Architecture
 
 ```mermaid

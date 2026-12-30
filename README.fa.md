@@ -14,6 +14,58 @@
 - **لایه REST API استاندارد (`/api/v1/*`):** احراز هویت با توکن‌های هش‌شده `Bearer APIToken`، کلید سخت‌افزاری `X-Device-Key`، هدر `X-Farm-ID` برای انتخاب باغ و مستندات تعاملی Swagger در `/api/docs`.
 - **پشتیبانی کامل از ۹ زبان و تایپوگرافی اصیل متن‌باز (SIL OFL 1.1):** فارسی (`fa`)، انگلیسی (`en`)، عربی (`ar`)، آلمانی (`de`)، فرانسوی (`fr`)، هلندی (`nl`)، چینی ساده‌شده (`zh-hans`)، ژاپنی (`ja`) و کره‌ای (`ko`) با فونت‌های محلی **امیری (`Amiri`)** و **پرستو (`Parastoo VF`)** برای فارسی، **امیری + میخک (`Mikhak VF`)** برای عربی (بدون وابستگی به CDN) و **`Cormorant Garamond` + `Source Sans 3`** برای زبان‌های لاتین.
 
+## تصاویر محیط سامانه
+
+نمایی از بخش‌های کلیدی **باغستان کلاسیک (Classic Orchard)** با تایپوگرافی اصیل فارسی و لاتین، پوسته شب، تله‌متری IoT و دستیار هوشمند کشاورزی:
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/dashboard-fa-rtl.png" alt="داشبورد مدیریتی فارسی راست‌به‌چپ" /><br />
+      <strong>داشبورد اجرایی — فارسی (RTL) و دفتر کل مالی</strong><br />
+      <sub>فونت محلی امیری و پرستو VF · شاخص‌های کلیدی چندباغی و نمودارهای تحلیلی</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/dashboard-en-dark.png" alt="داشبورد انگلیسی با پوسته شب باغستان" /><br />
+      <strong>داشبورد اجرایی — انگلیسی (LTR) و پوسته «شب باغستان»</strong><br />
+      <sub>فونت Cormorant Garamond و Source Sans 3 · چیدمان دوجهته آنی</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/iot-observatory-fa.png" alt="رصدخانه IoT و کشاورزی دقیق" /><br />
+      <strong>رصدخانه IoT و کشاورزی دقیق (<code>/iot/</code>)</strong><br />
+      <sub>شاخص‌های FAO-56 ET0/ETc، کسری فشار بخار (VPD)، منحنی رطوبت خاک و صف شیرهای هوشمند</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/ai-copilot-fa.png" alt="دستیار هوش مصنوعی عامل‌گرای باغبانی" /><br />
+      <strong>دستیار عامل‌گرای باغبانی (<code>/copilot/</code>)</strong><br />
+      <sub>ردپای ابزارهای ReAct و کارت تایید انسانی (HITL) پیش از اجرای عملیات میدانی</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/weather-qanat-fa.png" alt="رصدخانه اقلیمی با بنر قنات ایرانی" /><br />
+      <strong>رصدخانه اقلیمی و هشدار سرمازدگی (<code>/weather/</code>)</strong><br />
+      <sub>طراحی الهام‌گرفته از قنات ایران باستان · درجه-روز رشد (GDD) و پنجره ایمن سم‌پاشی</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshots/login-chaharbagh-fa.png" alt="درگاه ورود با معماری چهارباغ ایرانی" /><br />
+      <strong>درگاه ورود با معماری چهارباغ ایرانی</strong><br />
+      <sub>نگارگری باغ ایرانی با تایپوگرافی نسخ امیری و احراز هویت چندنقشی</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>پنل مدیریت جنگو با تایپوگرافی اصیل فارسی (Admin RTL)</strong></summary>
+<br />
+<p align="center">
+  <img src="docs/screenshots/admin-heritage-fa.png" alt="پنل مدیریت جنگو با فونت‌های اصیل فارسی" width="90%" /><br />
+  <sub>یکپارچگی کامل فونت‌های امیری و پرستو VF در بخش مدیریت جنگو با حذف مشکل فاصله‌گذاری حروف فارسی.</sub>
+</p>
+</details>
+
 ## اجرای سریع در محیط توسعه
 
 **پیش‌نیازها:** Python 3.12+ *(فایل‌های ترجمه‌ی کامپایل‌شده `.mo` برای هر ۹ زبان داخل مخزن قرار دارند و بدون نیاز به نصب `gettext` بلافاصله فعال می‌شوند. نصب GNU `gettext` فقط در صورت ویرایش یا افزودن ترجمه جدید لازم است:)*
