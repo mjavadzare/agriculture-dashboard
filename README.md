@@ -164,6 +164,7 @@ agriculture-dashboard/
 | [docs/i18n.md](docs/i18n.md) | 9-language localization workflow, adding new languages, BiDi CSS & SIL OFL font guide |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Development workflow, coding standards, commit conventions & PR checklist |
 | [SECURITY.md](SECURITY.md) | Security architecture summary and responsible vulnerability disclosure policy |
+| [CHANGELOG.md](CHANGELOG.md) | Versioned release history and commercial milestone changelog |
 | [README.fa.md](README.fa.md) | مستندات و راهنمای شروع سریع به زبان فارسی |
 
 ---
