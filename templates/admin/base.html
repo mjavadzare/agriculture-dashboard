@@ -2,33 +2,14 @@
 {% load static %}
 
 {% block extrahead %}{{ block.super }}
-<link rel="preload" href="{% static 'fonts/amiri/Amiri-Bold-arabic.woff2' %}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="{% static 'fonts/parastoo/Parastoo-VF-arabic.woff2' %}" as="font" type="font/woff2" crossorigin>
+{% include 'partials/i18n_fonts.html' %}
 <style>
-@font-face {
-  font-family: 'Amiri';
-  src: url("{% static 'fonts/amiri/Amiri-Bold-arabic.woff2' %}") format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Parastoo';
-  src: url("{% static 'fonts/parastoo/Parastoo-VF-arabic.woff2' %}") format('woff2');
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: 'Mikhak';
-  src: url("{% static 'fonts/mikhak/Mikhak-VF.woff2' %}") format('woff2');
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
+/* Classic Orchard Heritage Theme for Django 5.2 Admin (Light, Dark & 9-Language BiDi) */
+:root,
+html[data-theme="light"] {
+  --font-family-primary: var(--font-sans);
+  --font-family-monospace: ui-monospace, SFMono-Regular, Menlo, Consolas, "Cascadia Mono", monospace;
 
-/* Classic Orchard Heritage Theme for Django Admin */
-:root {
   --primary: #1e4736;
   --secondary: #152b22;
   --accent: #d1aa62;
@@ -44,7 +25,7 @@
   --header-bg: var(--secondary);
   --header-link-color: var(--primary-fg);
 
-  --breadcrumbs-fg: #d9d1c1;
+  --breadcrumbs-fg: #e2dac9;
   --breadcrumbs-link-fg: #fcf9f3;
   --breadcrumbs-bg: var(--primary);
 
@@ -80,30 +61,267 @@
   --object-tools-hover-bg: var(--primary);
 }
 
+/* Orchard Night Dark Mode for Django 5.2 Admin */
+html[data-theme="dark"] {
+  --font-family-primary: var(--font-sans);
+
+  --primary: #245742;
+  --secondary: #101e18;
+  --accent: #d1aa62;
+  --primary-fg: #f7f1e3;
+
+  --body-fg: #e8e3d7;
+  --body-bg: #0f1a15;
+  --body-quiet-color: #98aa9f;
+  --body-loud-color: #fcf9f3;
+
+  --header-color: #e8e3d7;
+  --header-branding-color: var(--accent);
+  --header-bg: var(--secondary);
+  --header-link-color: #fcf9f3;
+
+  --breadcrumbs-fg: #c9d1cb;
+  --breadcrumbs-link-fg: #fcf9f3;
+  --breadcrumbs-bg: #173328;
+
+  --link-fg: #d1aa62;
+  --link-hover-color: #e6c684;
+  --link-selected-fg: #f0d79f;
+
+  --hairline-color: rgba(232, 227, 215, 0.10);
+  --border-color: rgba(232, 227, 215, 0.18);
+
+  --error-fg: #e5857d;
+
+  --message-success-bg: #173528;
+  --message-warning-bg: #362913;
+  --message-error-bg: #3b1c19;
+
+  --darkened-bg: #16251f;
+  --selected-bg: #1f332a;
+  --selected-row: #22382f;
+
+  --button-fg: #fcf9f3;
+  --button-bg: #245742;
+  --button-hover-bg: #2c6b51;
+  --default-button-bg: #b58a3e;
+  --default-button-hover-bg: #cfa150;
+  --close-button-bg: #46574f;
+  --close-button-hover-bg: #586c62;
+  --delete-button-bg: #94342d;
+  --delete-button-hover-bg: #ab3f37;
+
+  --object-tools-fg: #fcf9f3;
+  --object-tools-bg: #214033;
+  --object-tools-hover-bg: #2c5745;
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-theme="auto"] {
+    --font-family-primary: var(--font-sans);
+
+    --primary: #245742;
+    --secondary: #101e18;
+    --accent: #d1aa62;
+    --primary-fg: #f7f1e3;
+
+    --body-fg: #e8e3d7;
+    --body-bg: #0f1a15;
+    --body-quiet-color: #98aa9f;
+    --body-loud-color: #fcf9f3;
+
+    --header-color: #e8e3d7;
+    --header-branding-color: var(--accent);
+    --header-bg: var(--secondary);
+    --header-link-color: #fcf9f3;
+
+    --breadcrumbs-fg: #c9d1cb;
+    --breadcrumbs-link-fg: #fcf9f3;
+    --breadcrumbs-bg: #173328;
+
+    --link-fg: #d1aa62;
+    --link-hover-color: #e6c684;
+    --link-selected-fg: #f0d79f;
+
+    --hairline-color: rgba(232, 227, 215, 0.10);
+    --border-color: rgba(232, 227, 215, 0.18);
+
+    --error-fg: #e5857d;
+
+    --message-success-bg: #173528;
+    --message-warning-bg: #362913;
+    --message-error-bg: #3b1c19;
+
+    --darkened-bg: #16251f;
+    --selected-bg: #1f332a;
+    --selected-row: #22382f;
+
+    --button-fg: #fcf9f3;
+    --button-bg: #245742;
+    --button-hover-bg: #2c6b51;
+    --default-button-bg: #b58a3e;
+    --default-button-hover-bg: #cfa150;
+    --close-button-bg: #46574f;
+    --close-button-hover-bg: #586c62;
+    --delete-button-bg: #94342d;
+    --delete-button-hover-bg: #ab3f37;
+
+    --object-tools-fg: #fcf9f3;
+    --object-tools-bg: #214033;
+    --object-tools-hover-bg: #2c5745;
+  }
+}
+
+/* Unified Heritage Typography across all Django Admin controls & popups */
 body,
 input,
 textarea,
 select,
-button {
-  font-family: 'Parastoo', 'Mikhak', -apple-system, BlinkMacSystemFont, sans-serif !important;
+button,
+label,
+legend,
+table,
+th,
+td,
+div.breadcrumbs,
+#nav-sidebar,
+#changelist-filter,
+.paginator,
+.submit-row,
+.calendar,
+.clockbox,
+.object-tools a {
+  font-family: var(--font-sans);
+}
+
+/* Preserve crisp monospace strictly for technical code, hashes, and JSON */
+code,
+pre,
+kbd,
+samp {
+  font-family: var(--font-family-monospace);
+}
+
+/* Editorial Manuscript Serif for Admin Branding & Headings */
+#site-name,
+#site-name a,
+#content > h1,
+h1,
+h2,
+.module h2,
+.module caption,
+.inline-group h2,
+fieldset.module h2 {
+  font-family: var(--font-editorial);
 }
 
 #site-name,
-h1,
-h2,
-.module caption {
-  font-family: 'Amiri', 'Parastoo', Georgia, serif !important;
+#site-name a {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
 }
 
+#content > h1,
+h1 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.module h2,
+.module caption,
+.inline-group h2,
+fieldset.module h2 {
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.45;
+  padding: 9px 12px;
+}
+
+#nav-sidebar .module caption {
+  font-size: 0.96rem;
+}
+
+/* RTL Cursive Integrity & Optical Sizing (Persian fa & Arabic ar) */
+html[dir="rtl"] #site-name,
+html[dir="rtl"] #site-name a,
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] .module h2,
+html[dir="rtl"] .module caption,
+html[dir="rtl"] .inline-group h2,
+html[dir="rtl"] fieldset.module h2,
+html[dir="rtl"] th,
+html[dir="rtl"] label,
+html[dir="rtl"] div.breadcrumbs,
+html[dir="rtl"] .object-tools a,
+html[dir="rtl"] .button,
+html[dir="rtl"] input[type="submit"],
+html[dir="rtl"] #changelist-filter h2,
+html[dir="rtl"] #changelist-filter h3 {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+html[lang^="fa"] body {
+  font-size: 0.92rem;
+  line-height: 1.68;
+}
+
+html[lang^="fa"] .module h2,
+html[lang^="fa"] .module caption,
+html[lang^="fa"] .inline-group h2,
+html[lang^="ar"] .module h2,
+html[lang^="ar"] .module caption,
+html[lang^="ar"] .inline-group h2 {
+  font-size: 1.08rem;
+}
+
+html[lang^="fa"] #site-name a,
+html[lang^="ar"] #site-name a {
+  font-size: 1.6rem;
+}
+
+html[lang^="fa"] #content > h1,
+html[lang^="ar"] #content > h1 {
+  font-size: 1.68rem;
+}
+
+html[dir="rtl"] .module th,
+html[dir="rtl"] .module td,
+html[dir="rtl"] #changelist table thead th,
+html[dir="rtl"] #changelist table tbody td {
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+/* Respect both light & dark modes on module cards */
 #header {
   border-bottom: 2px solid #b58a3e;
 }
 
 .module {
-  background: #fcf9f3;
+  background: var(--darkened-bg);
   border-radius: 10px;
   overflow: hidden;
-  border: 1px solid rgba(24, 36, 30, 0.10);
+  border: 1px solid var(--border-color);
+}
+
+.dashboard .module table th {
+  font-weight: 600;
+}
+
+.login #container {
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  border-top: 3px solid #b58a3e;
+  overflow: hidden;
+}
+
+.login #header {
+  border-bottom: 1px solid rgba(181, 138, 62, 0.35);
 }
 </style>
 {% endblock %}

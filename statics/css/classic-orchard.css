@@ -3,92 +3,8 @@
    Timeless, warm parchment ivory, deep Iranian cypress green & antique gold.
    ========================================================================== */
 
-/* ==========================================================================
-   Self-Hosted Open-Source Heritage Typography (100% SIL OFL 1.1 — Zero CDN)
-   - Amiri (Classical Medieval Naskh — Headings & Editorial Quotes)
-   - Parastoo VF (Classical Persian Literary Naskh — Persian UI Body)
-   - Mikhak VF (Soft Humanist Variable — Arabic UI Body & Clean Fallback)
-   ========================================================================== */
-
-@font-face {
-  font-family: 'Amiri';
-  src: url('../fonts/amiri/Amiri-Regular-arabic.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
-}
-
-@font-face {
-  font-family: 'Amiri';
-  src: url('../fonts/amiri/Amiri-Regular-latin.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Amiri';
-  src: url('../fonts/amiri/Amiri-Bold-arabic.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
-}
-
-@font-face {
-  font-family: 'Amiri';
-  src: url('../fonts/amiri/Amiri-Bold-latin.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Amiri';
-  src: url('../fonts/amiri/Amiri-Italic-arabic.woff2') format('woff2');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
-}
-
-@font-face {
-  font-family: 'Amiri';
-  src: url('../fonts/amiri/Amiri-Italic-latin.woff2') format('woff2');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Parastoo';
-  src: url('../fonts/parastoo/Parastoo-VF-arabic.woff2') format('woff2');
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
-}
-
-@font-face {
-  font-family: 'Parastoo';
-  src: url('../fonts/parastoo/Parastoo-VF-latin.woff2') format('woff2');
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: swap;
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
-@font-face {
-  font-family: 'Mikhak';
-  src: url('../fonts/mikhak/Mikhak-VF.woff2') format('woff2');
-  font-weight: 100 900;
-  font-style: normal;
-  font-display: swap;
-}
+/* Font faces & 9-language --font-sans / --font-editorial tokens live in
+   statics/css/heritage-fonts.css (included via templates/partials/i18n_fonts.html). */
 
 :root {
   /* Core Surfaces — Warm Parchment & Fine Stationery */
@@ -143,10 +59,6 @@
   --shadow-card: 0 1px 2px rgba(20, 35, 28, 0.04), 0 12px 28px -18px rgba(20, 35, 28, 0.14);
   --shadow-card-hover: 0 4px 10px rgba(20, 35, 28, 0.06), 0 18px 36px -18px rgba(20, 35, 28, 0.20);
   --shadow-elevated: 0 16px 40px -14px rgba(15, 28, 22, 0.24);
-
-  /* Ancient Persian & Medieval Heritage Typography (SIL OFL 1.1: Amiri + Parastoo VF) */
-  --font-sans: 'Parastoo', 'Mikhak', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-editorial: 'Amiri', 'Parastoo', Georgia, serif;
 
   /* Geometry & Layout */
   --sidebar-width: 274px;
@@ -2400,60 +2312,63 @@ textarea {
 
 /* ==========================================================================
    Global 9-Language Heritage Typography & Bi-Directional (RTL / LTR) Tuning
-   Every font family is 100% open-source under the SIL Open Font License 1.1.
+   Font faces & language variables live in statics/css/heritage-fonts.css.
    ========================================================================== */
 
-/* Classical Arabic Manuscript Naskh + Humanist UI (Self-Hosted SIL OFL: Amiri + Mikhak VF) */
-html[lang="ar"] {
-  --font-sans: 'Mikhak', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-editorial: 'Amiri', Georgia, serif;
+/* Prevent positive letter-spacing from breaking cursive glyph shaping in RTL */
+[dir="rtl"] .sidebar-brand-title,
+[dir="rtl"] .sidebar-brand-sub,
+[dir="rtl"] .nav-section-label,
+[dir="rtl"] .page-intro-eyebrow,
+[dir="rtl"] .bank-card-brand {
+  letter-spacing: 0;
 }
 
 /* Optical sizing for Classical Manuscript Naskh headings (Amiri — fa & ar) */
-html[lang="fa"] .sidebar-brand-title,
-html[lang="ar"] .sidebar-brand-title {
+html[lang^="fa"] .sidebar-brand-title,
+html[lang^="ar"] .sidebar-brand-title {
   font-size: 1.32rem;
   letter-spacing: 0;
   line-height: 1.35;
 }
 
-html[lang="fa"] .topbar-title,
-html[lang="ar"] .topbar-title {
+html[lang^="fa"] .topbar-title,
+html[lang^="ar"] .topbar-title {
   font-size: 1.38rem;
   letter-spacing: 0;
   line-height: 1.4;
 }
 
-html[lang="fa"] .page-intro-title,
-html[lang="ar"] .page-intro-title {
+html[lang^="fa"] .page-intro-title,
+html[lang^="ar"] .page-intro-title {
   font-size: 2.02rem;
   letter-spacing: 0;
   line-height: 1.45;
 }
 
-html[lang="fa"] .panel-title,
-html[lang="ar"] .panel-title {
+html[lang^="fa"] .panel-title,
+html[lang^="ar"] .panel-title {
   font-size: 1.26rem;
   letter-spacing: 0;
   line-height: 1.45;
 }
 
-html[lang="fa"] .proposal-title,
-html[lang="ar"] .proposal-title {
+html[lang^="fa"] .proposal-title,
+html[lang^="ar"] .proposal-title {
   font-size: 1.18rem;
   letter-spacing: 0;
   line-height: 1.5;
 }
 
-html[lang="fa"] .auth-card-title,
-html[lang="ar"] .auth-card-title {
+html[lang^="fa"] .auth-card-title,
+html[lang^="ar"] .auth-card-title {
   font-size: 1.82rem;
   letter-spacing: 0;
   line-height: 1.45;
 }
 
-html[lang="fa"] .auth-quote,
-html[lang="ar"] .auth-quote {
+html[lang^="fa"] .auth-quote,
+html[lang^="ar"] .auth-quote {
   font-size: 2.05rem;
   font-style: italic;
   font-weight: 400;
@@ -2461,65 +2376,37 @@ html[lang="ar"] .auth-quote {
   line-height: 1.72;
 }
 
-html[lang="fa"] .weather-condition-text,
-html[lang="ar"] .weather-condition-text {
+html[lang^="fa"] .weather-condition-text,
+html[lang^="ar"] .weather-condition-text {
   font-size: 1.5rem;
   line-height: 1.45;
 }
 
 /* Warm optical legibility boost for Classical Persian Book Naskh body (Parastoo VF) */
-html[lang="fa"] body {
+html[lang^="fa"] body {
   font-size: 0.99rem;
   line-height: 1.78;
 }
 
-html[lang="fa"] .nav-item {
+html[lang^="fa"] .nav-item {
   font-size: 0.93rem;
 }
 
-html[lang="fa"] .classic-table thead th {
+html[lang^="fa"] .classic-table thead th {
   font-size: 0.84rem;
   letter-spacing: 0;
 }
 
-html[lang="fa"] .classic-table tbody td {
+html[lang^="fa"] .classic-table tbody td {
   font-size: 0.93rem;
 }
 
-html[lang="fa"] .status-badge {
+html[lang^="fa"] .status-badge {
   font-size: 0.81rem;
 }
 
-html[lang="fa"] .btn {
+html[lang^="fa"] .btn {
   font-size: 0.91rem;
-}
-
-/* Medieval / Renaissance Manuscript Latin (en, de, fr, nl — SIL OFL: Cormorant Garamond + Source Sans 3) */
-html[lang="en"],
-html[lang="de"],
-html[lang="fr"],
-html[lang="nl"] {
-  --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-editorial: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-}
-
-/* Classical Simplified Chinese (SIL OFL: ZCOOL XiaoWei + Noto Sans SC) */
-html[lang="zh-hans"],
-html[lang="zh-Hans"] {
-  --font-sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  --font-editorial: 'ZCOOL XiaoWei', 'Songti SC', Georgia, serif;
-}
-
-/* Classical Japanese (SIL OFL: Shippori Mincho + Zen Maru Gothic) */
-html[lang="ja"] {
-  --font-sans: 'Zen Maru Gothic', 'Hiragino Maru Gothic ProN', sans-serif;
-  --font-editorial: 'Shippori Mincho', 'Hiragino Mincho ProN', Georgia, serif;
-}
-
-/* Classical Korean (SIL OFL: Gowun Batang + Gowun Dodum) */
-html[lang="ko"] {
-  --font-sans: 'Gowun Dodum', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
-  --font-editorial: 'Gowun Batang', Georgia, serif;
 }
 
 /* Optical sizing & manuscript cadence for Cormorant Garamond across Latin languages */
