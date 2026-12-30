@@ -83,7 +83,14 @@ Every font family in the platform is **100% open-source under the SIL Open Font 
 
 ### 1. Local Development (SQLite)
 
-**Prerequisites:** Python 3.12+ and GNU `gettext` (`sudo apt-get install gettext` on Debian/Ubuntu, or `brew install gettext` on macOS).
+**Prerequisites:**
+- **Python 3.12+** (on Windows, download from [python.org](https://www.python.org/downloads/) and check **"Add python.exe to PATH"**).
+- **GNU `gettext`** *(required by `compilemessages` for the 9-language catalogs)*:
+  - **Debian / Ubuntu:** `sudo apt-get install gettext`
+  - **macOS:** `brew install gettext && brew link --force gettext`
+  - **Windows:** Install the 64-bit static build from [gettext & iconv for Windows](https://mlocati.github.io/articles/gettext-iconv-windows.html) *(automatically adds `msgfmt.exe` to `PATH`; reopen your terminal afterwards)* or via Winget: `winget install -e --id mlocati.gettext-iconv`.
+
+#### Linux / macOS (Bash / Zsh)
 
 ```bash
 git clone https://github.com/mjavadzare/agriculture-dashboard.git
@@ -95,10 +102,36 @@ pip install -r requirements-dev.txt
 
 cp .env.example .env
 python manage.py migrate
-python manage.py compilemessages
+python manage.py compilemessages --ignore=.venv
 python manage.py createsuperuser
 python manage.py runserver
 ```
+
+#### Windows (PowerShell)
+
+```powershell
+git clone https://github.com/mjavadzare/agriculture-dashboard.git
+cd agriculture-dashboard
+
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+# If PowerShell blocks script execution, run once:
+# Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+python -m pip install --upgrade pip
+pip install -r requirements-dev.txt
+
+Copy-Item .env.example .env
+$env:PYTHONUTF8 = "1"
+python manage.py migrate
+python manage.py compilemessages --ignore=.venv
+python manage.py createsuperuser
+python manage.py runserver
+```
+
+> **Windows Command Prompt (`cmd.exe`) alternative:** Replace `.\.venv\Scripts\Activate.ps1` with `.venv\Scripts\activate.bat`, `Copy-Item .env.example .env` with `copy .env.example .env`, and `$env:PYTHONUTF8 = "1"` with `set PYTHONUTF8=1`.
+
+Once running, open:
 
 - **Web Application:** `http://127.0.0.1:8000/`
 - **IoT & Precision Agriculture Observatory:** `http://127.0.0.1:8000/iot/`
@@ -106,10 +139,15 @@ python manage.py runserver
 - **Interactive OpenAPI Docs (Swagger):** `http://127.0.0.1:8000/api/docs`
 - **Django Admin:** `http://127.0.0.1:8000/admin/`
 
-### 2. Docker Compose (PostgreSQL 16 + Redis 7 + Gunicorn)
+### 2. Docker Compose (PostgreSQL 16 + Redis 7 + Gunicorn — Linux, macOS & Windows)
+
+Docker Desktop on Windows (WSL 2 backend) requires no local Python or `gettext` installation:
 
 ```bash
+# Linux / macOS
 cp .env.example .env
+# Windows (PowerShell): Copy-Item .env.example .env
+
 # Edit .env and set a strong SECRET_KEY and ALLOWED_HOSTS
 docker compose up --build
 ```

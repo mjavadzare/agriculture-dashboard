@@ -15,20 +15,53 @@
 - **پشتیبانی کامل از ۹ زبان و تایپوگرافی اصیل متن‌باز (SIL OFL 1.1):** فارسی (`fa`)، انگلیسی (`en`)، عربی (`ar`)، آلمانی (`de`)، فرانسوی (`fr`)، هلندی (`nl`)، چینی ساده‌شده (`zh-hans`)، ژاپنی (`ja`) و کره‌ای (`ko`) با فونت‌های محلی **امیری (`Amiri`)** و **پرستو (`Parastoo VF`)** برای فارسی، **امیری + میخک (`Mikhak VF`)** برای عربی (بدون وابستگی به CDN) و **`Cormorant Garamond` + `Source Sans 3`** برای زبان‌های لاتین.
 
 ## اجرای سریع در محیط توسعه
+
+**پیش‌نیازها:** Python 3.12+ و ابزار GNU `gettext` (برای کامپایل ترجمه‌های ۹ زبان):
+- **لینوکس (Ubuntu/Debian):** `sudo apt-get install gettext`
+- **مک (macOS):** `brew install gettext`
+- **ویندوز:** نصب نسخه ۶۴ بیتی static از [gettext & iconv for Windows](https://mlocati.github.io/articles/gettext-iconv-windows.html) یا دستور `winget install -e --id mlocati.gettext-iconv` (پس از نصب، ترمینال را بسته و دوباره باز کنید).
+
+### لینوکس و macOS (Bash / Zsh)
 ```bash
+git clone https://github.com/mjavadzare/agriculture-dashboard.git
+cd agriculture-dashboard
+
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements-dev.txt
 cp .env.example .env
 python manage.py migrate
-python manage.py compilemessages
+python manage.py compilemessages --ignore=.venv
 python manage.py createsuperuser
 python manage.py runserver
 ```
 
-## اجرای با Docker Compose (PostgreSQL 16 + Redis 7)
-```bash
-cp .env.example .env
+### ویندوز (PowerShell)
+```powershell
+git clone https://github.com/mjavadzare/agriculture-dashboard.git
+cd agriculture-dashboard
+
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+# اگر PowerShell اجازه اجرای اسکریپت را نداد، یک بار دستور زیر را اجرا کنید:
+# Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
+
+python -m pip install --upgrade pip
+pip install -r requirements-dev.txt
+Copy-Item .env.example .env
+$env:PYTHONUTF8 = "1"
+python manage.py migrate
+python manage.py compilemessages --ignore=.venv
+python manage.py createsuperuser
+python manage.py runserver
+```
+
+> **در Command Prompt ویندوز (`cmd.exe`):** به جای فعال‌سازی PowerShell از `.venv\Scripts\activate.bat`، به جای `Copy-Item` از `copy .env.example .env` و به جای تنظیم UTF-8 از `set PYTHONUTF8=1` استفاده کنید.
+
+## اجرای با Docker Compose (PostgreSQL 16 + Redis 7 — لینوکس، مک و ویندوز)
+در ویندوز با **Docker Desktop** (بدون نیاز به نصب جداگانه Python یا `gettext`):
+```powershell
+Copy-Item .env.example .env   # در لینوکس/مک: cp .env.example .env
 docker compose up --build
 ```
 

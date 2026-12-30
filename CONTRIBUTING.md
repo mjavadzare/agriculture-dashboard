@@ -6,6 +6,8 @@ Thank you for your interest in contributing to **Classic Orchard**! Contribution
 
 ## Development Setup
 
+### Linux / macOS
+
 ```bash
 git clone https://github.com/mjavadzare/agriculture-dashboard.git
 cd agriculture-dashboard
@@ -16,11 +18,28 @@ pip install -r requirements-dev.txt
 
 cp .env.example .env
 python manage.py migrate
-python manage.py compilemessages
+python manage.py compilemessages --ignore=.venv
 python manage.py runserver
 ```
 
-> GNU `gettext` (`msgfmt`, `xgettext`) is required to extract and compile translation catalogs.
+### Windows (PowerShell)
+
+```powershell
+git clone https://github.com/mjavadzare/agriculture-dashboard.git
+cd agriculture-dashboard
+
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements-dev.txt
+
+Copy-Item .env.example .env
+$env:PYTHONUTF8 = "1"
+python manage.py migrate
+python manage.py compilemessages --ignore=.venv
+python manage.py runserver
+```
+
+> GNU `gettext` (`msgfmt`, `xgettext`) is required to extract and compile translation catalogs. On Windows, install the static build from [gettext & iconv for Windows](https://mlocati.github.io/articles/gettext-iconv-windows.html) or run `winget install -e --id mlocati.gettext-iconv`.
 
 ---
 
